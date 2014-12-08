@@ -6,7 +6,9 @@ another application, website, device, etc., to narrow the possible
 causes. There are many layers of technology that must all be working
 together properly, and by limiting the variables, you are more likely to
 determine the most likely source of the problem.
-* All of the various links in the route between you and the site, etc., need to be working properly. If your computer seems to be fine and the site seems fine, but there is still a problem, the cause may be a router or switch between you and the other system.
+* Given that professionally managed networks are generally well designed and maintained, a poor network connection is most likely caused by a fault in your device, especially if you are using a wireless connection.
+* All of the various links in the route between you and the remote site, etc., need to be working properly. If your computer seems to be fine and the site seems fine, but there is still a problem, the cause may be a router or switch between you and the other system.
+* Know how to find your IP address and MAC address; these are key pieces of information needed to get help from your network service provider.
 * Learn to do a network "ping" and how to interpret the results. This is an invaluable troubleshooting tool that comes with most popular desktop and laptop computer systems. Ping and "traceroute" (tracert) can help you find the network hops (routes) which may be down or slow.
 
 ## Wired vs. Wireless
