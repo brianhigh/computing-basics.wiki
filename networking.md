@@ -13,13 +13,8 @@
 
 ## Wired vs. Wireless
 
-* All else being equal, a wired (Ethernet) network connection will
-generally be more reliable, faster, and more secure than a wireless
-(WiFi) one.
-* If you are using a wired connection, but your device also has
-wireless enabled, you will save energy and possibly improve your network
-performance by disabling the wireless while you are wired. Some newer
-devices will do this for you by default, but check on this.
+* All else being equal, a wired (Ethernet) network connection will generally be more reliable, faster, and more secure than a wireless (WiFi) one.
+* If you are using a wired connection, but your device also has wireless enabled, you will save energy and possibly improve your network performance by disabling the wireless while you are wired. Some newer devices will do this for you by default, but check on this.
 
 ## Device Management
 
@@ -37,16 +32,12 @@ devices will do this for you by default, but check on this.
 
 ### Troubleshooting tools and techniques
 
-* If you are having a problem with an application that uses networking,
-such as your web browser or your email client, check networking with
-another application, website, device, etc., try to narrow the possible
-causes. There are many layers of technology that must all be working
-together properly, and by limiting the variables, you are more likely to
-determine the most likely source of the problem. 
+* If you are having a problem with an application that uses networking, such as your web browser or your email client, check networking with another application, website, device, etc., try to narrow the possible causes. There are many layers of technology that must all be working together properly, and by limiting the variables, you are more likely to determine the most likely source of the problem. 
 * First, if using wireless, make sure the wireless feature is enabled, switched on, etc., or if using a wired connection, check your network cable is plugged in (both ends), then check the link light on your computer and the network equipment (router, switch, etc.), making sure any network devices are powered on, then check if you have been assigned a valid IP address.
 * Know how to find your IP address, MAC address and DHCP settings; these are key pieces of information needed to get help from your network service provider.
 * Learn to do a network "ping" and how to interpret the results. This is an invaluable troubleshooting tool that comes with most popular desktop and laptop computer systems. Ping and "traceroute" (tracert) can help you find the network hops (routes) which may be down or slow.
 * Just because you can make a "good" wireless connection, does not mean that the router (access point) you have connected to will actually provide you with Internet access. It's own connection to "the outside" may be down, it may require some sort of authentication (or payment), or it may simply not be configured properly.
+* Bringing these ideas together: Do network troubleshooting starting with the devices closest to your machine and then moving outward.  For example, try accessing your own router (via ping or its web interface) or another machine on your local network before concluding your Internet connection is down.  That way if it's a local problem, you don't waste time on hold with your ISP's tech support.
 
 ### Performance
 
