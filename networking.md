@@ -21,9 +21,9 @@ devices will do this for you by default, but check on this.
 
 ## Device Management
 
-* Keep your devices up-to-date on security patches, plugins, firmware, anti-virus, etc. While this is a standard security practice, it will also help fix certain problem caused by version incompatibilities and bug fixes.
+* Keep your devices up-to-date on security patches, plugins, firmware, anti-virus, etc. While this is a standard security practice, it will also help fix certain problems caused by version incompatibilities and bug fixes.
 * Manage your personal WiFi network(s) and know how to log in to your router's administrative features.
-* Make sure to consult the router manual and configure the highest encryption available, as well as using a complex password featuring case sensitivity and special characters for both the router's WiFi network and the router's administrative features. 
+* Make sure to consult the router manual and configure the highest encryption available, and use a complex password featuring case sensitivity and special characters for both the router's WiFi network and the router's administrative features. 
 
 ## Troubleshooting
 
