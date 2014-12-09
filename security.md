@@ -21,7 +21,7 @@
 
 * Email is not private or secure. 
 * Even if your connection to the mail server is encrypted (scrambled) in transit, the email itself (in storage) is not, unless you took some very specific steps to encrypt the contents of the email.
-* Very few people actually encrypt the contents of their email messages, know how to, know that it's possible, or even know what it means. Practically speaking, this is the realm of geeks, hackers, spies, and the military. But some regular people do encrypt attachments, such as Zip files and PDFs. Generally, most people don't.
+* Very few people actually encrypt the contents of their email messages, know how to, know that it's possible, or even know what it means. Practically speaking, this is the realm of geeks, hackers, criminals, spies, and the military. But some ordinary people do occasionally encrypt attachments, such as Zip files and PDFs. Generally, most people don't.
 * In this discussion, we will assume that your email messages are not encrypted (in storage). Even if they were, they would eventually be decrypted by the recipient, and you cannot control what happens to the message once that has happened.
 * Email messages are usually passed from server to server and router to router without any encryption (in transit). Even if the servers did use encryption to pass email, the message would be stored on the servers unencrypted.
 * Anyone with administrative access to the mail server, or has "hacked into" that server, could read your message. 
