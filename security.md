@@ -19,7 +19,12 @@
 
 ## Tools and Techniques
 
+### "End-users" View
+
 * When most computer-savvy people think of computer security, they think of: usernames, passwords, anti-virus software, security patches, firewalls, and encryption.
+
+### "Computer Administrators" View
+
 * Computer administrators and other computer professionals will also think of configuration: disabling unneeded services and accounts, changing default passwords, tightening access controls and firewall rules, strengthening security policy settings, alerts, logging, monitoring, backups, redundancy, and load balancing.
 * They also take physical security measures such as installing locks, cameras, and alarms. 
 * They often have to prove their systems are compliant with various regulations, so they will also think of documentation, audits and penetration tests.
