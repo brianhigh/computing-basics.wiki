@@ -31,6 +31,12 @@
 * Further, they will stay current with the latest security news alerts about new threats and respond accordingly. 
 * Regardless, all of these tools and measures are useless if people subvert them with insecure practices. So professionals will also create policies, find ways to enforce them, and educate their organization about the importance of secure practices. In this way, they encourage a culture of secure computing.
 
+### Your View
+
+* Since the practice of security involves addressing risks in all links of the chain, you do not want to be the weakest link.
+* There is no reason why you should limit your practices to only those commonly known by "the masses".
+* Investigate and utilize the practices, tools and techniques of the professionals.
+
 ## Concepts
 
 ### Encryption
