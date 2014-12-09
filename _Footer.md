@@ -1,0 +1,1 @@
+Copyright &copy; The Computing Basics Team. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](https://github.com/brianhigh/computing-basics/blob/master/LICENSE) for more information.
