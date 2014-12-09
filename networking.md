@@ -1,3 +1,5 @@
+# Networking
+
 ## Introduction
 
 * Computers, phones, tablets, etc. communicate using wired and/or wireless networks, for example the network known as "the Internet".
