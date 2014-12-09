@@ -41,7 +41,7 @@ another application, website, device, etc., try to narrow the possible
 causes. There are many layers of technology that must all be working
 together properly, and by limiting the variables, you are more likely to
 determine the most likely source of the problem. 
-* First, if using wireless, make sure the wireless feature is enabled, switched on, etc., or if using a wired connection, check your network cable (if using wired Ethernet), then check your link light on your computer and network equipment (router, switch, etc.), making sure any network devices are powered on, then check if you have been assigned a valid IP address.
+* First, if using wireless, make sure the wireless feature is enabled, switched on, etc., or if using a wired connection, check your network cable is plugged in (both ends), then check the link light on your computer and the network equipment (router, switch, etc.), making sure any network devices are powered on, then check if you have been assigned a valid IP address.
 * Know how to find your IP address, MAC address and DHCP settings; these are key pieces of information needed to get help from your network service provider.
 * Learn to do a network "ping" and how to interpret the results. This is an invaluable troubleshooting tool that comes with most popular desktop and laptop computer systems. Ping and "traceroute" (tracert) can help you find the network hops (routes) which may be down or slow.
 * Just because you can make a "good" wireless connection, does not mean that the router (access point) you have connected to will actually provide you with Internet access. It's own connection to "the outside" may be down, it may require some sort of authentication (or payment), or it may simply not be configured properly.
