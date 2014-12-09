@@ -13,4 +13,4 @@ Welcome to the computing-basics wiki! Here are some general computing topics wit
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-See: Our [file repository](https://github.com/brianhigh/computing-basics) for project-related information.
+See our [file repository](https://github.com/brianhigh/computing-basics) for project-related information.
