@@ -1,6 +1,6 @@
 ## Introduction
 
-* Computers, phones, tables, etc. communicate using wired and/or wireless networks, for example the network known as "the Internet".
+* Computers, phones, tablets, etc. communicate using wired and/or wireless networks, for example the network known as "the Internet".
 * Network communications are facilitated by various protocols, for example HTTP (web) and SMTP (email), Ethernet, and WiFi.
 * The networking technologies and their protocols are designed to be modular and are organized into several layers.
 * The use of standards (technologies, protocols, frameworks, etc.) makes networking easier to use and troubleshoot. Knowing a little about these standards will help you make better use of computer networks.
