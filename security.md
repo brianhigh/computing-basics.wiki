@@ -15,9 +15,24 @@
 
 * People generally underestimate risks which they cannot see, especially those which are abstract. Make an effort to see the practical risks of various online behaviors personally, financially, and socially. Now modify your computing practices to manage those risks. 
 
-## Common Issues
+## Tools
 
-### Email Security
+* When most computer-savvy people think of computer security, they think of: usernames, passwords, anti-virus software, security patches, firewalls, and encryption.
+* Computer administrators and other computer professionals will also think of configuration: disabling unneeded services and accounts, changing default passwords, tightening access controls and firewall rules, strengthening security policy settings, alerts, logging, monitoring, backups, redundancy, and load balancing.
+* They also take physical security measures such as installing locks, cameras, and alarms. 
+* They often have to prove their systems are compliant with various regulations, so they will also think of documentation, audits and penetration tests.
+* Further, they will stay current with the latest security news alerts about new threats and respond accordingly. 
+* Regardless, all of these tools and measures are useless if people subvert them with insecure practices. So professionals will also create policies, find ways to enforce them, and educate their organization about the importance of secure practices. In this way, they encourage a culture of secure computing.
+
+### Encryption
+
+### Configuration
+
+### Physical Controls
+
+## Concepts
+
+### Email Insecurity
 
 * Email is not private or secure. 
 * Even if your connection to the mail server is encrypted (scrambled) in transit, the email itself (in storage) is not, unless you took some very specific steps to encrypt the contents of the email.
