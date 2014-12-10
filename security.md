@@ -35,11 +35,22 @@
 
 * Since the practice of security involves addressing risks in all links of the chain, you do not want to be the weakest link.
 * There is no reason why you should limit your practices to only those commonly known by "the masses".
-* Investigate and utilize the practices, tools and techniques of the professionals.
+* Consider investigating and utilizing the practices, tools and techniques of the professionals.
 
 ## Concepts
 
 ### Encryption
+
+* Encryption is the encoding and decoding of data. 
+* Usually this is done mathematically in software or in specialized hardware. 
+* It allows you to protect information so that some "secret" (key) is needed to access (decrypt) the data. 
+* While the encrypted data is safer when properly encrypted, one must carefully guard the secret key.
+* Encryption can be used for secure storage by encrypting files, folders, volumes, and disks.
+* Encryption can encrypt data in transit, creating a protected tunnel than unencrypted ("clear text") data can pass through.
+* Usually passwords are encrypted in transit when logging into a system. The system will also store a "password hash" on the system to compare against the password you have sent. The hashed password is one-way encrypted so that it can still be used to authenticate you, but cannot be used by someone else. That is, the administrator (or some attacker) cannot decrypt (look up) the password from the hash. If you forget the password, it must be reset.
+* Web servers can use encryption for data in transit. When you access a web page using an HTTPS address, the browser will attempt to set up an encrypted connection to the web server. If this fails, or there is a certificate error, you will see an error message. You may choose to ignore the error and proceed anyway. If you do, then most web browsers will indicate the status of the encrypted connection with a warning icon or discolored "padlock" icon by the web address in the address bar. Otherwise, if the connection proceeds without error, then there will usually be a padlock icon with some indication of success such as a "green" color or "closed" image. You may investigate the certificate status by clicking this icon and viewing the encryption details.
+* Many other network services use encryption. For any network site you visit or service you use, look into whether or not encryption is used and how you might configure it or validate that it is working.
+* As for encrypting files, you can use the encryption features of archiving software like 7-Zip, WinZip, etc., use a more general-purpose tool like GnuPG, or the file or disk encryption features of your operating system or device.
 
 ### Software Controls (Configuration)
 
