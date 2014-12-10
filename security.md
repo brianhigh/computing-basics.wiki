@@ -109,9 +109,9 @@
 
 ## Insecurity
 
-* Nothing is completely secure. You have to determine what you are trying to protect and what you need to protect it from, then manage that risk in a practical way that you can affordable.
+* Nothing is completely secure. You have to determine what you are trying to protect and what you need to protect it from, then manage that risk in a practical way that you can afford.
 * A computer with an Internet connection is constantly under attack. Automated "bots" are constantly scanning all internet addresses, including the one your computer is using, to find open "ports", or network services. 
-* These attackers are hoping that your system has a buggy or misconfigured service that can be exploited to take control of your system and use it for finding more vulnerable systems, sending spam, phishing messages, malware, harvesting passwords, etc.
+* These attackers are hoping that your system has a buggy or misconfigured service that can be exploited to take control of your system and use it for finding more vulnerable systems, sending spam, phishing messages, malware, harvesting passwords, installing trojan back-doors, etc.
 
 ### System Compromises
 
