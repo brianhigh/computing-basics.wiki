@@ -54,10 +54,10 @@
 * Web servers can use encryption for data in transit. When you access a web page using an HTTPS address, the browser will attempt to set up an encrypted connection to the web server. If this fails, or there is a certificate error, you will see an error message. You may choose to ignore the error and proceed anyway. If you do, then most web browsers will indicate the status of the encrypted connection with a warning icon or discolored "padlock" icon by the web address in the address bar. Otherwise, if the connection proceeds without error, then there will usually be a padlock icon with some indication of success such as a "green" color or "closed" image. You may investigate the certificate status by clicking this icon and viewing the encryption details.
 * Many other network services use encryption. For any network site you visit or service you use, look into whether or not encryption is used and how you might configure it or validate that it is working.
 
-#### File Encryption (in Storage)
+#### File Encryption (in Storage, at Rest)
 
 * As for encrypting files, you can use the encryption features of archiving software like 7-Zip, WinZip, etc., use a more general-purpose tool like GnuPG, or the file or disk encryption features of your operating system or device.
-* People should encrypt sensitive files before sending them over the Internet or any other untrusted network. The person on the receiving end needs to know how to decrypt the files, so you will need to coordinate with that person to make sure that they have the software and decryption key and know how to use them. You need to find a secure way to send the decryption key. 
+* People should encrypt sensitive files if stored locally and before sending them over the Internet or any other untrusted network. The person on the receiving end needs to know how to decrypt the files, so you will need to coordinate with that person to make sure that they have the software and decryption key and know how to use them. You need to find a secure way to send the decryption key. 
 * Public key cryptography systems like GnuPG solve this particular problem, but are a little more complicated to use. 
 * So, with a simpler system where there is a shared key, you need to send the key using some other means where there is no reasonable chance that someone might intercept it. For lower-security needs, a telephone call might suffice, or meeting in person, or using a secure web server (e.g., with a one-time web link) as a means for key exchange. 
 * Don't ever email passwords unless you use encryption like GnuPG to protect the password. However, if you have this type of encryption set up with the recipient, then you could just use GnuPG to encrypt the file and dispense with the need to encrypt a password. That is the whole point of public key cryptography systems like GnuPG.
@@ -67,6 +67,18 @@
 ### Physical Controls
 
 ## Insecurity
+
+* Nothing is completely secure. You have to determine what you are trying to protect and what you need to protect it from, then manage that risk in a practical way that you can affordable.
+
+### System Compromises
+
+* Assume your system will be compromised and that your data will be accessed without authorization. With this attitude, you will be motivated take realistic measures to protect your systems and data instead of simply relying on faith in some product or feature or worrying without actually doing something about it. 
+* This is where getting serious about backups comes in, especially encrypted, off-site backups allowing you to perform a "bare metal restore" -- reinstalling the entire system from a backup onto a new, fresh, blank disk.
+* You cannot reasonably expect to "remove" or "clean" a virus, trojan, or other malware since you don't know what else might have been installed once the system was compromised.
+* Even if the system appears to be working normally again, that does not prove it is secure. There could still be a "back door" or "password sniffer", "key logger", etc.
+* Therefore, the best and arguably *only* course of action after a compromise (and after any forensic measures have been taken) is to completely "redo" the system from scratch with a fresh install of all all software.
+* Forensic measures include any investigation of the system you might do in order to find out what really happened or who might have compromised the system. 
+* Usually this means removing any storage device, like a hard drive, immediately and making a copy of it for analysis, leaving the original drive unmodified and disconnected during analysis.
 
 ### Email Insecurity
 
