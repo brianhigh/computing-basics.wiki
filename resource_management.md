@@ -42,7 +42,7 @@ Imagine you are a researcher in a science or engineering department at a major r
 
 * What are the uptime/availability requirements?
 * Will you need load balancing, clustering or other high-availability features?
-* Will you need high speed network connection or data connections?
+* Will you need high speed network connections or data connections?
 
 ### Hosting and Maintenance Questions
 
