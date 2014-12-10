@@ -102,7 +102,7 @@
 * It allows you to protect information so that some "secret" (key) is needed to access (decrypt) the data. 
 * While the encrypted data is safer when properly encrypted, one must carefully guard the secret key.
 * Encryption can be used for secure storage by encrypting files, folders, volumes, and disks.
-* Encryption can encrypt data in transit, creating a protected tunnel than unencrypted ("clear text") data can pass through.
+* Encryption can encrypt data in transit, creating a protected tunnel that unencrypted ("clear text") data can pass through.
 
 ### Network Encryption (in Transit)
 
