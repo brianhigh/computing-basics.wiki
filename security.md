@@ -134,3 +134,4 @@
 * Most of the efforts to secure email are spent on preventing spammers from abusing mail servers, not on the privacy of your email messages.
 * Once the message arrives at its destination, in the mailbox of the intended recipient, on their computer, it can be read by anyone with administrative access to that computer. How much do you trust the recipient or the recipient's family members (or coworkers) to keep your "secrets"?
 * Therefore, think of an email like a "post card" and do not use email for sensitive communications.
+* Do not trust that the actual sender of a message is the address listed in the "From" header. Email messages are easily and often forged. So, as stated earlier, do not trust links or attachments in emails and confirm with the sender if in doubt about any email or attachment which you may have received from them.
