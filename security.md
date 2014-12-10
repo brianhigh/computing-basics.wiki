@@ -47,8 +47,21 @@
 
 ## Best Practices
 
+### Software Installation and Updates
+
 * Keep software updated, especially anti-virus.
+* Maintain your computer just like you do your car or yourself. If you neglect any of these, they will eventually fail.
+* Exercise caution when installing *anything*, especially 'free' or 'shareware' software hosted by popular, often glitzy download sites.
+* Some software installers come bundled with stuff you don't want so it's best to actually look at and read the prompts rather than just clicking next, next, next.
+* If you are prompted to update software, make sure it is a legitimate prompt and then agree to the update. Be wary of fake updaters for plugins like some bogus Flash updaters which will install malware.
+
+### Physical Security
+
 * Secure devices with locks, passwords, encryption, and host firewalls.
+
+### Accounts and Passwords
+
+* Log out or lock your screen when unattended. Otherwise someone could walk up and impersonate you - or worse.
 * Don't share computer accounts. Make sure everyone has their own accounts.
 * Use strong passwords, changed regularly.
 * Avoid using the same password on multiple systems.
@@ -56,10 +69,16 @@
 * Avoid telling your applications to "remember" your password. 
 * Don't use personal facts (such as birth date, birth place, etc) for answering security questions. A large number of personal facts are public record or readily available via social media.
 * As an alternative, give answers that don't actually answer the question, e.g. if they ask for birth place, give them the color blue.
-* Log out or lock your screen when unattended. Otherwise someone could walk up and impersonate you - or worse.
 * Only use administrative accounts for specific administrative tasks.
+
+### Data Security
+
 * Know your data, safeguard it, and back it up regularly to multiple locations.
 * Purge data that you don't need to keep. Otherwise it is just a liability.
+
+### Internet Security
+
+* Know that Internet-connected devices are always under attack. See: http://cybermap.kaspersky.com/
 * Check email links before clicking on them. Attachments and web links can hide attacks.
 * If you receive a questionable attachment from someone you know, it's a good idea to contact them via a known contact method to confirm they sent it, before opening it.
 * Check for the lock icon and https:// on web pages.
@@ -67,13 +86,11 @@
 * Assume anything you post online can be read by anyone and can never be deleted.
 * Once a document (or any file) has been shared or sent, you've lost control of it; regardless of whatever security software like Acrobat offers.
 * Before sharing something, be sure you can trust the recipient to honor any restrictions placed on it.
-* Take a basic computing security class, such as: http://irtsectraining.nih.gov/
-* Know that Internet-connected devices are always under attack. See: http://cybermap.kaspersky.com/
+
+### Security Culture, Training, and Help
+
 * Take responsibility for your own security. Don't just expect IT, your ISP, or your vendor to do it for you. 
-* Maintain your computer just like you do your car or yourself. If you neglect any of these, they will eventually fail.
-* Exercise caution when installing *anything*, especially 'free' or 'shareware' software hosted by popular, often glitzy download sites.
-* Some software installers come bundled with stuff you don't want so it's best to actually look at and read the prompts rather than just clicking next, next, next.
-* If you are prompted to update software, make sure it is a legitimate prompt and then agree to the update. Be wary of fake updaters for plugins like some bogus Flash updaters which will install malware.
+* Take a basic computing security class, such as: http://irtsectraining.nih.gov/
 * Don't assume that your family or coworkers practice safe computing. Helping them will help yourself.
 * Your workplace may *require* you do actively take certain security measures and operate your computing equipment according to specific practices such as those listed here. Find out what those measures and practices are and put them into action.
 * Regarding any suspicious computing event or security-related incident, if in doubt, check first with your IT support staff, or, if you have no IT support, then with the designated information security officer for your organization, if any, or with your supervisor or manager, or else with a *knowledgeable* coworker or friend, etc., your Internet service provider, software or computer vendor, or, at the very least, consider doing some investigation on the matter using reliable Internet sources.
