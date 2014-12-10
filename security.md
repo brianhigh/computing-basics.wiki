@@ -78,9 +78,7 @@
 * Your workplace may *require* you do actively take certain security measures and operate your computing equipment according to specific practices such as those listed here. Find out what those measures and practices are and put them into action.
 * Regarding any suspicious computing event or security-related incident, if in doubt, check first with your IT support staff, or, if you have no IT support, then with the designated information security officer for your organization, if any, or with your supervisor or manager, or else with a *knowledgeable* coworker or friend, etc., your Internet service provider, software or computer vendor, or, at the very least, consider doing some investigation on the matter using reliable Internet sources.
 
-## Concepts
-
-### Encryption
+## Encryption
 
 * Encryption is the encoding and decoding of data. 
 * Usually this is done mathematically in software or in specialized hardware. 
@@ -89,13 +87,13 @@
 * Encryption can be used for secure storage by encrypting files, folders, volumes, and disks.
 * Encryption can encrypt data in transit, creating a protected tunnel than unencrypted ("clear text") data can pass through.
 
-#### Network Encryption (in Transit)
+### Network Encryption (in Transit)
 
 * Usually passwords are encrypted in transit when logging into a system. The system will also store a "password hash" on the system to compare against the password you have sent. The hashed password is one-way encrypted so that it can still be used to authenticate you, but cannot be used by someone else. That is, the administrator (or some attacker) cannot decrypt (look up) the password from the hash. If you forget the password, it must be reset.
 * Web servers can use encryption for data in transit. When you access a web page using an HTTPS address, the browser will attempt to set up an encrypted connection to the web server. If this fails, or there is a certificate error, you will see an error message. You may choose to ignore the error and proceed anyway. If you do, then most web browsers will indicate the status of the encrypted connection with a warning icon or discolored "padlock" icon by the web address in the address bar. Otherwise, if the connection proceeds without error, then there will usually be a padlock icon with some indication of success such as a "green" color or "closed" image. You may investigate the certificate status by clicking this icon and viewing the encryption details.
 * Many other network services use encryption. For any network site you visit or service you use, look into whether or not encryption is used and how you might configure it or validate that it is working.
 
-#### File Encryption (in Storage, at Rest)
+### File Encryption (in Storage, at Rest)
 
 * As for encrypting files, you can use the encryption features of archiving software like 7-Zip, WinZip, etc., use a more general-purpose tool like GnuPG, or the file or disk encryption features of your operating system or device.
 * People should encrypt sensitive files if stored locally and before sending them over the Internet or any other untrusted network. The person on the receiving end needs to know how to decrypt the files, so you will need to coordinate with that person to make sure that they have the software and decryption key and know how to use them. You need to find a secure way to send the decryption key. 
@@ -103,14 +101,11 @@
 * So, with a simpler system where there is a shared key, you need to send the key using some other means where there is no reasonable chance that someone might intercept it. For lower-security needs, a telephone call might suffice, or meeting in person, or using a secure web server (e.g., with a one-time web link) as a means for key exchange. 
 * Don't ever email passwords unless you use encryption like GnuPG to protect the password. However, if you have this type of encryption set up with the recipient, then you could just use GnuPG to encrypt the file and dispense with the need to encrypt a password. That is the whole point of public key cryptography systems like GnuPG.
 
-### Software (Logical) Controls
+### What Encryption Isn't
 
-* Accounts, passwords, groups, roles, ACLs, encryption
-* Application design (input data validation, views)
-
-### Physical Controls
-
-* Doors, locks, cameras, alarms, security guards, visitor log
+* Encryption is not some "magic pixie dust" that you can sprinkle on yourself to make you safe.
+* You have to use it intelligently along with all of the other recommended security practices.
+* Don't just rely on one tool like encryption to solve all of your problems.
 
 ## Insecurity
 
