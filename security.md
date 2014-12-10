@@ -16,7 +16,7 @@
 * People generally underestimate risks which they cannot see, especially those which are abstract.
 * Make an effort to see the practical risks of various online behaviors and how they might put you at risk personally, financially, and socially.
 
-### Personal Risk Analysis
+### Personal Risk Assessment
 
 * Ask yourself, "What do I have which I need to protect? How valuable are those things to me?"
 * Consider the value of your property, your personal safety, your legal identity, your social reputation, your financial assets, your employment status, and your career/future. All of those, and those of your friends, family members, coworkers, employer, etc. are all valuable assets which you may put at risk with your online activity.
