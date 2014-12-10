@@ -61,8 +61,14 @@
 * Before sharing something, be sure you can trust the recipient to honor any restrictions placed on it.
 * Take a basic computing security class, such as: http://irtsectraining.nih.gov/
 * Know that Internet-connected devices are always under attack. See: http://cybermap.kaspersky.com/
-* Take responsibility for your security. Don't just expect IT, your ISP, or your vendor to do it for you. 
+* Take responsibility for your own security. Don't just expect IT, your ISP, or your vendor to do it for you. 
+* Maintain your computer just like you do your car or yourself. If you neglect any of these, they will eventually fail.
+* Exercise caution when installing *anything*, especially 'free' or 'shareware' software hosted by popular, often glitzy download sites.
+* Some software installers come bundled with stuff you don't want so it's best to actually look at and read the prompts rather than just clicking next, next, next.
+* If you are prompted to update software, make sure it is a legitimate prompt and then agree to the update. Be wary of fake updaters for plugins like some bogus Flash updaters which will install malware.
+* Don't assume that your family or coworkers practice safe computing. Helping them will help yourself.
 * Your workplace may *require* you do actively take certain security measures and operate your computing equipment according to specific practices such as those listed here. Find out what those measures and practices are and put them into action.
+* Regarding any suspicious computing event or security-related incident, if in doubt, check first with your IT support staff, or, if you have no IT support, then with the designated information security officer for your organization, if any, or with your supervisor or manager, or else with a *knowledgeable* coworker or friend, etc., your Internet service provider, software or computer vendor, or, at the very least, consider doing some investigation on the matter using reliable Internet sources.
 
 ## Concepts
 
