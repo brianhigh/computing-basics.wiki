@@ -33,8 +33,9 @@ Imagine you are a researcher in a science or engineering department at a major r
 ### Software and Support Questions
 
 * Will you need any software installed on that server, such as an operating system and data processing applications? What are those? Most with commercial licenses will require that you budget for this extra cost.
+* How long will the system be in service? Can the warranty be extended to meet your requirements?
 * You should also strongly consider a support contract for your hardware and software. This may cost roughly 10-30% per year. Are you willing to pay this or face being "unsupported" by the vendor?
-* Will you need any custom software developed? Who will write this and how much will it cost? Will they continue to support it. Expect to pay roughly four times the initial development costs or more for code maintenance.
+* Will you need any custom software developed? Who will write this code and how much will it cost? Will the developer continue to support it for the duration of the research project? If the software is developed internally, what happens if the developer leaves the organization? Will they continue to support their code? Under what terms? Expect to pay roughly four times the initial development costs or more for code maintenance.
 * Who will maintain (perform updates, upgrades, repairs, monitoring) of this server?
 * Who will be the primary contact person in the research group for ongoing support issues?
 
@@ -49,7 +50,6 @@ Imagine you are a researcher in a science or engineering department at a major r
 * What are the hosting requirements? Where will this server be hosted? How much will that cost?
 * Power (UPS, generator, redundant circuits, conditioned power)? Cooling? Physical security?
 * Will the server need to be expandable? Will you need more storage later? Long-term data archival?
-* How long will the system be in service? Can the warranty be extended to meet your requirements? 
 * Who will maintain the server and perform backups?
 * What are the decommissioning requirements?
 * What spare parts can you afford to purchase? Will those be purchased now, or will money be set aside for this?
@@ -69,9 +69,10 @@ Imagine you are a researcher in a science or engineering department at a major r
 * What are the security requirements for the project?
 * Will you be storing personally-identifying (subject/patient) information? How will that be de-identified?
 * Will more sensitive data need to be stored and accessed differently than less sensitive data? How will this be managed? Within an application or by the operating system?
+* Will anyone (like software developers or database administrators) need special administrative access to the server? Will they also be certified to access any sensitive data?
 * Will the server need to be compliant with any government standards such as HIPAA or FISMA?
 
-### Collaboration Questions
+### Collaboration and Access Questions
 
 * Will you need to share research data with others? What kind of access will they need? Who will manage that access (accounts, passwords, group memberships)?
 * Will the server use local user accounts or will it tie into some central accounts system within the organization? Will this account system include accounts for all collaborators, even those who come from outside of the organization? How will those people be able to access the server?
