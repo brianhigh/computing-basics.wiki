@@ -26,31 +26,58 @@ How quickly you need your results, will impact CPU and disk performance needs. T
 
 The other factor impacting CPU, is the tool selected. A single-threaded tool for example, will benefit most from a high clock speed (GHz) CPU with just a few cores. Whereas a heavily multi-threaded tool, will benefit from many cores, of modest clock speed. To best determine the CPU needs of whatever software you use, you'll want to check the documentation or with the software's vendor.
 
-## An Example Scenario
+## An Example Scenario: Server Purchase
 
-Imagine you are a faculty member of a science department at a major research university. You want a new server for a new research study to do data analysis. You look at some websites and see that the server prices are just within your budget. So, you go the IT dept. and ask them to make the purchase. Here are some of the questions your IT person might ask.
+Imagine you are a researcher in a science or engineering department at a major research university. You want a new server for a new research study in order to perform data analysis. You look at some websites and see that the server prices are just within your budget. So, you go the IT dept. and ask them to make the purchase. Here are some of the questions your IT person might ask.
+
+### Software and Support Questions
 
 * Will you need any software installed on that server, such as an operating system and data processing applications? What are those? Most with commercial licenses will require that you budget for this extra cost.
 * You should also strongly consider a support contract for your hardware and software. This may cost roughly 10-30% per year. Are you willing to pay this or face being "unsupported" by the vendor?
 * Will you need any custom software developed? Who will write this and how much will it cost? Will they continue to support it. Expect to pay roughly four times the initial development costs or more for code maintenance.
+* Who will maintain (perform updates, upgrades, repairs, monitoring) of this server?
+* Who will be the primary contact person in the research group for ongoing support issues?
+
+### Performance and Reliability Questions
+
+* What are the uptime/availability requirements?
+* Will you need load balancing, clustering or other high-availability features?
 * Will you need high speed network connection or data connections?
+
+### Hosting and Maintenance Questions
+
+* What are the hosting requirements? Where will this server be hosted? How much will that cost?
+* Power (UPS, generator, redundant circuits, conditioned power)? Cooling? Physical security?
+* Will the server need to be expandable? Will you need more storage later? Long-term data archival?
+* How long will the system be in service? Can the warranty be extended to meet your requirements? 
+* Who will maintain the server and perform backups?
+* What are the decommissioning requirements?
+* What spare parts can you afford to purchase? Will those be purchased now, or will money be set aside for this?
+
+### Data Storage, Management and Backup Questions
+
 * What kind of data storage requirements will you have? 
 * Will you need backups? Off-site? Encrypted? 
 * Have you budgeted for the cost of backups? Are you prepared to purchase backup hardware and software?
 * How much data will need to be backed-up and ho often? Will you need (incremental) snapshots? 
 * How long will backups need to be archived?
+* What are the data management requirements? Does your research grant specify any?
+* What are your data retention and data destruction requirements?
+
+### Security and Compliance Questions
+
 * What are the security requirements for the project?
 * Will you be storing personally-identifying (subject/patient) information? How will that be de-identified?
 * Will more sensitive data need to be stored and accessed differently than less sensitive data? How will this be managed? Within an application or by the operating system?
-* What are the data management requirements? Does your research grant specify any?
 * Will the server need to be compliant with any government standards such as HIPAA or FISMA?
+
+### Collaboration Questions
+
 * Will you need to share research data with others? What kind of access will they need? Who will manage that access (accounts, passwords, group memberships)?
 * Will the server use local user accounts or will it tie into some central accounts system within the organization? Will this account system include accounts for all collaborators, even those who come from outside of the organization? How will those people be able to access the server?
-* What are the uptime/availability requirements?
-* Will you need load balancing, clustering or other high-availability features?
-* What are the hosting requirements? Power (UPS, generator, redundant circuits, conditioned power)? Cooling? Physical security?
-* Will the server need to be expandable? Will you need more storage later? Long-term data archival?
-* What are your data retention and data destruction requirements?
-* How long will the system be in server? Who will maintain it over that time? Decommissioning requirements?
-* What spare parts can you afford to purchase? Will those be purchased now, or will money be set aside for this?
-* Are you prepared for all of these additional costs to equal or exceed the cost of the server itself?
+* Will all access be from campus or will some form of remote access (VPN, SSH, SFTP, Remote Desktop, etc.) be required?
+* If collaborators need access to sensitive data, how will they be certified to access that data? How will the IT people know who is or not certified when granting access to data? 
+
+### Final Questions
+
+* Are you prepared for all of these additional costs to equal or exceed the cost of the server itself? Have you budgeted for all of this? Who approves charges to that budget and what is the budget number?
