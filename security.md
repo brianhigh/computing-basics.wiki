@@ -37,6 +37,33 @@
 * There is no reason why you should limit your practices to only those commonly known by "the masses".
 * Consider investigating and utilizing the practices, tools and techniques of the professionals.
 
+## Best Practices
+
+* Keep software updated, especially anti-virus.
+* Secure devices with locks, passwords, encryption, and host firewalls.
+* Don't share computer accounts. Make sure everyone has their own accounts.
+* Use strong passwords, changed regularly.
+* Avoid using the same password on multiple systems.
+* If your passwords must be "written down", protect them with encryption in a password manager.
+* Avoid telling your applications to "remember" your password. 
+* Don't use personal facts (such as birth date, birth place, etc) for answering security questions. A large number of personal facts are public record or readily available via social media.
+* As an alternative, give answers that don't actually answer the question, e.g. if they ask for birth place, give them the color blue.
+* Log out or lock your screen when unattended. Otherwise someone could walk up and impersonate you - or worse.
+* Only use administrative accounts for specific administrative tasks.
+* Know your data, safeguard it, and back it up regularly to multiple locations.
+* Purge data that you don't need to keep. Otherwise it is just a liability.
+* Check email links before clicking on them. Attachments and web links can hide attacks.
+* If you receive a questionable attachment from someone you know, it's a good idea to contact them via a known contact method to confirm they sent it, before opening it.
+* Check for the lock icon and https:// on web pages.
+* Use privacy and security settings with social media.
+* Assume anything you post online can be read by anyone and can never be deleted.
+* Once a document (or any file) has been shared or sent, you've lost control of it; regardless of whatever security software like Acrobat offers.
+* Before sharing something, be sure you can trust the recipient to honor any restrictions placed on it.
+* Take a basic computing security class, such as: http://irtsectraining.nih.gov/
+* Know that Internet-connected devices are always under attack. See: http://cybermap.kaspersky.com/
+* Take responsibility for your security. Don't just expect IT, your ISP, or your vendor to do it for you. 
+* Your workplace may *require* you do actively take certain security measures and operate your computing equipment according to specific practices such as those listed here. Find out what those measures and practices are and put them into action.
+
 ## Concepts
 
 ### Encryption
@@ -62,13 +89,20 @@
 * So, with a simpler system where there is a shared key, you need to send the key using some other means where there is no reasonable chance that someone might intercept it. For lower-security needs, a telephone call might suffice, or meeting in person, or using a secure web server (e.g., with a one-time web link) as a means for key exchange. 
 * Don't ever email passwords unless you use encryption like GnuPG to protect the password. However, if you have this type of encryption set up with the recipient, then you could just use GnuPG to encrypt the file and dispense with the need to encrypt a password. That is the whole point of public key cryptography systems like GnuPG.
 
-### Software Controls (Configuration)
+### Software (Logical) Controls
+
+* Accounts, passwords, groups, roles, ACLs, encryption
+* Application design (input data validation, views)
 
 ### Physical Controls
+
+* Doors, locks, cameras, alarms, security guards, visitor log
 
 ## Insecurity
 
 * Nothing is completely secure. You have to determine what you are trying to protect and what you need to protect it from, then manage that risk in a practical way that you can affordable.
+* A computer with an Internet connection is constantly under attack. Automated "bots" are constantly scanning all internet addresses, including the one your computer is using, to find open "ports", or network services. 
+* These attackers are hoping that your system has a buggy or misconfigured service that can be exploited to take control of your system and use it for finding more vulnerable systems, sending spam, phishing messages, malware, harvesting passwords, etc.
 
 ### System Compromises
 
