@@ -18,10 +18,12 @@
 
 ### Personal Risk Analysis
 
-* Ask yourself, "What do I have which I need to protect? How valuable is are those things to me?"
-* You should consider the value of your property, your personal safety, your legal identity, your social reputation, your financial assets, your employment status, and your career. All of those, and those of your friends, family members, coworkers, employer, etc. are all valuable assets which you may put at risk with your online activity.
-* Consider risks such as identify theft, compromised bank accounts, stolen credit card numbers, stolen account credentials, falling for phishing or investment scams, computer virus infections, loss of data, internet stalking, disclosure of personal information resulting in social embarrassment, discrimination, persecution, hate crimes, loss of employment, personal injury, or possibly death.
-* Now modify your computing practices to manage those risks. 
+* Ask yourself, "What do I have which I need to protect? How valuable are those things to me?"
+* Consider the value of your property, your personal safety, your legal identity, your social reputation, your financial assets, your employment status, and your career/future. All of those, and those of your friends, family members, coworkers, employer, etc. are all valuable assets which you may put at risk with your online activity.
+* Consider threats such as identify theft, compromised bank accounts, stolen credit card numbers, stolen account credentials, investment scams, computer virus infections, loss of data, internet stalking, and disclosure of personal information resulting in social embarrassment, discrimination, persecution, hate crimes, loss of employment, property theft, or personal injury.
+* Evaluate how vulnerable you might be to each of those threats. This depends largely on your behavior.
+* You can estimate the risks you face as the product of [Threat × Vulnerability × Asset Value](http://en.wikipedia.org/wiki/IT_risk).
+* Now modify your behavior (including computing practices and online habits) to manage those risks. 
 
 ## Tools and Techniques
 
