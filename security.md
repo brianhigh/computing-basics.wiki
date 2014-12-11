@@ -65,7 +65,7 @@
 * Don't share computer accounts. Make sure everyone has their own accounts.
 * Use strong passwords.
 * Change a password promptly if you have any indication that it may have been compromised.
-* Changing passwords regularly may be required if password expiration policies are enforced.
+* Changing passwords regularly may be required if [password expiration](http://en.wikipedia.org/wiki/Password_policy#Password_duration) policies are enforced.
 * Avoid using the same password on multiple systems.
 * If your passwords must be "written down", protect them with encryption in a password manager.
 * Avoid telling your applications to "remember" your password. 
