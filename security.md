@@ -47,7 +47,7 @@
 
 ## Best Practices
 
-Note: For some of the best practices listed here, the [University of Washington's Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page was used as a reference. The rest came directly from our [contributors](https://github.com/brianhigh/computing-basics) and their professional and personal experiences. You are encouraged to compare this list against the many available online and think critically about any security advice you read or receive. This information is provided for educational purposes only. For details, see our [license and disclaimer](https://github.com/brianhigh/computing-basics/blob/master/LICENSE).
+The majority of the "best practices" listed below came directly from our [contributors](https://github.com/brianhigh/computing-basics), based on their professional and personal experiences, as well as their general knowledge of the practices commonly promoted by information security professionals. The [University of Washington's Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page was also consulted as a reference. You are encouraged to compare this list against the many available online. Think critically about any security advice you read or receive, from any source. This information is provided for educational purposes only. Please see our [license and disclaimer](https://github.com/brianhigh/computing-basics/blob/master/LICENSE) if you are in any way unclear about this.
 
 ### Software Installation and Updates
 
