@@ -6,7 +6,7 @@ Computing Resource Management is making the best use of computing resources such
 
 ## Estimating CPU, RAM, and Storage Needs
 
-### Know You Data
+### Know Your Data
 
 The first step in resource planning is determining how much data you'll be working with. How that's determined depends on where the data is coming from. If it's from an instrument, take a single sample, and
 just multiply how many samples you'll take. It's a good idea to include a margin of error, perhaps 10 to 20% extra, just in case. If the data is coming from an outside source, they may have a rough idea, if they've
