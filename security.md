@@ -13,7 +13,7 @@
 
 ## Manage Risks
 
-* People generally underestimate risks which they cannot see, especially those which are abstract.
+* Like the old adage, "out of sight, out of mind", risks not seen are easier to ignore.
 * Make an effort to see the practical risks of various online behaviors and how they might put you at risk personally, financially, and socially.
 
 ### Personal Risk Assessment
