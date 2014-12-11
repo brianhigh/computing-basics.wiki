@@ -47,15 +47,17 @@
 
 ## Best Practices
 
-The majority of the "best practices" listed below came directly from our [contributors](https://github.com/brianhigh/computing-basics), based on their professional and personal experiences, as well as their general knowledge of the practices commonly promoted by information security professionals. The [University of Washington's Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page was also consulted as a reference. You are encouraged to compare this list against the many available online. Think critically about any security advice you read or receive, from any source. This information is provided for educational purposes only. Please see our [license and disclaimer](https://github.com/brianhigh/computing-basics/blob/master/LICENSE) if you are in any way unclear about this.
+The majority of the "best practices" listed below came directly from our [contributors](https://github.com/brianhigh/computing-basics), based on their professional and personal experiences, as well as their general knowledge of the practices commonly promoted by information security professionals. The [University of Washington's Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page was also consulted as a reference. You are encouraged to compare this list against the many available online. 
+
+Think critically about any security advice you read or receive, from any source. This information is provided for educational purposes only. Please see our [license and disclaimer](https://github.com/brianhigh/computing-basics/blob/master/LICENSE) if you are unclear about this.
 
 ### Software Installation and Updates
 
-* Keep software updated, especially anti-virus.
+* Keep software updated, especially anti-virus software.
 * Maintain your computer just like you do your car or yourself. If you neglect any of these, they will eventually fail.
 * Exercise caution when installing *anything*, especially 'free' or 'shareware' software hosted by popular, often glitzy download sites.
 * Some software installers come bundled with stuff you don't want so it's best to actually look at and read the prompts rather than just clicking next, next, next.
-* If you are prompted to update software, make sure it is a legitimate prompt and then agree to the update. Be wary of fake updaters for plugins like some bogus Flash updaters which will install malware.
+* If you are prompted to update software, make sure it is a legitimate prompt before you agree to the update. Be wary of fake updaters for plugins, like bogus "Flash" updaters which may install malware.
 
 ### Physical Security
 
@@ -65,7 +67,7 @@ The majority of the "best practices" listed below came directly from our [contri
 
 * Log out or lock your screen when unattended. Otherwise someone could walk up and impersonate you - or worse.
 * Don't share computer accounts. Make sure everyone has their own accounts.
-* Use strong passwords.
+* Use strong passwords. This means ones which are very long and/or very random.
 * Change a password promptly if you have any indication that it may have been compromised.
 * Changing passwords regularly may be required if [password expiration](http://en.wikipedia.org/wiki/Password_policy#Password_duration) policies are enforced.
 * Avoid using the same password on multiple systems.
@@ -88,9 +90,9 @@ The majority of the "best practices" listed below came directly from our [contri
 * Check email links before clicking on them. Attachments and web links can hide attacks.
 * If you receive a questionable attachment from someone you know, it's a good idea to contact them via a known contact method to confirm they sent it, before opening it.
 * Check for the lock icon and https:// on web pages.
-* Use privacy and security settings with social media.
 * Assume anything you post online can be read by anyone and can never be deleted.
-* Once a document (or any file) has been shared or sent, you've lost control of it; regardless of whatever security software like Acrobat offers.
+* Configure the security and privacy settings on your social media accounts to limit exposure of personal information.
+* Once a document (or any file) has been shared or sent, you've lost control of it.
 * Before sharing something, be sure you can trust the recipient to honor any restrictions placed on it.
 
 ### Security Culture, Training, and Help
