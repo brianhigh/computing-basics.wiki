@@ -70,7 +70,7 @@ Imagine you are a researcher in a science or engineering department at a major r
 * Will you be storing personally-identifying (subject/patient) information? How will that be de-identified?
 * Will more sensitive data need to be stored and accessed differently than less sensitive data? How will this be managed? Within an application or by the operating system?
 * Will anyone (like software developers or database administrators) need special administrative access to the server? Will they also be certified to access any sensitive data?
-* Will the server need to be compliant with any government standards such as HIPAA or FISMA?
+* Will the server need to be compliant with any government standards such as HIPAA or FISMA? If so, are you prepared for the costs and delays involved in meeting compliance, including documentation and auditing? 
 
 ### Collaboration and Access Questions
 
