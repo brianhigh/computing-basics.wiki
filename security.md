@@ -76,6 +76,8 @@
 ### Data Security
 
 * Know your data, safeguard it, and back it up regularly to multiple locations.
+* Encrypt local backups if possible and practical, especially anything sensitive.
+* Encrypt off-site backups, especially those stored on systems that you don't control, like "in the cloud".
 * Purge data that you don't need to keep. Otherwise it is just a liability.
 
 ### Internet Security
