@@ -81,4 +81,4 @@ Imagine you are a researcher in a science or engineering department at a major r
 
 ### Final Questions
 
-* Are you prepared for all of these additional costs to equal or exceed the cost of the server itself? Have you budgeted for all of this? Who approves charges to that budget and what is the budget number?
+* Are you prepared for all of these additional costs to equal or exceed the cost of the server itself? Have you budgeted for all of this? Is there enough money left? If not, then what?
