@@ -47,7 +47,7 @@
 
 ## Best Practices
 
-The majority of the "best practices" listed below came directly from our [contributors](https://github.com/brianhigh/computing-basics), based on their professional and personal experiences, as well as their general knowledge of the practices commonly promoted by information security professionals. The [University of Washington's Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page was also consulted as a reference. You are encouraged to compare this list against the many available online. 
+The majority of the "best practices" listed below came directly from our [contributors](https://github.com/brianhigh/computing-basics), based on their professional and personal experiences, as well as their general knowledge of the practices commonly promoted by information security professionals. The University of Washington's [Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page was also consulted as a reference. You are encouraged to compare this list against the many available online. 
 
 Think critically about any security advice you read or receive, from any source. This information is provided for educational purposes only. Please see our [license and disclaimer](https://github.com/brianhigh/computing-basics/blob/master/LICENSE) if you are unclear about this.
 
@@ -89,9 +89,10 @@ Think critically about any security advice you read or receive, from any source.
 * Know that Internet-connected devices are always under attack. See: http://cybermap.kaspersky.com/
 * Check email links before clicking on them. Attachments and web links can hide attacks.
 * If you receive a questionable attachment from someone you know, it's a good idea to contact them via a known contact method to confirm they sent it, before opening it.
-* Check for the lock icon and https:// on web pages.
+* Check the encryption status of secure web pages with the "lock" icon (near the address bar in your web browser) and confirm that their web addresses begin with the "https://" prefix.
 * Assume anything you post online can be read by anyone and can never be deleted.
 * Configure the security and privacy settings on your social media accounts to limit exposure of personal information.
+* Know that even with tight security and privacy settings you are still exposing yourself to some degree.
 * Once a document (or any file) has been shared or sent, you've lost control of it.
 * Before sharing something, be sure you can trust the recipient to honor any restrictions placed on it.
 
