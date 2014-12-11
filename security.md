@@ -63,7 +63,8 @@
 
 * Log out or lock your screen when unattended. Otherwise someone could walk up and impersonate you - or worse.
 * Don't share computer accounts. Make sure everyone has their own accounts.
-* Use strong passwords. (Changing passwords regularly may also be a requirement in some settings.) 
+* Use strong passwords.
+* Changing passwords regularly may also be required if password expiration policies are enforced.
 * Avoid using the same password on multiple systems.
 * If your passwords must be "written down", protect them with encryption in a password manager.
 * Avoid telling your applications to "remember" your password. 
