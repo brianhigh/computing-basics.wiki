@@ -70,7 +70,7 @@ Think critically about any security advice you read or receive, from any source.
 * Use strong passwords. This means ones which are very long and/or very random.
 * Change a password promptly if you have any indication that it may have been compromised.
 * Changing passwords regularly may be required if [password expiration](http://en.wikipedia.org/wiki/Password_policy#Password_duration) policies are enforced.
-* Avoid using the same password on multiple systems.
+* Don't use the same password for many accounts.
 * If your passwords must be "written down", protect them with encryption in a password manager.
 * Avoid telling your applications to "remember" your password. 
 * Don't use personal facts (such as birth date, birth place, etc) for answering security questions. A large number of personal facts are public record or readily available via social media.
