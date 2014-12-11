@@ -4,6 +4,28 @@
 
 Computing Resource Management is making the best use of computing resources such as CPU, memory, storage space, bandwidth, etc. From a IT project management perspective, this includes areas such as requirements analysis and capacity planning. The idea here is to predict resource requirements ahead of when you actually need them. You don't want to be scrambling for computing power at the last minute. And once the project is going, you want to know how to verify that you do have the resources you actually need and are using them most effectively.
 
+## A General Approach
+
+Pick the right tool for the job.
+
+Workstation or Server, define your goals and scope of the project. Take a hard look at the job at hand, evaluate what it will take accomplish the task cost effectively. 
+
+Take into consideration:
+
+* vendor longevity
+* ease of use
+* budget
+* security
+* user base
+* performance
+* maintenance
+
+Start with software; Find a "tool", application or suite of applications that will meet your project goals without a lot of extras.
+
+Pick an operating system that will run the tool of choice and provide a low total cost of ownership.
+
+Last, pick hardware that will best host your OS and application of choice, will meet the current requirements, and have a high probability to meet the future requirements for the next 5 years.
+
 ## Estimating CPU, RAM, and Storage Needs
 
 ### Know Your Data
