@@ -47,6 +47,8 @@
 
 ## Best Practices
 
+Note: Some of these best practices listed here were found on the [University of Washington's Smart Computing](http://ciso.washington.edu/resources/smart-computing/) page. The rest, like almost all of the content in this document, came directly from our [contributors](https://github.com/brianhigh/computing-basics) and their professional and personal experiences.
+
 ### Software Installation and Updates
 
 * Keep software updated, especially anti-virus.
