@@ -13,7 +13,7 @@
 
 ## Manage Risks
 
-* Like the old adage, "out of sight, out of mind", risks not seen are easier to ignore.
+* Like the old adage, "out of sight, out of mind", risks not seen are easier to ignore. "Ignorance is bliss" ... until it isn't.
 * Make an effort to see the practical risks of various online behaviors and how they might put you at risk personally, financially, and socially.
 
 ### Personal Risk Assessment
