@@ -2,7 +2,15 @@
 
 ## Introduction
 
-Files are stored on a computer in a nested structure of folders and subfolders. Your computing experience can be frustrating if files are not easily found, opened, or saved. We will explore some common issues and offer some suggestions.
+Your computing experience can be frustrating if files are not easily found, opened, or saved. We will explore file-related concepts, some common issues and offer some suggestions.
+
+## File Structures
+
+Files are stored on a computer in a nested structure, or "hierarchy", of folders (also called "directories") and subfolders. A subfolder is just a folder which is organized within (or "below") another ("parent") folder. Folders can be nested many levels deep. 
+
+The topmost folder is sometimes called the "root" of the folder hierarchy. A file placed at that top level is not considered to be in any particular folder. On some computer systems, such as Microsoft Windows, this top level may also be represented as a "drive", but may not actually correlate to a physical disk drive. 
+
+File structures may be stored on the local system hardware, on another system in a network, or distributed across many such systems. File structures are implemented in software as a "filesystem". Hardware devices like hard disks and flash memory devices are formatted with one or more filesystems before files are written to them.
 
 ## File types and formats
 
