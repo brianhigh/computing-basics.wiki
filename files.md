@@ -48,9 +48,38 @@ The advantage of open file formats is that they are more likely to be supported 
 
 ## Default Application
 
+If you try to open a file by clicking on it, your computer will try to guess which application should be used to open it. Most computer operating systems will look at the filename suffix and compare that against its internal database of "associations". 
+
+Some operating systems, such a OSX, may also store an association for the file when it is created, regardless of the filename. Since not all operating systems operate this way, such as Windows, and as this association can be lost during file transfer, files shared with others should have a standard file suffix.
+
+You can train your computer to use certain applications to open certain files or file types. This is called, "setting the default application". You can also simply open a file from within a particular application. This is a handy way to work around a broken or missing association. Some applications know how to open many different types of files.
+
 ## Parsing and Converting
 
+When files are read by an application, they are parsed in some way to bring the file's contents into your computer's memory, as an internal data structure. For the application to know how to parse the file, the file needs to be in a file format that it knows about. 
+
+If an application doesn't know about a particular file type, you will need to convert the format to a format it does know about. While you may change the suffix of the file by renaming it, this will not change the file format. To change the format, you need to convert it to the new format. 
+
+Some applications can open and export files with various formats. This is done using the familiar *File* -> *Open* and *File* -> *Save As" menu options, or similar. 
+
 ## File organization and naming
+
+When storing files on your computer, it really pays to organize the files into a meaningful structure of folders and subfolders. What structure should you use? Assume another person needs to find your files and knows nothing about your folder structure. Create a folder hierarchy starting from general and going deeper into specifics. Try to avoid redundancy in file and path names. This will save you extra work frustration. 
+If your work is project based, try something like this file path:
+
+  projects\{name}\data
+
+The \ represents the levels between folders. So, {name} is an actual project name and "docs" is the folder for the documents relating to that project. If you work is organized by client, or by class, etc., then that should be at a higher level than the topics relating to those high-level divisions. For keeping track of coursework, you might try:
+
+   courses\{name}\assignments
+
+Where {name} would be the actual course name, in this example file path.
+
+As for the naming of individual files, preferences vary, but it is good idea to name the file with a succinct description of what the file is, as distinct from the other files in the folder. Names are a little restricted by allowed characters, those most are allowed these days. File length and path length are also an issue, but the limits are usually not an issue. You can find these limits by looking in the documentation for your operating system.
+
+Here is an example of a problematic file path. Can you guess why?
+
+   misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx
 
 ## File editing and revision
 
