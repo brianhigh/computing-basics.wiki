@@ -60,7 +60,7 @@ When files are read by an application, they are parsed in some way to bring the 
 
 If an application doesn't know about a particular file type, you will need to convert the format to a format it does know about. While you may change the suffix of the file by renaming it, this will not change the file format. To change the format, you need to convert it to the new format. 
 
-Some applications can open and export files with various formats. This is done using the familiar *File* -> *Open* and *File* -> *Save As" menu options, or similar. 
+Some applications can open and export files with various formats. This is done using the familiar *File->Open* and *File->Save As* menu options, or similar. 
 
 ## File organization and naming
 
