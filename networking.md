@@ -6,6 +6,7 @@
 * Network communications are facilitated by various protocols, for example HTTP (web) and SMTP (email), Ethernet, and WiFi.
 * The networking technologies and their protocols are designed to be modular and are organized into several layers.
 * The use of standards (technologies, protocols, frameworks, etc.) makes networking easier to use and troubleshoot. Knowing a little about these standards will help you make better use of computer networks.
+* These technical standards are defined in public documents (RFCs, etc.) and are developed openly by international working groups. Anyone can read these documents to understand the protocols and learn how they work together.
 
 ## Reliability
 
