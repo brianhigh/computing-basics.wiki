@@ -67,11 +67,11 @@ Some applications can open and export files with various formats. This is done u
 When storing files on your computer, it really pays to organize the files into a meaningful structure of folders and subfolders. What structure should you use? Assume another person needs to find your files and knows nothing about your folder structure. Create a folder hierarchy starting from general and going deeper into specifics. Try to avoid redundancy in file and path names. This will save you extra work frustration. 
 If your work is project based, try something like this file path:
 
-  projects\{name}\data
+    projects\{name}\data
 
 The \ represents the levels between folders. So, {name} is an actual project name and "docs" is the folder for the documents relating to that project. If you work is organized by client, or by class, etc., then that should be at a higher level than the topics relating to those high-level divisions. For keeping track of coursework, you might try:
 
-   ```courses\{name}\assignments```
+    courses\{name}\assignments
 
 Where {name} would be the actual course name, in this example file path.
 
@@ -79,7 +79,7 @@ As for the naming of individual files, preferences vary, but it is good idea to 
 
 Here is an example of a problematic file path. Can you guess why?
 
-   ```misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx```
+    misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx
 
 ## File editing and revision
 
