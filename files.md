@@ -71,7 +71,7 @@ If your work is project based, try something like this file path:
 
 The \ represents the levels between folders. So, {name} is an actual project name and "docs" is the folder for the documents relating to that project. If you work is organized by client, or by class, etc., then that should be at a higher level than the topics relating to those high-level divisions. For keeping track of coursework, you might try:
 
-   courses\{name}\assignments
+   ```courses\{name}\assignments```
 
 Where {name} would be the actual course name, in this example file path.
 
@@ -79,7 +79,7 @@ As for the naming of individual files, preferences vary, but it is good idea to 
 
 Here is an example of a problematic file path. Can you guess why?
 
-   misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx
+   ```misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx```
 
 ## File editing and revision
 
