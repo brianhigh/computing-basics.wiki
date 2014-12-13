@@ -13,19 +13,21 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-What are the top tips of all? 
+## What are the top tips of all? 
 
-1. ***Backup!***
+***Backups!***
 
 > *"Without backups, your only choices are faith, worry, and eventual sorrow."*
 
-2. ***Look it up!***
+***Look it up!***
 
 > *"Google<sup>TM</sup> is your friend."*
 
-3. ***Think ahead!***
+***Think ahead!***
 
 > *"Plan for change, allow for failure, budget for maintenance."
+
+## About This
 
 We are compiling a list of basic "things people should know" about
 computing and information technology, generally for professional and
