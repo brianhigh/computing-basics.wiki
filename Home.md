@@ -17,7 +17,7 @@ computing, on various related topics.
 
 ***Backups!***
 
-> *No recent backups? Do it now. Otherwise, your only choices are faith, worry, and eventual sorrow.*
+> *No recent backups? Do it now. Otherwise, gamble, worry, and eventually cry.*
 
 ***Look it up!***
 
