@@ -86,3 +86,13 @@ Here is an example of a problematic file path. Can you guess why?
 ## File sharing and collaboration
 
 ## File corruption and repair
+
+With frequent backups, you should not have to wrestle with repairing corrupt files. Just restore them from backup. But if your backups are not sufficient, make a note to improve them and then try the following approach.
+
+If a file appears to be corrupted, stop what you're doing. The corruption may be caused by a faulty drive or media. In which case, further activity may cause further damage.
+
+1. Scan the drive or media with Windows Disk Check, or on a Mac use Disk Utility. It's also advisable to use a tool like Crystal Disk Info to see if the drive itself is reporting what are known as SMART errors.
+2. If the drive is OK, then the file itself may have been corrupted by an application bug. Some applications "save" temporary copies of files in your computer's temp folder. In which case, it's wise to check it for
+a recent copy.
+3. If there isn't a temporary copy, then try Windows Previous Versions (Shadow Copy), or OS X's Time Machine. If you're fortunate, they'll have been enabled, and may have saved a copy of the file. However, this option generally only applies to files on your computer's hard drive, not on portable media or network storage (which may have its own snapshot and backup systems).
+4. If all else fails, you may have to try repairing the file. The repairing process depends on the format (software used) and version of the file. A search on Google for "repair X files utility", where X is the file type should reveal some options. Popular file types like MS Office usually have some kind of tool on the market.
