@@ -21,7 +21,7 @@ computing, on various related topics.
 
 ***Look it up!***
 
-> *Internet search is your friend. Read the documentation, do as it says, then ask for help.*
+> *Internet search is your friend. Read the docs, do as they say, then ask for help.*
 
 ***Think ahead!***
 
