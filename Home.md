@@ -13,7 +13,7 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-## What are the top tips of all? 
+## What are the top five tips of all? 
 
 ***Backups!***
 
@@ -21,11 +21,15 @@ computing, on various related topics.
 
 ***Look it up!***
 
-> *Search the 'net, read the docs, proceed with caution, ask for help as needed.*
+> *Search the 'net, read the docs, proceed with caution, and ask for help as needed.*
 
 ***Think ahead!***
 
-> *Plan for change, allow for failure, budget for maintenance, expect replacement.*
+> *Plan for change, allow for failure, budget for maintenance, and expect replacement.*
+
+***Pay attention!***
+
+> *Check settings, test scenarios, verify results, automate, and monitor.*
 
 ***It's about the people!***
 
