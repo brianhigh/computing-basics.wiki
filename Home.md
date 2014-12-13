@@ -25,7 +25,11 @@ computing, on various related topics.
 
 ***Think ahead!***
 
-> *Plan for change, allow for failure, budget for maintenance, and manage uncertainty.*
+> *Plan for change, allow for failure, budget for maintenance, expect replacement.*
+
+***It's about the people!***
+
+> *It's not about the technology. Serve the people's needs. Keep sight of their goals.*
 
 ## About This
 
