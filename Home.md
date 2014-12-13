@@ -29,7 +29,7 @@ computing, on various related topics.
 
 ***Pay attention!***
 
-> *Check settings, test scenarios, verify results, automate, and monitor.*
+> *Check settings, test scenarios, verify results, automate reporting, and monitor.*
 
 ***It's about the people!***
 
