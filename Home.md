@@ -16,10 +16,15 @@ computing, on various related topics.
 What are the top tips of all? 
 
 1. ***Backup!***
+
 > *"Without backups, your only choices are faith, worry, and eventual sorrow."*
+
 2. ***Look it up!***
+
 > *"Google<sup>TM</sup> is your friend."*
+
 3. ***Think ahead!***
+
 > *"Plan for change, allow for failure, budget for maintenance."
 
 We are compiling a list of basic "things people should know" about
