@@ -17,15 +17,15 @@ computing, on various related topics.
 
 ***Backups!***
 
-> *"Without backups, your only choices are faith, worry, and eventual sorrow."*
+> *No recent backups? Do it now. Otherwise, your only choices are faith, worry, and eventual sorrow.*
 
 ***Look it up!***
 
-> *"Google<sup>TM</sup> is your friend."*
+> *Internet search is your friend.*
 
 ***Think ahead!***
 
-> *"Plan for change, allow for failure, budget for maintenance."
+> *Plan for change, allow for failure, budget for maintenance.*
 
 ## About This
 
