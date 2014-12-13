@@ -25,7 +25,7 @@ computing, on various related topics.
 
 ***Think ahead!***
 
-> *Plan for change, allow for failure, budget for maintenance, and manage uncertainty*
+> *Plan for change, allow for failure, budget for maintenance, and manage uncertainty.*
 
 ## About This
 
