@@ -13,7 +13,10 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-What is the #1 tip of all? ***If in doubt, look it up!***
+What are the top tips of all? 
+
+1. ***Backups!***
+2. ***Look it up!*** (a.k.a. *Google&#0153; is your friend.*)
 
 We are compiling a list of basic "things people should know" about
 computing and information technology, generally for professional and
