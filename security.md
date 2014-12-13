@@ -86,7 +86,7 @@ Think critically about any security advice you read or receive, from any source.
 
 ### Internet Security
 
-* Know that Internet-connected devices are always under attack. See: http://cybermap.kaspersky.com/
+* Know that Internet-connected devices are always under attack. For example, see: [Kaspersky Cyberthreat Real-time Map](http://cybermap.kaspersky.com/)
 * Check email links before clicking on them. Attachments and web links can hide attacks.
 * If you receive a questionable attachment from someone you know, it's a good idea to contact them via a known contact method to confirm they sent it, before opening it.
 * Check the encryption status of secure web pages with the "lock" icon (near the address bar in your web browser) and confirm that their web addresses begin with the "https://" prefix.
