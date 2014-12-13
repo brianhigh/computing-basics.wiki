@@ -17,15 +17,15 @@ computing, on various related topics.
 
 ***Backups!***
 
-> *No recent backups? Do it now. Otherwise, gamble, worry, and eventually cry.*
+> *No recent backups? Do it now. Otherwise, you gamble, worry, and eventually cry.*
 
 ***Look it up!***
 
-> *Internet search is your friend.*
+> *Internet search is your friend. Read the documentation, do as it says, then ask for help.*
 
 ***Think ahead!***
 
-> *Plan for change, allow for failure, budget for maintenance.*
+> *Plan for change, allow for failure, budget for maintenance, and manage uncertainty*
 
 ## About This
 
