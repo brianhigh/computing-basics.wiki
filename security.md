@@ -99,7 +99,7 @@ Think critically about any security advice you read or receive, from any source.
 ### Security Culture, Training, and Help
 
 * Take responsibility for your own security. Don't just expect IT, your ISP, or your vendor to do it for you. 
-* Take a basic computing security class, such as: http://irtsectraining.nih.gov/
+* Take a basic computing security class, such as: [NIH Information Security and Privacy Training Courses](http://irtsectraining.nih.gov/publicUser.aspx)
 * Don't assume that your family or coworkers practice safe computing. Helping them will help yourself.
 * Your workplace may *require* you do actively take certain security measures and operate your computing equipment according to specific practices such as those listed here. Find out what those measures and practices are and put them into action.
 * Regarding any suspicious computing event or security-related incident, if in doubt, check first with your IT support staff, or, if you have no IT support, then with the designated information security officer for your organization, if any, or with your supervisor or manager, or else with a *knowledgeable* coworker or friend, etc., your Internet service provider, software or computer vendor, or, at the very least, consider doing some investigation on the matter using reliable Internet sources.
