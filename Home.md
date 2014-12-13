@@ -16,7 +16,7 @@ computing, on various related topics.
 What are the top tips of all? 
 
 1. ***Backups!***
-2. ***Look it up!*** (a.k.a. *Google<sup>&#0153;</sup> is your friend.*)
+2. ***Look it up!*** (a.k.a. *"Google<sup>&#0153;</sup> is your friend."*)
 
 We are compiling a list of basic "things people should know" about
 computing and information technology, generally for professional and
