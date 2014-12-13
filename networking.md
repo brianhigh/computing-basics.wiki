@@ -14,7 +14,7 @@
 
 ## Wired vs. Wireless
 
-* All else being equal, a wired (Ethernet) network connection will generally be more reliable, faster, and more secure than a wireless (WiFi) one.
+* All else being equal, a wired (usually Ethernet) network connection will generally be more reliable, faster, and more secure than a wireless (usually WiFi, etc.) one.
 * If you are using a wired connection, but your device also has wireless enabled, you will save energy and possibly improve your network performance by disabling the wireless while you are wired. Some newer devices will do this for you by default, but check on this.
 
 ## Device Management
