@@ -51,6 +51,10 @@ The majority of the "best practices" listed below came directly from our [contri
 
 Think critically about any security advice you read or receive, from any source. This information is provided for educational purposes only. Please see our [license and disclaimer](https://github.com/brianhigh/computing-basics/blob/master/LICENSE) if you are unclear about this.
 
+### Basic Security Essentials
+
+* Secure devices with locks, passwords, encryption, anti-virus software and host firewalls.
+
 ### Software Installation and Updates
 
 * Keep software updated, especially anti-virus software.
@@ -58,10 +62,6 @@ Think critically about any security advice you read or receive, from any source.
 * Exercise caution when installing *anything*, especially 'free' or 'shareware' software hosted by popular, often glitzy download sites.
 * Some software installers come bundled with stuff you don't want so it's best to actually look at and read the prompts rather than just clicking next, next, next.
 * If you are prompted to update software, make sure it is a legitimate prompt before you agree to the update. Be wary of fake updaters for plugins, like bogus "Flash" updaters which may install malware.
-
-### Physical Security
-
-* Secure devices with locks, passwords, encryption, and host firewalls.
 
 ### Accounts and Passwords
 
