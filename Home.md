@@ -45,4 +45,4 @@ academic careers. The target audience is "non-technical", smart people
 who know little or nothing about the technical details of computing, the
 Internet, security, etc. or how any of it actually "works".
 
-See our [file repository](https://github.com/brianhigh/computing-basics) for project-related information.
+See our [file repository](https://github.com/brianhigh/computing-basics) for project-related information and a list of [contrbutors](https://github.com/brianhigh/computing-basics/blob/master/README.md).
