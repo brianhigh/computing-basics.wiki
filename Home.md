@@ -1,9 +1,9 @@
 # Computing Basics
 
-## Main Topics
-
 This is a compilation of *basic* things everyone should know about 
 computing, on various related topics.
+
+## Main Topics
 
 * [Networking](https://github.com/brianhigh/computing-basics/wiki/networking)
 * [Security](https://github.com/brianhigh/computing-basics/wiki/security)
