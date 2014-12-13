@@ -81,11 +81,19 @@ Here is an example of a problematic file path. Can you guess why?
 
     misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx
 
-## File editing and revision
+## File Sharing and Collaboration
 
-## File sharing and collaboration
+Sharing files is common within organizations and among collaborators. Typically workgroups have access to a file server and sharing is simply a matter of working with the files as they are stored there. The idea is to work from a single copy of the file in a central location. This file server is backed up and so the individual users do not need to worry about this detail, nor do they have to pass copies around (e.g., through email). They still have to manage revisions to files which change. 
 
-## File corruption and repair
+Remote access to the file server may be offer via secure file transfer protocols such as SFTP, a virtual private network (VPN), or a virtual "desktop" session like Remote Desktop, VNC, or X2Go. Since file transfer tends to spread copies of the files around onto the computers of the various collaborators, the other remote access options are generally preferred for collaboration and security.
+
+Many people are in the habit of saving a copy of a file when it is time to make a new version, keeping the original as the previous version. While this method works and provides a simple, but crude history of changes, there are other more sophisticated methods, such as "track changes" features and version control systems. Backups should not be used as a versioning system, since system administrators usually use a backup rotation schedule which reuses backup media, replacing older backups with newer ones.
+
+The central file server can also be a third-party "cloud" storage service, such as Dropbox, Google Drive, OneDrive, SharePoint, etc. These services offer a "free" tier and can be very handy due to "apps" for various devices, automatic synch, and design for mobile collaboration. The same concepts of server use mentioned above apply. However, off-site, third-party storage may not meet security, regulatory or service-level requirements. 
+
+The "cloud" services can offer compelling value over traditional file servers in that collaboration features (e.g., co-authoring, portals, workflows) are built-in, providing the experience of an integrated application, not just a file depot. Further, these platforms provide rights-management features in the form of "invites" which greatly facilitates user-controlled sharing.
+
+## File Corruption and Repair
 
 With frequent backups, you should not have to wrestle with repairing corrupt files. Just restore them from backup. But if your backups are not sufficient, make a note to improve them and then try the following approach.
 
