@@ -13,7 +13,7 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-## What are the top five tips of all? 
+### What are the top five computing tips of all? 
 
 ***Backups!***
 
