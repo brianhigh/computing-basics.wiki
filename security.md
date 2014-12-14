@@ -66,9 +66,9 @@ Think critically about any security advice you read or receive, from any source.
 ### Accounts and Passwords
 
 * Log out or lock your screen when unattended. Otherwise someone could walk up and impersonate you - or worse.
-* Don't share computer accounts. Make sure everyone has their own accounts.
-* Use strong passwords. This means ones which are very long and/or very random.
-* Change a password promptly if you have any indication that it may have been compromised.
+* Don't share computer accounts. Make sure everyone has their own accounts. If you have shared your password with someone, change the password immediately.
+* Use strong passwords. This means ones which are very long and/or very random. Mix upper and lower case letters, punctuation symbols and numbers. This increases the difficulty of cracking the password.
+* Change a password promptly if it could have been seen by others, or if there is any indication what your account has been compromised.
 * Changing passwords regularly may be required if [password expiration](http://en.wikipedia.org/wiki/Password_policy#Password_duration) policies are enforced.
 * Don't use the same password for many accounts.
 * If your passwords must be "written down", protect them with encryption in a password manager.
