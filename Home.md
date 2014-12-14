@@ -15,6 +15,8 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
+## tl;dr
+
 ### What are the topmost computing tips? 
 
 ***Backups!***
