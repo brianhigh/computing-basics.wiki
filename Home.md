@@ -15,7 +15,7 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-### What are the top five computing tips of all? 
+### What are the topmost computing tips? 
 
 ***Backups!***
 
@@ -31,11 +31,7 @@ computing, on various related topics.
 
 ***Pay attention!***
 
-> *Check settings, test scenarios, verify results, automate reporting, and monitor.*
-
-***It's about the people!***
-
-> *It's not about the technology. Serve the people's needs. Keep sight of their goals.*
+> *Check your security and privacy settings. Be careful what you download or post online.*
 
 ## About This
 
