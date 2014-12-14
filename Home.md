@@ -21,7 +21,7 @@ computing, on various related topics.
 
 > *No recent backups? Do it now. Otherwise, you gamble, worry, panic, then cry.*
 
-***Look it up!***
+***Be resourceful!***
 
 > *Search the 'net, read the docs, experiment (with caution), and ask for help (if needed).*
 
@@ -32,6 +32,10 @@ computing, on various related topics.
 ***Pay attention!***
 
 > *Check your security and privacy settings. Be careful what you download or post online.*
+
+***Feel the power!***
+
+> *Use keyboard shortcuts to minimize point-n-click. Automate repetitive tasks with scripting.*
 
 ## About This
 
