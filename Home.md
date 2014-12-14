@@ -35,9 +35,13 @@ computing, on various related topics.
 
 ***Get organized!***
 
-> *Store files in sensible hierarchy of folders with meaningful names. Keep it tidy.
+> *Store files in sensible hierarchy of folders with meaningful names. Keep it tidy.*
 
-***Feel the power!***
+***Centralize!***
+
+> *Store shared files on a secure server and minimize passing copies around (by email).*
+
+***Save time and effort!***
 
 > *Use keyboard shortcuts to minimize point-n-click. Automate with scripting and plugins.*
 
