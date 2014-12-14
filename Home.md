@@ -35,7 +35,7 @@ computing, on various related topics.
 
 ***Feel the power!***
 
-> *Use keyboard shortcuts to minimize point-n-click. Automate repetitive tasks with scripting.*
+> *Use keyboard shortcuts to minimize point-n-click. Automate with scripting and plugins.*
 
 ## About This
 
