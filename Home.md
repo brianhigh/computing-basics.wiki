@@ -19,7 +19,7 @@ computing, on various related topics.
 
 ***Backups!***
 
-> *No recent backups? Do it now. Otherwise, you gamble, worry, and eventually cry.*
+> *No recent backups? Do it now. Otherwise, you gamble, worry, panic, then cry.*
 
 ***Look it up!***
 
