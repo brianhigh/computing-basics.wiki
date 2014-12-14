@@ -15,7 +15,7 @@ computing, on various related topics.
 * [Version Control](https://github.com/brianhigh/computing-basics/wiki/version_control)
 * [Programming](https://github.com/brianhigh/computing-basics/wiki/programming)
 
-### tl;dr - What are the topmost computing tips? 
+### tl;dr - In a hurry? Top Tips... 
 
 ***Backups!***
 
@@ -32,6 +32,10 @@ computing, on various related topics.
 ***Pay attention!***
 
 > *Check your security and privacy settings. Be careful what you download or post online.*
+
+***Get organized!***
+
+> *Store files in sensible hierarchy of folders with meaningful names. Keep it tidy.
 
 ***Feel the power!***
 
