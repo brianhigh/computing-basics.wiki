@@ -23,7 +23,7 @@ computing, on various related topics.
 
 ***Look it up!***
 
-> *Search the 'net, read the docs, proceed with caution, and ask for help as needed.*
+> *Search the 'net, read the docs, experiment (with caution), and ask for help (if needed).*
 
 ***Think ahead!***
 
