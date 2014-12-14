@@ -27,7 +27,7 @@ computing, on various related topics.
 
 ***Think ahead!***
 
-> *Plan for change, allow for failure, budget for maintenance, and expect replacement.*
+> *Plan for change, allow for failure, budget for maintenance, and schedule replacement.*
 
 ***Pay attention!***
 
