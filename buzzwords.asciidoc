@@ -3,9 +3,10 @@
 
 The technology world suffers from excessive use of buzzwords (words
 associated with hype, or "buzz"). Someone coins a term that invokes a
-looming problem or magical solution. Soon, the phrase gains momentum
-with media exposure, and soon you see it everywhere. Yet, often, people
-are unsure about what the term really means and why they should care.
+looming problem or seemingly magical solution. Soon, the phrase gains
+momentum with media exposure, and soon you see it everywhere. Yet,
+often, people are unsure about what the term really means and why they
+should care.
 
 === Cloud Computing ===
 
@@ -65,8 +66,8 @@ massively parallel] processing power.
 http://en.wikipedia.org/wiki/Data_science[Data science] is a term
 generally used to refer to statistical data analysis and the
 presentation of results, often visually. In particular, some people use
-"data science" to mean the analysis of _big data_ using techniques such as
-_data mining_ to produce stunning
+"data science" to mean the analysis of _big data_ using techniques such
+as _data mining_ to produce stunning
 http://en.wikipedia.org/wiki/Data_visualization[visualizations]. The
 publishing of such _data products_ is termed
 http://en.wikipedia.org/wiki/Data_journalism[data journalism]. Of
