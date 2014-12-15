@@ -15,8 +15,8 @@ symbol in network diagrams. The cloud represented the "rest of the
 network" or the part of the network lying outside of your organization.
 Usually, this means the Internet. So,
 http://en.wikipedia.org/wiki/Cloud_computing[cloud computing] is using
-servers outside of your organization, often over the Internet. So, this
-is not really that new, but more of a continuing trend.
+servers outside of your organization, often over the Internet. As you
+may realize, this is not really that new, but more of a increasing trend.
 
 You now have several competing services to choose from that present vast
 computing resources as a "commodity". Computing resources may be rented
