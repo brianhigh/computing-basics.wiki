@@ -20,15 +20,15 @@ Computing]
 Control]
 * https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
 
-=== About This ===
+=== About This Resource ===
 
-We are compiling a list of basic "things people should know" about
-computing and information technology, generally for professional and
-academic careers. The target audience is "non-technical", smart people
+This resource contains a compilation of _basic_ things everyone should know about
+computing, on various related topics.
+
+The target audience is "non-technical", smart people
 who know little or nothing about the technical details of computing, the
 Internet, security, etc. or how any of it actually "works".
 
-See our https://github.com/brianhigh/computing-basics[file repository]
-for project-related information, a list of
-https://github.com/brianhigh/computing-basics/blob/master/README.md[contributors], 
-and a https://github.com/brianhigh/computing-basics/raw/master/computing_basics.pdf[PDF version] of the wiki.
+These "must know" basics are in documented in a  
+https://github.com/brianhigh/computing-basics/wiki[wiki] and are also 
+compiled into a https://github.com/brianhigh/computing-basics/raw/master/computing_basics.pdf[PDF ebook].
