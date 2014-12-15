@@ -64,8 +64,7 @@ project through our online
 https://github.com/brianhigh/computing-basics[repository]. We will
 thankfully incorporate your contributions and list you as a contributor
 in our
-https://github.com/brianhigh/computing-basics/blob/master/README.
-asciidoc[README file].
+https://github.com/brianhigh/computing-basics/blob/master/README.asciidoc[README file].
 
 === Copyright, License and Disclaimer ===
 
