@@ -106,12 +106,6 @@ http://ciso.washington.edu/resources/smart-computing/[Smart Computing]
 page was also consulted as a reference. You are encouraged to compare
 this list against the many available online.
 
-Think critically about any security advice you read or receive, from any
-source. This information is provided for educational purposes only.
-Please see our
-https://github.com/brianhigh/computing-basics/blob/master/LICENSE[license
-and disclaimer] if you are unclear about this.
-
 ==== Basic Security Essentials ====
 
 * Secure devices with locks, passwords, encryption, anti-virus software
