@@ -18,57 +18,6 @@ Computing]
 Control]
 * https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
 
-== In a hurry? Top Tips... ==
-
-*_Backups!_*
-
-____
-_No recent backups? Do it now. Otherwise, you gamble, worry, panic, then
-cry._
-____
-
-*_Be resourceful!_*
-
-____
-_Search the 'net, read the docs, experiment (with caution), and ask for
-help (if needed)._
-____
-
-*_Think ahead!_*
-
-____
-_Plan for change, allow for failure, budget for maintenance, and
-schedule replacement._
-____
-
-*_Pay attention!_*
-
-____
-_Check your security and privacy settings. Be careful what you download
-or post online._
-____
-
-*_Get organized!_*
-
-____
-_Store files in sensible hierarchy of folders with meaningful names.
-Keep it tidy._
-____
-
-*_Centralize!_*
-
-____
-_Store shared files on a secure server and minimize passing copies
-around (by email)._
-____
-
-*_Save time and effort!_*
-
-____
-_Use keyboard shortcuts to minimize point-n-click. Automate with
-scripting and plugins._
-____
-
 == About This ==
 
 We are compiling a list of basic "things people should know" about
