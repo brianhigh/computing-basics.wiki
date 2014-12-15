@@ -24,7 +24,8 @@ You now have several competing services to choose from that present vast
 computing resources as a "commodity", like electricity. Computing
 resources may be rented on an as-needed basis to scale to meet varying
 demand. You only pay for the resources you use. You can even run your
-own _virtual_ server in the cloud, through the wonders of
+own http://en.wikipedia.org/wiki/Virtual_machine[virtual machine] in the
+cloud, through the wonders of
 http://en.wikipedia.org/wiki/Virtualization[virtualization], a buzzword
 with its own http://virtualowl.kennesaw.edu/buzzwords.html[family of
 buzzwords].
