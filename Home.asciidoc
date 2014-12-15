@@ -1,9 +1,6 @@
 
 == Computing Basics ==
 
-This is a compilation of _basic_ things everyone should know about
-computing, on various related topics.
-
 === Main Topics ===
 
 * https://github.com/brianhigh/computing-basics/wiki/tldr[Top Tips]
