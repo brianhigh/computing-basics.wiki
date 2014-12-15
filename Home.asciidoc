@@ -21,16 +21,6 @@ We assume that you know how to use a computer and it's accessories to use a web
 browser and create basic office documents. We also assume you are a busy person, 
 either a student or a working professional.
 
-=== About the Authors ===
-
-A https://github.com/brianhigh/computing-basics[community] of computer support 
-professionals, enthusiasts, and our readers have 
-contributed to this resource. Originally compiled by members of the University of 
-Washington's http://mailman13.u.washington.edu/mailman/listinfo/techsupport[TechSupport] 
-email list subscribers, this work continues to be maintained through community effort.
-Please share your feedback with the project through our online https://github.com/brianhigh/computing-basics[repository]. We will thankfully incorporate your contribution and list 
-you as a contributor.
-
 === Fact or Opinion? ===
 
 As we do not generally cite individual authors or reference sources, we should be clear that 
@@ -41,6 +31,16 @@ disagree with an opinion or take issue with something expressed as fact, please 
 views through the "issues" link on our https://github.com/brianhigh/computing-basics[GitHub 
 site]. If you wish to have a more academic or scholarly treatment of this material, we encourage
 you to seek out textbooks, journal articles, and other works from academic authorities.
+
+=== About the Authors ===
+
+A https://github.com/brianhigh/computing-basics[community] of computer support 
+professionals, enthusiasts, and our readers have 
+contributed to this resource. Originally compiled by members of the University of 
+Washington's http://mailman13.u.washington.edu/mailman/listinfo/techsupport[TechSupport] 
+email list subscribers, this work continues to be maintained through community effort.
+Please share your feedback with the project through our online https://github.com/brianhigh/computing-basics[repository]. We will thankfully incorporate your contribution and list 
+you as a contributor.
 
 === Copyright, License and Disclaimer ===
 
