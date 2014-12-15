@@ -92,7 +92,7 @@ routing, NAT, etc., as this knowledge will help your troubleshooting
 efforts immensely, saving a lot of time and frustration (yours and those
 who help you).
 
-==== Troubleshooting tools and techniques ====
+==== Troubleshooting Tools and Techniques ====
 
 If you are having a problem with an application that uses networking,
 such as your web browser or your email client, check networking with
