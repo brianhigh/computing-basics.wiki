@@ -1,6 +1,7 @@
-= Security =
 
-== Introduction ==
+== Security ==
+
+=== Introduction ===
 
 * _Information_ security is about protecting information from
 unauthorized use as well ensuring availability for authorized use.
@@ -10,7 +11,7 @@ devices, networks, services, and data.
 people, policies, training and behavior every bit as much as (and
 arguably much more than) software and hardware.
 
-== Be Smart ==
+=== Be Smart ===
 
 * Some believe that security and convenience are mutually exclusive,
 that as one increases, the other will decrease. The presumption is that
@@ -26,7 +27,7 @@ concepts. Engage in the computing behaviors or "hygiene" which will give
 you the level of security you need while still maintaining the level of
 usability you desire. Be smart.
 
-== Manage Risks ==
+=== Manage Risks ===
 
 * Like the old adage, "out of sight, out of mind", risks not seen are
 easier to ignore. "Ignorance is bliss" ... until it isn't.
@@ -34,7 +35,7 @@ easier to ignore. "Ignorance is bliss" ... until it isn't.
 and how they might put you at risk personally, financially, and
 socially.
 
-=== Personal Risk Assessment ===
+==== Personal Risk Assessment ====
 
 * Ask yourself, "What do I have which I need to protect? How valuable
 are those things to me?"
@@ -57,15 +58,15 @@ Value].
 * Now modify your behavior (including computing practices and online
 habits) to manage those risks.
 
-== Tools and Techniques ==
+=== Tools and Techniques ===
 
-=== "End-users" View ===
+==== "End-users" View ====
 
 * When most computer-savvy people think of computer security, they think
 of: usernames, passwords, anti-virus software, security patches,
 firewalls, and encryption.
 
-=== "Computer Administrators" View ===
+==== "Computer Administrators" View ====
 
 * Computer administrators and other computer professionals will also
 think of configuration: disabling unneeded services and accounts,
@@ -85,7 +86,7 @@ policies, find ways to enforce them, and educate their organization
 about the importance of secure practices. In this way, they encourage a
 culture of secure computing.
 
-=== Your View ===
+==== Your View ====
 
 * Since the practice of security involves addressing risks in all links
 of the chain, you do not want to be the weakest link.
@@ -94,7 +95,7 @@ commonly known by "the masses".
 * Consider investigating and utilizing the practices, tools and
 techniques of the professionals.
 
-== Best Practices ==
+=== Best Practices ===
 
 The majority of the "best practices" listed below came directly from our
 https://github.com/brianhigh/computing-basics[contributors], based on
@@ -111,12 +112,12 @@ Please see our
 https://github.com/brianhigh/computing-basics/blob/master/LICENSE[license
 and disclaimer] if you are unclear about this.
 
-=== Basic Security Essentials ===
+==== Basic Security Essentials ====
 
 * Secure devices with locks, passwords, encryption, anti-virus software
 and host firewalls.
 
-=== Software Installation and Updates ===
+==== Software Installation and Updates ====
 
 * Keep software updated, especially anti-virus software.
 * Maintain your computer just like you do your car or yourself. If you
@@ -130,7 +131,7 @@ clicking next, next, next.
 prompt before you agree to the update. Be wary of fake updaters for
 plugins, like bogus "Flash" updaters which may install malware.
 
-=== Accounts and Passwords ===
+==== Accounts and Passwords ====
 
 * Log out or lock your screen when unattended. Otherwise someone could
 walk up and impersonate you - or worse.
@@ -156,7 +157,7 @@ public record or readily available via social media.
 question, e.g. if they ask for birth place, give them the color blue.
 * Only use administrative accounts for specific administrative tasks.
 
-=== Data Security ===
+==== Data Security ====
 
 * Know your data, safeguard it, and back it up regularly to multiple
 locations.
@@ -167,7 +168,7 @@ don't control, like "in the cloud".
 * Purge data that you don't need to keep. Otherwise it is just a
 liability.
 
-=== Internet Security ===
+==== Internet Security ====
 
 * Know that Internet-connected devices are always under attack. For
 example, see: http://cybermap.kaspersky.com/[Kaspersky Cyberthreat
@@ -191,7 +192,7 @@ control of it.
 * Before sharing something, be sure you can trust the recipient to honor
 any restrictions placed on it.
 
-=== Security Culture, Training, and Help ===
+==== Security Culture, Training, and Help ====
 
 * Take responsibility for your own security. Don't just expect IT, your
 ISP, or your vendor to do it for you.
@@ -212,7 +213,7 @@ with a _knowledgeable_ coworker or friend, etc., your Internet service
 provider, software or computer vendor, or, at the very least, consider
 doing some investigation on the matter using reliable Internet sources.
 
-== Encryption ==
+=== Encryption ===
 
 * Encryption is the encoding and decoding of data.
 * Usually this is done mathematically in software or in specialized
@@ -226,7 +227,7 @@ folders, volumes, and disks.
 * Encryption can encrypt data in transit, creating a protected tunnel
 that unencrypted ("clear text") data can pass through.
 
-=== Network Encryption (in Transit) ===
+==== Network Encryption (in Transit) ====
 
 * Usually passwords are encrypted in transit when logging into a system.
 The system will also store a "password hash" on the system to compare
@@ -250,7 +251,7 @@ status by clicking this icon and viewing the encryption details.
 visit or service you use, look into whether or not encryption is used
 and how you might configure it or validate that it is working.
 
-=== File Encryption (in Storage, at Rest) ===
+==== File Encryption (in Storage, at Rest) ====
 
 * As for encrypting files, you can use the encryption features of
 archiving software like 7-Zip, WinZip, etc., use a more general-purpose
@@ -275,7 +276,7 @@ up with the recipient, then you could just use GnuPG to encrypt the file
 and dispense with the need to encrypt a password. That is the whole
 point of public key cryptography systems like GnuPG.
 
-=== What Encryption Isn't ===
+==== What Encryption Isn't ====
 
 * Encryption is not some "magic pixie dust" that you can sprinkle on
 yourself to make you safe.
@@ -284,7 +285,7 @@ recommended security practices.
 * Don't just rely on one tool like encryption to solve all of your
 problems.
 
-== Insecurity ==
+=== Insecurity ===
 
 * Nothing is completely secure. You have to determine what you are
 trying to protect and what you need to protect it from, then manage that
@@ -299,7 +300,7 @@ system and use it for finding more vulnerable systems, sending spam,
 phishing messages, malware, harvesting passwords, installing trojan
 back-doors, etc.
 
-=== System Compromises ===
+==== System Compromises ====
 
 
 * Assume your system will be compromised and that your data will be
@@ -328,7 +329,7 @@ the system.
 immediately and making a copy of it for analysis, leaving the original
 drive unmodified and disconnected during analysis.
 
-=== Email Insecurity ===
+==== Email Insecurity ====
 
 * Email is not private or secure.
 * Even if your connection to the mail server is encrypted (scrambled) in

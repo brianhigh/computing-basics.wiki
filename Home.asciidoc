@@ -1,9 +1,10 @@
-= Computing Basics =
+
+== Computing Basics ==
 
 This is a compilation of _basic_ things everyone should know about
 computing, on various related topics.
 
-== Main Topics ==
+=== Main Topics ===
 
 * https://github.com/brianhigh/computing-basics/wiki/tldr[Top Tips]
 * https://github.com/brianhigh/computing-basics/wiki/networking[Networking]
@@ -19,7 +20,7 @@ Computing]
 Control]
 * https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
 
-== About This ==
+=== About This ===
 
 We are compiling a list of basic "things people should know" about
 computing and information technology, generally for professional and

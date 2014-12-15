@@ -1,6 +1,7 @@
-= Resource Management =
 
-== Introduction ==
+== Resource Management ==
+
+=== Introduction ===
 
 Computing Resource Management is making the best use of computing
 resources such as CPU, memory, storage space, bandwidth, etc. From a IT
@@ -11,7 +12,7 @@ scrambling for computing power at the last minute. And once the project
 is going, you want to know how to verify that you do have the resources
 you actually need and are using them most effectively.
 
-== A General Approach ==
+=== A General Approach ===
 
 Pick the right tool for the job.
 
@@ -39,9 +40,9 @@ Last, pick hardware that will best host your OS and application of
 choice, will meet the current requirements, and have a high probability
 to meet the future requirements for the next 5 years.
 
-== Estimating CPU, RAM, and Storage Needs ==
+=== Estimating CPU, RAM, and Storage Needs ===
 
-=== Know Your Data ===
+==== Know Your Data ====
 
 The first step in resource planning is determining how much data you'll
 be working with. How that's determined depends on where the data is
@@ -51,7 +52,7 @@ margin of error, perhaps 10 to 20% extra, just in case. If the data is
 coming from an outside source, they may have a rough idea, if they've
 provided similar data to someone else.
 
-=== Know Your Tools ===
+==== Know Your Tools ====
 
 Once you have the amount of data, it's possible to work out some rough
 ideas on other resources needed. However, two more questions must
@@ -66,7 +67,7 @@ process data in chunks from disk. If you can't change tools, then if
 your dataset is, say 64GB in size, you'll be needing 70GB+ RAM to cover
 data and overhead.
 
-=== Know Your Performance Requirements ===
+==== Know Your Performance Requirements ====
 
 How quickly you need your results, will impact CPU and disk performance
 needs. The faster you need your results, the faster the CPU and disk
@@ -81,7 +82,7 @@ benefit from many cores, of modest clock speed. To best determine the
 CPU needs of whatever software you use, you'll want to check the
 documentation or with the software's vendor.
 
-== An Example Scenario: Server Purchase ==
+=== An Example Scenario: Server Purchase ===
 
 Imagine you are a researcher in a science or engineering department at a
 major research university. You want a new server for a new research
@@ -90,7 +91,7 @@ see that the server prices are just within your budget. So, you go the
 IT dept. and ask them to make the purchase. Here are some of the
 questions your IT person might ask.
 
-=== Software and Support Questions ===
+==== Software and Support Questions ====
 
 * Will you need any software installed on that server, such as an
 operating system and data processing applications? What are those? Most
@@ -113,14 +114,14 @@ this server?
 * Who will be the primary contact person in the research group for
 ongoing support issues?
 
-=== Performance and Reliability Questions ===
+==== Performance and Reliability Questions ====
 
 * What are the uptime/availability requirements?
 * Will you need load balancing, clustering or other high-availability
 features?
 * Will you need high speed network connections or data connections?
 
-=== Hosting and Maintenance Questions ===
+==== Hosting and Maintenance Questions ====
 
 * What are the hosting requirements? Where will this server be hosted?
 How much will that cost?
@@ -133,7 +134,7 @@ later? Long-term data archival?
 * What spare parts can you afford to purchase? Will those be purchased
 now, or will money be set aside for this?
 
-=== Data Storage, Management and Backup Questions ===
+==== Data Storage, Management and Backup Questions ====
 
 * What kind of data storage requirements will you have?
 * Will you need backups? Off-site? Encrypted?
@@ -146,7 +147,7 @@ purchase backup hardware and software?
 specify any?
 * What are your data retention and data destruction requirements?
 
-=== Security and Compliance Questions ===
+==== Security and Compliance Questions ====
 
 * What are the security requirements for the project?
 * Will you be storing personally-identifying (subject/patient)
@@ -161,7 +162,7 @@ to access any sensitive data?
 such as HIPAA or FISMA? If so, are you prepared for the costs and delays
 involved in meeting compliance, including documentation and auditing?
 
-=== Collaboration and Access Questions ===
+==== Collaboration and Access Questions ====
 
 * Will you need to share research data with others? What kind of access
 will they need? Who will manage that access (accounts, passwords, group
@@ -177,7 +178,7 @@ server?
 certified to access that data? How will the IT people know who is or not
 certified when granting access to data?
 
-=== Final Questions ===
+==== Final Questions ====
 
 * Are you prepared for all of these additional costs to equal or exceed
 the cost of the server itself? Have you budgeted for all of this? Is

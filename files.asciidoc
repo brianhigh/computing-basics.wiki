@@ -1,12 +1,13 @@
-= Files =
 
-== Introduction ==
+== Files ==
+
+=== Introduction ===
 
 Your computing experience can be frustrating if files are not easily
 found, opened, or saved. We will explore file-related concepts, some
 common issues and offer some suggestions.
 
-== File and Folders ==
+=== File and Folders ===
 
 Files are stored on a computer in a nested structure, or "hierarchy", of
 folders (also called "directories") and subfolders. A subfolder is just
@@ -25,9 +26,9 @@ structures are implemented in software as a "filesystem". Hardware
 devices like hard disks and flash memory devices are formatted with one
 or more filesystems before files are written to them.
 
-== File types and formats ==
+=== File types and formats ===
 
-=== Text Files ===
+==== Text Files ====
 
 A computer file may be "text" or "binary". Text files are strings of
 characters from a standard character (such as ASCII).
@@ -45,7 +46,7 @@ a "suffix", usually a dot/period (.) followed with some characters
 representing the file type such as txt, csv, tsv, html, html, xml, c,
 py, pl, R, etc.
 
-=== Binary Files ===
+==== Binary Files ====
 
 Instead of using just "plain text" characters, a file can also contain a
 mixture of characters or other non-character data, such as multimedia
@@ -69,7 +70,7 @@ case with many popular multimedia formats, while others are privately
 defined by vendors for use by their specific applications or products
 and are not well supported by other products.
 
-=== Open versus Proprietary File Formats ===
+==== Open versus Proprietary File Formats ====
 
 If development of these formats is private and closed, the formats are
 often referred to as "proprietary". Alternatively, file format standards
@@ -85,7 +86,7 @@ developers may "reverse-engineer" closed formats to write applications
 which allow some degree of interoperability, they may not guarantee full
 compatibility.
 
-== Default Application ==
+=== Default Application ===
 
 If you try to open a file by clicking on it, your computer will try to
 guess which application should be used to open it. Most computer
@@ -104,7 +105,7 @@ You can also simply open a file from within a particular application.
 This is a handy way to work around a broken or missing association. Some
 applications know how to open many different types of files.
 
-== Parsing and Converting ==
+=== Parsing and Converting ===
 
 When files are read by an application, they are parsed in some way to
 bring the file's contents into your computer's memory, as an internal
@@ -121,7 +122,7 @@ Some applications can open and export files with various formats. This
 is done using the familiar _File->Open_ and _File->Save As_ menu
 options, or similar.
 
-== File organization and naming ==
+=== File organization and naming ===
 
 When storing files on your computer, it really pays to organize the
 files into a meaningful structure of folders and subfolders. What
@@ -163,7 +164,7 @@ Here is an example of a problematic file path. Can you guess why?
 misc\stuff\joe's files\joe's work files\temp\DON'T DELETE ME!\project 1\May\project 2\old\pics\joe.xlsx
 ----
 
-== File Sharing and Collaboration ==
+=== File Sharing and Collaboration ===
 
 Sharing files is common within organizations and among collaborators.
 Typically workgroups have access to a file server and sharing is simply
@@ -204,7 +205,7 @@ application, not just a file depot. Further, these platforms provide
 rights-management features in the form of "invites" which greatly
 facilitates user-controlled sharing.
 
-== File Corruption and Repair ==
+=== File Corruption and Repair ===
 
 With frequent backups, you should not have to wrestle with repairing
 corrupt files. Just restore them from backup. But if your backups are

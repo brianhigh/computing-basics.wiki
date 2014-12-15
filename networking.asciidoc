@@ -1,6 +1,7 @@
-= Networking =
 
-== Introduction ==
+== Networking ==
+
+=== Introduction ===
 
 * Computers, phones, tablets, etc. communicate using wired and/or
 wireless networks, for example the network known as "the Internet".
@@ -16,7 +17,7 @@ and are developed openly by international working groups. Anyone can
 read these documents to understand the protocols and learn how they work
 together.
 
-== Reliability ==
+=== Reliability ===
 
 * Computer networks are useful, but not entirely reliable. If it is
 really important that a communication is made, then email, text, etc.,
@@ -25,7 +26,7 @@ communication if reliability is important. Although using computers or
 the Internet may be a convenient way to communicate, it may not be the
 best way in certain circumstances.
 
-== Wired vs. Wireless ==
+=== Wired vs. Wireless ===
 
 * All else being equal, for a typical computer workstation or laptop, a
 wired (e.g, Ethernet) network connection will generally be more
@@ -35,7 +36,7 @@ enabled, you will save energy and possibly improve your network
 performance by disabling the wireless while you are wired. Some newer
 devices will do this for you by default, but check on this.
 
-== Device Management ==
+=== Device Management ===
 
 * Keep your devices up-to-date on security patches, plugins, firmware,
 anti-virus, etc. While this is a standard security practice, it will
@@ -51,9 +52,9 @@ encryption available, and use a complex password featuring case
 sensitivity and special characters for both the router's WiFi network
 and the router's administrative features.
 
-== Troubleshooting ==
+=== Troubleshooting ===
 
-=== General Concepts ===
+==== General Concepts ====
 
 * Do network troubleshooting starting with the devices closest to your
 machine and then moving outward. For example, try accessing your own
@@ -86,7 +87,7 @@ routing, NAT, etc., as this knowledge will help your troubleshooting
 efforts immensely, saving a lot of time and frustration (yours and those
 who help you).
 
-=== Troubleshooting tools and techniques ===
+==== Troubleshooting tools and techniques ====
 
 * If you are having a problem with an application that uses networking,
 such as your web browser or your email client, check networking with
@@ -113,7 +114,7 @@ provide you with Internet access. It's own connection to "the outside"
 may be down, it may require some sort of authentication (or payment), or
 it may simply not be configured properly.
 
-=== Performance ===
+==== Performance ====
 
 * If your wireless connection is slow, check on the quality of the
 connection (how many "bars") and also consider interference (from
