@@ -1,7 +1,7 @@
 == Main Topics ==
 
-* Home[Introduction]
-* tldr[Top Tips]
+* https://github.com/brianhigh/computing-basics/wiki/Home[Introduction]
+* https://github.com/brianhigh/computing-basics/wiki/tldr[Top Tips]
 * https://github.com/brianhigh/computing-basics/wiki/networking[Networking]
 * https://github.com/brianhigh/computing-basics/wiki/security[Security]
 * https://github.com/brianhigh/computing-basics/wiki/resource_management[Resource
