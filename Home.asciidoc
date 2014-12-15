@@ -1,63 +1,80 @@
 
 == Introduction ==
 
-This resource contains a compilation of _basic_ things everyone should 
-know about computing, on various related topics. The intent is to provide 
-a relatively concise guide to the essentials of computing which will make 
-the most impact in improving your computing experience.
+This resource contains a compilation of _basic_ things everyone should
+know about computing, on various related topics. The intent is to
+provide a relatively concise guide to the essentials of computing which
+will make the most impact in improving your computing experience.
 
-These "must know" basics are in documented in a https://github.com/brianhigh/computing-basics/wiki[wiki] and are also compiled into an ebook (https://github.com/brianhigh/computing-basics/raw/master/computing_basics.pdf[PDF] and https://github.com/brianhigh/computing-basics/raw/master/computing_basics.epub[EPUB]). Find the latest version of this document online at: https://github.com/brianhigh/computing-basics/wiki
+These "must know" basics are in documented in a
+https://github.com/brianhigh/computing-basics/wiki[wiki] and are also
+compiled into an ebook
+(https://github.com/brianhigh/computing-basics/raw/master/
+computing_basics.pdf[PDF] and
+https://github.com/brianhigh/computing-basics/raw/master/
+computing_basics.epub[EPUB]). Find the latest version of this document
+online at: https://github.com/brianhigh/computing-basics/wiki
 
 === Intended Audience ===
 
-The target audience is "non-technical", smart people
-who know little or nothing about the technical details of computing, the
-Internet, security, etc. or how any of it actually "works".
+The target audience is "non-technical", smart people who know little or
+nothing about the technical details of computing, the Internet,
+security, etc. or how any of it actually "works".
 
-We assume that you know how to use a computer and it's accessories to use a web 
-browser and create basic office documents. We also assume you are a busy person, 
-either a student or a working professional.
+We assume that you know how to use a computer and it's accessories to
+use a web browser and create basic office documents. We also assume you
+are a busy person, either a student or a working professional.
 
 === Fact or Opinion? Just our 2¢ ===
 
-This work is a compilation of opinions, freely offered by our contributors. See the next section for 
-details. Additional explanatory material has been added to provide context and to "fill in the 
-blanks" by summarizing widely understood, general computing concepts. 
+This work is a compilation of opinions, freely offered by our
+contributors. See the next section for details. Additional explanatory
+material has been added to provide context and to "fill in the blanks"
+by summarizing widely understood, general computing concepts.
 
-As we do not generally cite 
-individual contributors or reference sources, we should be clear that the views expressed in this 
-resource are essentially opinions. While we may link certain terms to Wikipedia entries and other other 
-online works, we do so only for your convenience. We hope that you take the time to look up terms 
-you do not understand or are unclear about. 
+As we do not generally cite individual contributors or reference
+sources, we should be clear that the views expressed in this resource
+are essentially opinions. While we may link certain terms to Wikipedia
+entries and other other online works, we do so only for your
+convenience. We hope that you take the time to look up terms you do not
+understand or are unclear about.
 
-If you disagree with an opinion or take issue with 
-something expressed as fact, please share your views through the "issues" link on our 
-https://github.com/brianhigh/computing-basics[GitHub site]. If you wish to have a more academic or 
-scholarly treatment of this material, we encourage you to seek out textbooks, journal articles, and 
-other works from academic authorities. 
+If you disagree with an opinion or take issue with something expressed
+as fact, please share your views through the "issues" link on our
+https://github.com/brianhigh/computing-basics[GitHub site]. If you wish
+to have a more academic or scholarly treatment of this material, we
+encourage you to seek out textbooks, journal articles, and other works
+from academic or industry authorities.
 
-Think critically about any computing opinions or advice you read or receive, from any
-source. This information is provided for educational purposes only. Please see our
-https://github.com/brianhigh/computing-basics/blob/master/LICENSE[license
-and disclaimer] if you are unclear about this.
+Think critically about any computing opinions or advice you read or
+receive, from any source. This information is provided for educational
+purposes only. Please see our
+https://github.com/brianhigh/computing-basics/blob/master/LICENSE[
+license and disclaimer] if you are unclear about this.
 
 === About the Authors ===
 
-A https://github.com/brianhigh/computing-basics[community] of computer support 
-professionals, enthusiasts, and our readers have 
-contributed to this resource. Originally compiled by members of the University of 
-Washington's http://mailman13.u.washington.edu/mailman/listinfo/techsupport[TechSupport] 
-email list subscribers, this work continues to be maintained through community effort.
-Please share your feedback with the project through our online https://github.com/brianhigh/computing-basics[repository]. We will thankfully incorporate your contributions and list 
-you as a contributor in our https://github.com/brianhigh/computing-basics/blob/master/README.asciidoc[README file].
+A https://github.com/brianhigh/computing-basics[community] of computer
+support professionals, enthusiasts, and our readers have contributed to
+this resource. Originally compiled by members of the University of
+Washington's
+http://mailman13.u.washington.edu/mailman/listinfo/techsupport[
+TechSupport] email list subscribers, this work continues to be
+maintained through community effort. Please share your feedback with the
+project through our online
+https://github.com/brianhigh/computing-basics[repository]. We will
+thankfully incorporate your contributions and list you as a contributor
+in our
+https://github.com/brianhigh/computing-basics/blob/master/README.
+asciidoc[README file].
 
 === Copyright, License and Disclaimer ===
 
 Copyright © The https://github.com/brianhigh/computing-basics[Computing
 Basics Team]. This information is provided for educational purposes
 only. See
-https://github.com/brianhigh/computing-basics/blob/master/LICENSE[LICENSE]
-for more information.
+https://github.com/brianhigh/computing-basics/blob/master/LICENSE[
+LICENSE] for more information.
 https://creativecommons.org/licenses/by/4.0/[Creative Commons
 Attribution 4.0 International Public License].
 
