@@ -1,4 +1,4 @@
-Find latest version of this document online at:
+The latest version of this document is online at:
 https://github.com/brianhigh/computing-basics/wiki Copyright © The
 https://github.com/brianhigh/computing-basics[Computing Basics Team].
 This information is provided for educational purposes only. See
