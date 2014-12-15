@@ -1,0 +1,91 @@
+Computing Basics
+----------------
+
+This is a compilation of _basic_ things everyone should know about
+computing, on various related topics.
+
+Main Topics
+~~~~~~~~~~~
+
+*
+https://github.com/brianhigh/computing-basics/wiki/networking[Networking]
+* https://github.com/brianhigh/computing-basics/wiki/security[Security]
+*
+https://github.com/brianhigh/computing-basics/wiki/resource_management[Resource
+Management]
+* https://github.com/brianhigh/computing-basics/wiki/files[Files]
+* https://github.com/brianhigh/computing-basics/wiki/data[Data]
+* https://github.com/brianhigh/computing-basics/wiki/big_data[Big Data]
+*
+https://github.com/brianhigh/computing-basics/wiki/cloud_computing[Cloud
+Computing]
+*
+https://github.com/brianhigh/computing-basics/wiki/version_control[Version
+Control]
+*
+https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
+
+In a hurry? Top Tips...
+^^^^^^^^^^^^^^^^^^^^^^^
+
+*_Backups!_*
+
+______________________________________________________________________________
+_No recent backups? Do it now. Otherwise, you gamble, worry, panic, then
+cry._
+______________________________________________________________________________
+
+*_Be resourceful!_*
+
+__________________________________________________________________________________________
+_Search the 'net, read the docs, experiment (with caution), and ask for
+help (if needed)._
+__________________________________________________________________________________________
+
+*_Think ahead!_*
+
+_______________________________________________________________________________________
+_Plan for change, allow for failure, budget for maintenance, and
+schedule replacement._
+_______________________________________________________________________________________
+
+*_Pay attention!_*
+
+________________________________________________________________________________________
+_Check your security and privacy settings. Be careful what you download
+or post online._
+________________________________________________________________________________________
+
+*_Get organized!_*
+
+___________________________________________________________________________________
+_Store files in sensible hierarchy of folders with meaningful names.
+Keep it tidy._
+___________________________________________________________________________________
+
+*_Centralize!_*
+
+______________________________________________________________________________________
+_Store shared files on a secure server and minimize passing copies
+around (by email)._
+______________________________________________________________________________________
+
+*_Save time and effort!_*
+
+________________________________________________________________________________________
+_Use keyboard shortcuts to minimize point-n-click. Automate with
+scripting and plugins._
+________________________________________________________________________________________
+
+About This
+~~~~~~~~~~
+
+We are compiling a list of basic "things people should know" about
+computing and information technology, generally for professional and
+academic careers. The target audience is "non-technical", smart people
+who know little or nothing about the technical details of computing, the
+Internet, security, etc. or how any of it actually "works".
+
+See our https://github.com/brianhigh/computing-basics[file repository]
+for project-related information and a list of
+https://github.com/brianhigh/computing-basics/blob/master/README.md[contrbutors].
