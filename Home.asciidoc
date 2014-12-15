@@ -22,9 +22,11 @@ either a student or a working professional.
 
 This work is a compilation of opinions, freely offered by our contributors. See the next section for 
 details. Additional explanatory material has been added to provide context and to "fill in the 
-blanks" by summarizing widely understood, general computing concepts. As we do not generally cite 
+blanks" by summarizing widely understood, general computing concepts. 
+
+As we do not generally cite 
 individual contributors or reference sources, we should be clear that the views expressed in this 
-resource are mostly opinions. While we may link certain terms to Wikipedia entries and other other 
+resource are essentially opinions. While we may link certain terms to Wikipedia entries and other other 
 online works, we do so only for your convenience. We hope that you take the time to look up terms 
 you do not understand or are unclear about. 
 
