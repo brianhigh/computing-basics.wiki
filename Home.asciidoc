@@ -48,8 +48,8 @@ professionals, enthusiasts, and our readers have
 contributed to this resource. Originally compiled by members of the University of 
 Washington's http://mailman13.u.washington.edu/mailman/listinfo/techsupport[TechSupport] 
 email list subscribers, this work continues to be maintained through community effort.
-Please share your feedback with the project through our online https://github.com/brianhigh/computing-basics[repository]. We will thankfully incorporate your contribution and list 
-you as a contributor.
+Please share your feedback with the project through our online https://github.com/brianhigh/computing-basics[repository]. We will thankfully incorporate your contributions and list 
+you as a contributor in our https://github.com/brianhigh/computing-basics/blob/master/README.asciidoc[README file].
 
 === Copyright, License and Disclaimer ===
 
