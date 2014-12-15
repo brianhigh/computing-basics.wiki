@@ -1,11 +1,9 @@
-Computing Basics
-----------------
+= Computing Basics =
 
 This is a compilation of _basic_ things everyone should know about
 computing, on various related topics.
 
-Main Topics
-~~~~~~~~~~~
+== Main Topics ==
 
 * https://github.com/brianhigh/computing-basics/wiki/networking[Networking]
 * https://github.com/brianhigh/computing-basics/wiki/security[Security]
@@ -20,60 +18,58 @@ Computing]
 Control]
 * https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
 
-In a hurry? Top Tips...
-^^^^^^^^^^^^^^^^^^^^^^^
+== In a hurry? Top Tips... ==
 
 *_Backups!_*
 
-______________________________________________________________________________
+____
 _No recent backups? Do it now. Otherwise, you gamble, worry, panic, then
 cry._
-______________________________________________________________________________
+____
 
 *_Be resourceful!_*
 
-__________________________________________________________________________________________
+____
 _Search the 'net, read the docs, experiment (with caution), and ask for
 help (if needed)._
-__________________________________________________________________________________________
+____
 
 *_Think ahead!_*
 
-_______________________________________________________________________________________
+____
 _Plan for change, allow for failure, budget for maintenance, and
 schedule replacement._
-_______________________________________________________________________________________
+____
 
 *_Pay attention!_*
 
-________________________________________________________________________________________
+____
 _Check your security and privacy settings. Be careful what you download
 or post online._
-________________________________________________________________________________________
+____
 
 *_Get organized!_*
 
-___________________________________________________________________________________
+____
 _Store files in sensible hierarchy of folders with meaningful names.
 Keep it tidy._
-___________________________________________________________________________________
+____
 
 *_Centralize!_*
 
-______________________________________________________________________________________
+____
 _Store shared files on a secure server and minimize passing copies
 around (by email)._
-______________________________________________________________________________________
+____
 
 *_Save time and effort!_*
 
-________________________________________________________________________________________
+____
 _Use keyboard shortcuts to minimize point-n-click. Automate with
 scripting and plugins._
-________________________________________________________________________________________
+____
 
-About This
-~~~~~~~~~~
+== About This ==
 
 We are compiling a list of basic "things people should know" about
 computing and information technology, generally for professional and
