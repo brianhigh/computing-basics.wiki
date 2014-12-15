@@ -305,9 +305,9 @@ back-doors, etc.
 
 * Assume your system will be compromised and that your data will be
 accessed without authorization. With this attitude, you will be
-motivated take realistic measures to protect your systems and data
-instead of simply relying on faith in some product or feature or
-worrying without actually doing something about it.
+motivated to take realistic measures to protect your systems and data
+instead of simply relying on faith in some product or feature -- or
+just worrying without actually doing something about it.
 * This is where getting serious about backups comes in, especially
 encrypted, off-site backups allowing you to perform a "bare metal
 restore" -- reinstalling the entire system from a backup onto a new,
