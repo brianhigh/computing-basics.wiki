@@ -21,9 +21,13 @@ may realize, this is not really that new, but more of a increasing
 trend.
 
 You now have several competing services to choose from that present vast
-computing resources as a "commodity". Computing resources may be rented
-on an as-needed basis to scale to meet varying demand. You only pay for
-the resources you use.
+computing resources as a "commodity", like electricity. Computing
+resources may be rented on an as-needed basis to scale to meet varying
+demand. You only pay for the resources you use. You can even run your
+own _virtual_ server in the cloud, through the wonders of
+http://en.wikipedia.org/wiki/Virtualization[virtualization], a buzzword
+with its own http://virtualowl.kennesaw.edu/buzzwords.html[family of
+buzzwords].
 
 So, the attraction is not having to buy, house, and maintain hardware,
 networking, and in some cases, software. Potential downsides are lack of
@@ -56,7 +60,8 @@ data.
 http://en.wikipedia.org/wiki/Data_mining[Data mining] is looking for
 patterns in a very large data set. Imagine trying to find the "needles
 in a haystack" of huge volumes of data. Much of this is enabled by very
-low cost, parallel computing.
+low cost, https://en.wikipedia.org/wiki/Parallel_computing[parallel
+computing].
 
 The limiting factor here becomes the network because you can only move
 so much data in a given time frame. Here you may turn to _cloud
