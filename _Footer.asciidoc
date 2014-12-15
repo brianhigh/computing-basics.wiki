@@ -1,0 +1,8 @@
+Find latest version of this document online at:
+https://github.com/brianhigh/computing-basics/wiki Copyright © The
+https://github.com/brianhigh/computing-basics[Computing Basics Team].
+This information is provided for educational purposes only. See
+https://github.com/brianhigh/computing-basics/blob/master/LICENSE[LICENSE]
+for more information.
+https://creativecommons.org/licenses/by/4.0/[Creative Commons
+Attribution 4.0 International Public License].
