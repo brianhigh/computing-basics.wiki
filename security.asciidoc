@@ -101,7 +101,7 @@ why you should limit your practices to only those commonly known by "the
 masses". Consider investigating and utilizing the practices, tools and 
 techniques of the professionals.
 
-=== Best Practices Tips ===
+=== Best Practices ===
 
 The majority of the "best practices" listed below came directly from our
 https://github.com/brianhigh/computing-basics[contributors], based on
