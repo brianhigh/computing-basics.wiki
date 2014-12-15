@@ -30,4 +30,4 @@ Internet, security, etc. or how any of it actually "works".
 
 See our https://github.com/brianhigh/computing-basics[file repository]
 for project-related information and a list of
-https://github.com/brianhigh/computing-basics/blob/master/README.md[contrbutors].
+https://github.com/brianhigh/computing-basics/blob/master/README.md[contributors].
