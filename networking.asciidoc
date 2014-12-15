@@ -53,7 +53,7 @@ and configure the highest encryption available, and use a complex password
 featuring case sensitivity and special characters for both the router's 
 WiFi network and the router's administrative features.
 
-=== Troubleshooting ===
+=== Troubleshooting Tips ===
 
 ==== General Concepts ====
 
