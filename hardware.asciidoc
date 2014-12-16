@@ -62,6 +62,15 @@ port (colored black or white) will work, you will not get the extra
 http://en.wikipedia.org/wiki/List_of_device_bit_rates#Peripheral[speed] 
 advantage of USB 3.0 if you use a USB 2.0 port.
 
+Video connections can also be critical. While the connector shape will clearly 
+indicate which port to use, you may need an adapter to connect the computer with 
+the screen or projector. There are are a lot of 
+http://en.wikipedia.org/wiki/List_of_video_connectors[different types of video connectors] 
+in use, but basically they come down to three of the most popular: VGA, DVI, and HDMI. 
+Apple devices often use http://support.apple.com/en-us/HT3235[miniature video connectors], 
+which means you need to carry around 
+your adapters with you if you plan to connect to a device with a larger connector.
+
 === Memory and Storage ===
 
 People often become confused when discussing computer storage and
