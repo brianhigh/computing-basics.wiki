@@ -3,6 +3,7 @@
 # Run this bash script to create a PDF book of Computing Basics wiki.
 # Tested on Ubuntu 14.04. Requires asciidoc and dblatex packages.
 # Tested on OS X 10.9.5, using asciidoc and dblatex from MacPorts.
+# Tested on Windows 7, using Cygwin and asciidoc, dblatex and texlive.
 #
 # Before running, clone the wiki prepository and enter that folder.
 #  $ git clone https://github.com/brianhigh/computing-basics.wiki.git
@@ -28,5 +29,7 @@ cat Header.asciidoc \
     buzzwords.asciidoc \
     > computing_basics.asciidoc
 
-a2x --conf-file=a2x.conf -d book -f pdf computing_basics.asciidoc
-a2x --conf-file=a2x.conf -d book -f epub computing_basics.asciidoc
+a2x --no-xmllint --conf-file=a2x.conf -d book \
+    -f pdf computing_basics.asciidoc
+a2x --no-xmllint --conf-file=a2x.conf -d book \
+    -f epub computing_basics.asciidoc
