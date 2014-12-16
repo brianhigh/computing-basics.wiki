@@ -75,7 +75,7 @@ memory] http://en.wikipedia.org/wiki/USB_flash_drive["sticks"] and
 http://en.wikipedia.org/wiki/Optical_disc_drive[optical disc drives],
 since these are often inserted only when needed.
 
-=== Avoiding Confusion ===
+=== Avoid Confusion ===
 
 When your computer gives you an error message say, "Out of memory", the
 computer probably means that it has filled your _volatile memory_,
