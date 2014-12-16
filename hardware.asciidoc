@@ -27,8 +27,8 @@ http://en.wikipedia.org/wiki/Parallel_processing[parallel] (at the same
 time). As circuitry gets smaller, CPU designers are able to fit more
 cores in a CPU. A computer may also have a
 http://en.wikipedia.org/wiki/Graphics_processing_unit[graphics
-processing unit (GPU)] to render graphics such as video animation and
-other tasks.
+processing unit (GPU)] to render graphics such as video animation and 
+perform other delegated tasks.
 
 === Peripherals ===
 
