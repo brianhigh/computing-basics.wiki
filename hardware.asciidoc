@@ -50,8 +50,15 @@ feed information into the computer or deliver it from the computer.
 Examples are keyboards, pointing devices (like "mice"), monitors
 (screens), speakers, etc. Many peripherals connect to the computer using
 a http://en.wikipedia.org/wiki/USB[Universal Serial Bus (USB)]
-connector. USB ports can vary in speed, so if speed matters, check your
-computer's specifications to make sure your ports meet your needs.
+connector. 
+
+USB ports can vary in speed, so if speed matters, check your
+computer's specifications to make sure your ports meet your needs. For example, 
+if you have a USB 3.0 device, you would want to plug it into a USB 3.0 port on 
+your computer, usually colored blue (matching the plug). While a USB 2.0 
+port (colored black) will work, you will not get the extra 
+http://en.wikipedia.org/wiki/List_of_device_bit_rates#Peripheral[speed] 
+advantage of USB 3.0 if you use a USB 2.0 port.
 
 === Memory and Storage ===
 
