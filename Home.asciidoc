@@ -33,7 +33,7 @@ computing concepts. This material is provided by our contributors, based
 primarily on their own experience of providing computing support and accumulating 
 general computing knowledge over the years.
 
-As we do not generally cite individual contributors or reference specific 
+As we do not typically cite individual contributors or reference specific 
 sources, we should be clear that the views expressed in this resource
 are essentially "just our our 2¢". While we may link certain terms to Wikipedia
 articles and other other online works, we do so only for your convenience. We 
