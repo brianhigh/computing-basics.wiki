@@ -53,7 +53,7 @@ ____
 *_Make it snappy!_*
 
 ____
-_Install more RAM or close files and applications to free memory 
+_Install more RAM and close files and apps to free memory 
 and speed up your computer._
 ____
 
