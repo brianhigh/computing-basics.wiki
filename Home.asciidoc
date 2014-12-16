@@ -61,10 +61,9 @@ http://mailman13.u.washington.edu/mailman/listinfo/techsupport[
 TechSupport] email list subscribers, this work continues to be
 maintained through community effort. Please share your feedback with the
 project through our online
-https://github.com/brianhigh/computing-basics[repository]. We will
-thankfully incorporate your contributions and list you as a contributor
-in our
-https://github.com/brianhigh/computing-basics/blob/master/README.asciidoc[README file].
+https://github.com/brianhigh/computing-basics[repository]. If we incorporate 
+your contributions into the wiki, we will list you as a contributor
+in our https://github.com/brianhigh/computing-basics/blob/master/README.asciidoc[README file].
 
 === Copyright, License and Disclaimer ===
 
