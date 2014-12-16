@@ -42,11 +42,10 @@ your data.
 * *_Support_*: You have to go through the cloud service provider 
 if something isn't working the way you expect it to work. 
 
-* *_Reliability_*: You have to depend on your network connection 
-to the cloud services and the Internet infrastructure that your 
-connection relies upon. 
+* *_Availability_*: You have to depend on your network connection 
+to the cloud service. This effects both reliability and performance.
 
-Some people even consider "the cloud" as simply another name for "the
+Some people consider "the cloud" as just another name for "the
 network" or "not my computer". In any case, the notion of _cloud
 computing_ involves some degree of "outsourcing" of computing resources
 and accessing those resources through the network.
