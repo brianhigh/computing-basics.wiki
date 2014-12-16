@@ -49,3 +49,11 @@ ____
 _Use keyboard shortcuts to minimize point-n-click. Automate with
 scripting and plugins._
 ____
+
+*_Make it snappy!_*
+
+____
+_Install more RAM or close files and applications to free memory 
+and speed up your computer._
+____
+
