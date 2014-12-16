@@ -94,9 +94,9 @@ So, memory really isn't _storage_ in the common sense, as whatever is
 there won't stay there very long. Instead people usually just call it
 _memory_. The most common type of main, volatile memory is
 http://en.wikipedia.org/wiki/Random-access_memory[random access memory
-(RAM)]. _Random access_ means you can access any particular block of
+(RAM)]. _Random access_ means you can, in principle, access any particular block of
 memory you want _at random_ -- without having to sequentially search for
-it. RAM is installed in your computer packaged as
+it. RAM is installed in your computer packaged as 
 http://en.wikipedia.org/wiki/Integrated_circuit[chips], often on a
 http://en.wikipedia.org/wiki/Memory_module[memory module] containing
 many chips.
