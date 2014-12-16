@@ -14,9 +14,9 @@ few of them by peering through the clouds.
 === Cloud Computing ===
 
 The notion of "the cloud" in computing comes from the use of a cloud
-symbol in network diagrams. The cloud represented the "rest of the
-network" or the part of the network lying outside of your organization.
-Usually, this means the Internet. So,
+symbol in network diagrams. The cloud symbol represents the "rest of the
+network" or the part of the network lying outside of your organization or 
+your network diagram. Usually, this "outside" means the Internet. So,
 http://en.wikipedia.org/wiki/Cloud_computing[cloud computing] is using
 servers outside of your organization, often over the Internet. As you
 may realize, this is not really that new, but more of a increasing
