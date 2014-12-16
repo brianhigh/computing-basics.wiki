@@ -36,7 +36,8 @@ all clamped together in one unit. The hotter the chip, the greater the need
 for cooling. Some CPUs offer http://en.wikipedia.org/wiki/Frequency_scaling[frequency scaling] 
 which allows the chip to speed up as needed. As it speeds up, it heats up, and 
 this may trigger the fan to increase speed (and noise) to keep up the cooling. 
-If your computer revs-up to make a loud vacuum-cleaner noise, this is why. This 
+
+If your computer "revs-up" to make a loud vacuum-cleaner noise, this is why. This 
 increasing of CPU and fan speed is in response to greater processing, which is 
 caused by a program that is doing a lot of work, like rendering video, or getting 
 stuck in a buggy processing loop. Sometimes the computer becomes unresponsive when 
