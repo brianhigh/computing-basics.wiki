@@ -53,7 +53,6 @@ ____
 *_Make it snappy!_*
 
 ____
-_Close files and apps to free memory and install more RAM to 
-speed up your computer._
+_Speed up your computer by closing idle apps and installing more memory (RAM)._
 ____
 
