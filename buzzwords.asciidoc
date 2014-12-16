@@ -33,11 +33,18 @@ with its own http://virtualowl.kennesaw.edu/buzzwords.html[family of
 buzzwords].
 
 So, the attraction is not having to buy, house, and maintain hardware,
-networking, and in some cases, software. Potential downsides are lack of
-control; you have to go through an outside organization if something
-isn't working the way you expect it to work. You also have to depend on
-your network connection to the cloud services and the Internet
-infrastructure that your connection relies upon.
+networking, and in some cases, software. The potential downsides all 
+relate to "lack of control". 
+
+* *_Security_*: You have to trust the cloud service provider with 
+your data.
+
+* *_Support_*: You have to go through the cloud service provider 
+if something isn't working the way you expect it to work. 
+
+* *_Reliability_*: You have to depend on your network connection 
+to the cloud services and the Internet infrastructure that your 
+connection relies upon. 
 
 Some people even consider "the cloud" as simply another name for "the
 network" or "not my computer". In any case, the notion of _cloud
