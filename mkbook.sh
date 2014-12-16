@@ -24,6 +24,7 @@ echo "= Computing Basics =" > Header.asciidoc
 cat Header.asciidoc \
     Home.asciidoc \
     tldr.asciidoc \
+    hardware.asciidoc \
     networking.asciidoc \
     security.asciidoc \
     resource_management.asciidoc \
