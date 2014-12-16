@@ -49,13 +49,14 @@ have to retool your work flow as your needs grow.
 
 === "Up-front" Data Planning Advice ===
 
-* Determine up-front how important the data will be and treat it
+Determine _up-front_ how important the data will be and treat it
 accordingly. Take backups seriously and design and implement the best
 automated backup system you can afford, then regularly audit and test
 backups to make sure you can restore from them. Without good backups,
 you are one small mishap away from major disaster. Who wants to live
 like that?
-* Determine up-front how the data will be accessed. Strongly consider
+
+Determine _up-front_ how the data will be accessed. Strongly consider
 formatting your data for easy automated processing by using simple
 tabular structures of rows and columns in common, flexible file formats.
 Realize that you may want to collaborate with others and consider
@@ -66,8 +67,10 @@ version will overwrite the whole file. Manually merging changes can be
 extremely difficult and error-prone. Linking separate files together
 properly can be challenging without specialized tools like relational
 databases.
-* Determine up-front how long the data will be around, and what the
+
+Determine _up-front_ how long the data will be around, and what the
 plans will be when it's no longer useful. If the plan is to create
 500,000 files/week for a decade, do the math and figure out if it's
 practical to store and analyze these files before you're in year 8 and
 things start falling apart. (True story).
+
