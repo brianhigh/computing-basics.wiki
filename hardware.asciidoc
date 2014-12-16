@@ -121,8 +121,8 @@ You should now see that the causes and remedies of memory and storage errors
 are entirely separate and help to clarify the differences between the
 two. 
 
-* Memory = RAM = short term = faster = "working memory" = close to free
-* Storage = drives = long term = slower = "file storage" = delete to free
+* *_Memory_* = RAM = _short term_ = faster = "working memory" = _close_ stuff to free it up
+* *_Storage_* = drives = _long term_ = slower = "file storage" = _delete_ stuff to free it up
 
 However, now that we are clear on the distinction between memory
 and storage, we have to mention the one feature, just to confuse you, called
