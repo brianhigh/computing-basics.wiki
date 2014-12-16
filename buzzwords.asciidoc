@@ -4,10 +4,12 @@
 The technology world suffers from excessive use of buzzwords (words
 associated with hype, or "buzz"). Someone coins a term to describe a
 looming problem or seemingly magical solution. The term or phrase gains
-momentum with media exposure, and soon you see it everywhere. Yet,
-often, people are unsure about what the term actually means or if it
+momentum with media exposure, and soon you see it everywhere. 
+
+Yet, often, people are unsure about what the term actually means or if it
 really matters. Relentless exposure to the ill-defined hype results in
-the modern malady known as _buzzword fatigue_.
+the modern malady known as _buzzword fatigue_. We will help clarify a
+few of them by peering through the clouds.
 
 === Cloud Computing ===
 
