@@ -6,7 +6,7 @@
 Computer hardware consists of the computer itself, and any
 http://en.wikipedia.org/wiki/Peripheral[peripherals]. The computer,
 whether it is a http://en.wikipedia.org/wiki/Desktop_computer[desktop]
-or http://en.wikipedia.org/wiki/Laptop[laptop], contains the "brains" --
+or a http://en.wikipedia.org/wiki/Laptop[laptop], contains the "brains" --
 the http://en.wikipedia.org/wiki/Central_processing_unit[central
 processing unit (CPU)] -- and the components needed to feed it, such as
 a http://en.wikipedia.org/wiki/Power_supply[power supply],
@@ -71,12 +71,19 @@ http://en.wikipedia.org/wiki/Integrated_circuit[chips], often on a
 http://en.wikipedia.org/wiki/Memory_module[memory module] containing
 many chips.
 
-==== Storage (Drives) ====
+==== Storage (Folders) ====
 
 A slower, but more permanent type of "long term memory" is called
 http://en.wikipedia.org/wiki/Computer_data_storage#Secondary_storage[
 secondary storage]. This is what people more often refer to simply as
-_storage_. Files are stored in "storage". Examples of storage devices
+_storage_. Files are stored in folders, or more generally, "storage". 
+
+The folders are logical containers which are physically implemented in 
+storage devices. These may be connected to your local computer or may 
+reside in a server on the network. Network storage containers may also 
+be referred to as "shares", "volumes", "exports", or "network drives". 
+
+Examples of physical storage devices
 are http://en.wikipedia.org/wiki/Hard_disk_drive[hard disk drives] and
 http://en.wikipedia.org/wiki/Solid-state_drive[solid state drives].
 These devices are usually installed within the case of the computer and
@@ -93,7 +100,7 @@ since these are often inserted only when needed.
 === Avoid Confusion ===
 
 * *_Memory_* = RAM = _short term_ = faster = "working memory" = _close_ stuff to free it up
-* *_Storage_* = drives = _long term_ = slower = "file storage" = _delete_ stuff to free it up
+* *_Storage_* = folders = _long term_ = slower = "file storage" = _delete_ stuff to free it up
 
 When your computer gives you an error message say, "Out of memory", the
 computer probably means that it has filled your _volatile memory_,
@@ -108,10 +115,11 @@ freeing it. You can free memory by closing applications, files, and
 can make a huge impact in computer performance.
 
 Alternatively, if you receive a "disk full" error, this means that your
-hard disk (storage) is full. Sometimes the disk fills when an
+storage (hard disk) is full -- you have exceeded its capacity or your 
+storage quota. Sometimes your available storage space fills when an
 application is buggy and writes way more data to the disk than it
-should. More often, people will their hard drives with files over time,
-until eventually there is no more room. When this happens, software can
+should. More often, people will fill their hard drives with files over time,
+until eventually there is no more room left. When this happens, software can
 no longer write to the storage and will usually either halt with an
 error message or keep trying causing strange delays. People usually free
 up storage space by removing old or temporary files no longer needed, or
