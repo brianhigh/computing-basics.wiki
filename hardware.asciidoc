@@ -55,9 +55,10 @@ connector.
 
 USB ports can vary in speed, so if speed matters, check your
 computer's specifications to make sure your ports meet your needs. For example, 
-if you have a USB 3.0 device, you would want to plug it into a USB 3.0 port on 
+if you have a http://en.wikipedia.org/wiki/USB#USB_3.0[USB 3.0] device, you 
+would want to plug it into a USB 3.0 port on 
 your computer, usually colored blue (matching the plug). While a USB 2.0 
-port (colored black) will work, you will not get the extra 
+port (colored black or white) will work, you will not get the extra 
 http://en.wikipedia.org/wiki/List_of_device_bit_rates#Peripheral[speed] 
 advantage of USB 3.0 if you use a USB 2.0 port.
 
