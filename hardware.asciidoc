@@ -37,4 +37,11 @@ So, you see that the causes and remedies of memory and storage errors are entire
 
 === Hardware Upgrades ===
 
-Given that the 
+==== Memory ====
+
+As prices drop and capabilities increase, people are more likely to replace a device than to upgrade it. Also, given the rise in popularity of laptops (and notebooks, network, ultrabooks, etc.), and inclusion of more "on board" components in desktop computers, devices are less upgradable on the whole. So, what is the easiest and cheapest way to improve a computer? Start with RAM. It is relatively inexpensive to "max out" the RAM in a device by filling all available "slots" with memory modules. This is usually quick and easy for the owner of the device to do, as the most manufacturers still provide easy access to the memory slots. 
+
+==== Storage ====
+
+The other upgrade which you may also consider is to replace the hard drive with a bigger one (for more storage) or a solid state drive (SSD) for faster performance. This is can be technically challenging for most people, not so much for the physical replacement, but for the work required to back up the old drive, and prepare the new drive for use. As you can imagine, this procedure also carries more risk to your data. For this reason, people are more likely to use an external drive if they need more storage, or even use an online storage service.
+
