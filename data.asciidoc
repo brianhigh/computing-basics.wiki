@@ -47,7 +47,7 @@ their many graphical database management tools. While they do have a
 somewhat higher learning curve, their ability to scale means, you don't
 have to retool your work flow as your needs grow.
 
-=== "Up-front" Data Planning Advice ===
+=== "Up-front" Data Planning ===
 
 Determine _up-front_ how important the data will be and treat it
 accordingly. Take backups seriously and design and implement the best
