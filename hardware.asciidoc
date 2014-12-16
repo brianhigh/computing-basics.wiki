@@ -154,7 +154,7 @@ one having a greater storage capacity ("space") or a solid state drive
 (SSD) for faster performance. This is can be technically challenging for
 most people, not so much for the physical replacement, but for the work
 required to back up the old drive, and prepare the new drive for use. As
-you can imagine, this procedure also carries more risk to your data. For
-this reason, people are more likely to use an external drive if they
-need more storage, or even use an online storage service.
+you can imagine, this procedure also exposes your data to more risk. For
+these reasons, people are more likely to use an external drive if they
+need expanded storage capacity, or they may use an online storage service.
 
