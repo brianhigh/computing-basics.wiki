@@ -105,9 +105,9 @@ your adapters with you if you plan to connect to a device with a different conne
 
 ==== Other High-speed Data Connections ====
 
-Aside from USB and screen connections, there are a handful of 
-somewhat less common peripheral connections, such as Firewire (IEE1394), 
-Thunderbolt, and eSATA. http://en.wikipedia.org/wiki/IEEE_1394[Firewire] 
+In addition to USB, there are a number of less common peripheral connections 
+for high-speed data transfer, such as Firewire (IEE1394), Thunderbolt, and eSATA. 
+http://en.wikipedia.org/wiki/IEEE_1394[Firewire] 
 is most commonly used with higher-end 
 digital video cameras, and other digital video interfaces. Firewire connectors are 
 also commonly found on Macs. 
