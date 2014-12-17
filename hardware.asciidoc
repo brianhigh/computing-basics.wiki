@@ -27,15 +27,18 @@ http://en.wikipedia.org/wiki/Instruction_cycle[cycle]), having more
 cores allows your computer to perform tasks in
 http://en.wikipedia.org/wiki/Parallel_processing[parallel] (at the same
 time). As circuitry gets smaller, CPU designers are able to fit more
-cores in a CPU. A computer may also have a
+cores in a CPU. A recent advance called 
+http://en.wikipedia.org/wiki/Hyper-threading[hyper-threading] allows  
+a single core to act as two logical cores. A computer may also have a
 http://en.wikipedia.org/wiki/Graphics_processing_unit[graphics
 processing unit (GPU)] to render graphics such as video animation and 
 perform other delegated tasks.
 
-CPUs and GPUs get hot and so are usually mated with a heat sink and a fan, 
+CPUs and GPUs get hot and so are mated with a heat sink, and often a fan as well, 
 all clamped together in one unit. The hotter the chip, the greater the need 
 for cooling. Some CPUs offer http://en.wikipedia.org/wiki/Frequency_scaling[frequency scaling] 
-which allows the chip to speed up as needed. As it speeds up, it heats up, and 
+which allows the chip to speed up as needed. As it speeds up, it 
+http://www.intel.com/support/processors/sb/CS-029426.htm[heats up], and 
 this may trigger the fan to increase speed (and noise) to keep up the cooling. 
 
 If your computer "revs-up" to make a loud vacuum-cleaner noise, this is why. This 
@@ -43,7 +46,9 @@ increasing of CPU and fan speed is in response to greater processing, which is
 caused by a program that is doing a lot of work, like rendering video, or getting 
 stuck in a buggy processing loop. Sometimes the computer becomes unresponsive when 
 the CPU load has become so high that all processing comes to a halt, the computer "locks up", 
-and the only recourse is to physically shut down the computer and restart it.
+and the only recourse is to physically shut down the computer and restart it. If the 
+cooling system is not working (i.e., the fan is broken or removed) and the temperature 
+of the CPU exceeds a certain limit, then the computer may shut itself down or reboot.
 
 === Peripherals ===
 
