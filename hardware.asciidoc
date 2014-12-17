@@ -47,7 +47,9 @@ caused by a program that is doing a lot of work, like rendering video, or gettin
 stuck in a buggy processing loop. Sometimes the computer becomes unresponsive when 
 the CPU load has become so high that all processing comes to a halt, the computer "locks up", 
 and the only recourse is to physically shut down the computer and restart it. If the 
-cooling system is not working (i.e., the fan is broken or removed) and the temperature 
+cooling system is 
+http://www.howtogeek.com/174288/how-to-tell-if-your-computer-is-overheating-and-what-to-do-about-it/[not working] 
+(i.e., the fan is broken or removed) and the temperature 
 of the CPU exceeds a certain limit, then the computer may shut itself down or reboot.
 
 === Peripherals ===
@@ -209,4 +211,3 @@ required to back up the old drive, and prepare the new drive for use. As
 you can imagine, this procedure also exposes your data to more risk. For
 these reasons, people are more likely to use an external drive if they
 need expanded storage capacity, or they may use an online storage service.
-
