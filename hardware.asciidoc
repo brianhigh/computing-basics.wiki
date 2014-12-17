@@ -168,8 +168,8 @@ are meant to store information even when the computer is powered off.
 
 Some disk drives are used as external devices for _expanded storage_.
 Other examples of
-http://en.wikipedia.org/wiki/Computer_data_storage#Off-line_storage[off-
-line storage] are http://en.wikipedia.org/wiki/Flash_memory[flash
+http://en.wikipedia.org/wiki/Computer_data_storage#Off-line_storage[off-line 
+storage] are http://en.wikipedia.org/wiki/Flash_memory[flash
 memory] http://en.wikipedia.org/wiki/USB_flash_drive["sticks"] and
 http://en.wikipedia.org/wiki/Optical_disc_drive[optical disc drives],
 since these are often inserted only when needed.
