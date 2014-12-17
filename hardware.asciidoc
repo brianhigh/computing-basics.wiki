@@ -70,7 +70,7 @@ http://en.wikipedia.org/wiki/List_of_video_connectors[different types of video c
 in use, but basically they come down to three of the most popular: VGA, DVI, and HDMI. 
 Apple devices often use http://support.apple.com/en-us/HT3235[miniature video connectors], 
 which means you need to carry around 
-your adapters with you if you plan to connect to a device with a larger connector.
+your adapters with you if you plan to connect to a device with a different connector.
 
 === Memory and Storage ===
 
