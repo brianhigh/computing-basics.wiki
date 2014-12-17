@@ -27,14 +27,14 @@ are a busy person, either a student, a working professional or otherwise occupie
 === Just our 2¢ ===
 
 This work is a compilation of opinions, often in the form of suggestions  
-phrased like, "you should". Additional explanatory material has been added 
+phrased like, "*you should*". Additional explanatory material has been added 
 to provide context and to "fill in the blanks" by summarizing generally understood 
 computing concepts. This material is provided by our contributors, based 
 primarily on their own experience of providing computing "tech" support and 
-accumulating computing knowledge over the years.
+accumulating computing knowledge over the years as "IT" people.
 
-As we do not typically cite individual contributors or reference their specific 
-sources, we should be clear that the views expressed in this resource
+As we do not typically cite individual contributors or reference the specific 
+sources of their contributions, we should be clear that the views expressed in this resource
 are essentially "just our our 2¢". While we may link certain terms to 
 https://www.wikipedia.org/[Wikipedia] 
 articles and other other online works, we do so only for your convenience. We 
@@ -46,7 +46,7 @@ as fact, please share your views through the "issues" link on our
 https://github.com/brianhigh/computing-basics[GitHub site]. If you wish
 to have a more academic or scholarly treatment of this material, we
 encourage you to seek out textbooks, journal articles, and other works
-authored by trusted and proven authorities.
+produced by trusted and proven authorities.
 
 Think critically about any computing opinions or advice you read or
 receive, from any source. This information is provided for educational
