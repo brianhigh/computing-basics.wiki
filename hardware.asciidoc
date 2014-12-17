@@ -34,7 +34,7 @@ http://en.wikipedia.org/wiki/Graphics_processing_unit[graphics
 processing unit (GPU)] to render graphics such as video animation and 
 perform other delegated tasks.
 
-=== CPU Cooling ===
+==== CPU Cooling ====
 
 CPUs and GPUs get hot and so are mated with a heat sink, and often a fan as well, 
 all clamped together in one unit. The hotter the chip, the greater the need 
