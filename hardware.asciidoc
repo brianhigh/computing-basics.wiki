@@ -34,6 +34,24 @@ http://en.wikipedia.org/wiki/Graphics_processing_unit[graphics
 processing unit (GPU)] to render graphics such as video animation and 
 perform other delegated tasks.
 
+==== Graphics Processing ====
+
+In most computers, the graphics processing, video decoding, etc. are
+processed using integrated graphics. As the name implies, the 
+http://en.wikipedia.org/wiki/Graphics_processing_unit[graphics
+processor (GPU)] is integrated (inside of) the CPU. For most desktop
+applications, this is more than sufficient. However, some applications,
+such as video conversion, can benefit from a dedicated http://en.wikipedia.org/wiki/Video_card[graphics card].
+
+Aside from graphics processing, the GPU can perform other non-video
+tasks. This is known as 
+http://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units[GPU 
+Computing]. Typical applications are large
+scale data comparison, computation, and 
+http://en.wikipedia.org/wiki/Pattern_recognition[pattern recognition]. However, to
+take advantage of GPU Computing, you need an application that supports
+it, along with a compatible, dedicated http://en.wikipedia.org/wiki/Video_card[graphics card].
+
 ==== CPU Cooling ====
 
 CPUs and GPUs get hot and so are mated with a heat sink, and often a fan as well, 
