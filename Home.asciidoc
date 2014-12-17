@@ -35,7 +35,8 @@ accumulating computing knowledge over the years.
 
 As we do not typically cite individual contributors or reference their specific 
 sources, we should be clear that the views expressed in this resource
-are essentially "just our our 2¢". While we may link certain terms to Wikipedia
+are essentially "just our our 2¢". While we may link certain terms to 
+https://www.wikipedia.org/[Wikipedia] 
 articles and other other online works, we do so only for your convenience. We 
 hope that you take the time to look up terms you do not understand or are unclear 
 about.
