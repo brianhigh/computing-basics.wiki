@@ -27,7 +27,7 @@ are a busy person, either a student, a working professional or otherwise occupie
 === Just our 2¢ ===
 
 This work is a compilation of opinions, often in the form of suggestions  
-phrased like, "*you should*". Additional explanatory material has been added 
+phrased like, "_you should_". Additional explanatory material has been added 
 to provide context and to "fill in the blanks" by summarizing generally understood 
 computing concepts. This material is provided by our contributors, based 
 primarily on their own experience of providing computing "tech" support and 
