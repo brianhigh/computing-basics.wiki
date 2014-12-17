@@ -3,8 +3,9 @@
 
 === Computer ===
 
-Computer hardware consists of the computer itself, and any
-http://en.wikipedia.org/wiki/Peripheral[peripherals]. The computer,
+Computer hardware consists of the computer itself and any
+http://en.wikipedia.org/wiki/Peripheral[peripherals] (the accessories 
+used with it). The computer,
 whether it is a http://en.wikipedia.org/wiki/Desktop_computer[desktop]
 or a http://en.wikipedia.org/wiki/Laptop[laptop], contains the "brains" --
 the http://en.wikipedia.org/wiki/Central_processing_unit[central
@@ -62,9 +63,9 @@ port (colored black or white) will work, you will not get the extra
 http://en.wikipedia.org/wiki/List_of_device_bit_rates#Peripheral[speed] 
 advantage of USB 3.0 if you use a USB 2.0 port.
 
-Video connections can also be critical. While the connector shape will clearly 
+Video connections also vary. While the connector shape will clearly 
 indicate which port to use, you may need an adapter to connect the computer with 
-the screen or projector. There are are a lot of 
+the screen or projector. There are a lot of 
 http://en.wikipedia.org/wiki/List_of_video_connectors[different types of video connectors] 
 in use, but basically they come down to three of the most popular: VGA, DVI, and HDMI. 
 Apple devices often use http://support.apple.com/en-us/HT3235[miniature video connectors], 
@@ -75,7 +76,8 @@ your adapters with you if you plan to connect to a device with a larger connecto
 
 People often become confused when discussing computer storage and
 memory. The confusion arises because both of these terms are used for
-two very different components.
+two very different components. Becoming clear on these terms will help make a 
+huge difference in your ability to maximize your use of your computer.
 
 ==== Memory (RAM) ====
 
