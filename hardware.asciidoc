@@ -50,7 +50,7 @@ Computing]. Typical applications are large
 scale data comparison, computation, and 
 http://en.wikipedia.org/wiki/Pattern_recognition[pattern recognition]. However, to
 take advantage of GPU Computing, you need an application that supports
-it, along with a compatible, dedicated http://en.wikipedia.org/wiki/Video_card[graphics card].
+it, along with a compatible, dedicated graphics card.
 
 ==== CPU Cooling ====
 
