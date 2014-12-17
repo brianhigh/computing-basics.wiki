@@ -160,12 +160,12 @@ _disk cleaning utility_ or similar to automate this task somewhat.
 
 === Virtual Memory ===
 
-You should now see that the causes and remedies of memory and storage errors
+You should see that the causes and remedies of memory and storage errors
 are entirely separate and help to clarify the differences between the
 two. 
 
-However, now that we are clear on the distinction between memory
-and storage, we have to mention the one feature, just to confuse you, called
+However, while we are now clear on the distinction between memory
+and storage, we have to mention the one feature, called
 http://en.wikipedia.org/wiki/Virtual_memory[virtual memory], which blurs
 the lines. This is just a file or partition of storage which is used as
 an "overflow" area for volatile memory. 
