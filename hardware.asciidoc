@@ -132,7 +132,7 @@ since these are often inserted only when needed.
 === Avoid Confusion ===
 
 * *_Memory_* = RAM = _short term_ = faster = "working memory" = _close_ stuff to free it up
-* *_Storage_* = folders = _long term_ = slower = "file storage" = _delete_ stuff to free it up
+* *_Storage_* = folders = _long term_ = slower = "file storage" = _delete_ files to free it up
 
 When your computer gives you an error message say, "Out of memory", the
 computer probably means that it has filled your _volatile memory_,
