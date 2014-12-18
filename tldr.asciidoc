@@ -43,7 +43,7 @@ _Store shared files on a secure server and minimize passing copies
 around (by email)._
 ____
 
-*_Save time and effort!_*
+*_Be efficient!_*
 
 ____
 _Use keyboard shortcuts to minimize point-n-click. Automate with scripts and plugins._
