@@ -115,7 +115,7 @@ http://en.wikipedia.org/wiki/Thunderbolt_%28interface%29[Thunderbolt] is
 mostly seen on Apple systems, and is used as a high speed interface for 
 external storage, displays, and more. As for 
 http://en.wikipedia.org/wiki/Serial_ATA#eSATA[eSATA], it's exclusively used 
-for storage from single disk to multi-disk arrays.
+for storage -- for connecting to single disk or multi-disk arrays.
 
 === Memory and Storage ===
 
