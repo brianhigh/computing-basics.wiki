@@ -5,7 +5,7 @@
 * https://github.com/brianhigh/computing-basics/wiki/hardware[Hardware]
 * https://github.com/brianhigh/computing-basics/wiki/software[Software]
 * https://github.com/brianhigh/computing-basics/wiki/networking[Networking]
-* https://github.com/brianhigh/computing-basics/wiki/networking[Internet]
+* https://github.com/brianhigh/computing-basics/wiki/internet[Internet]
 * https://github.com/brianhigh/computing-basics/wiki/security[Security]
 * https://github.com/brianhigh/computing-basics/wiki/resource_management[Resource
 Management]
