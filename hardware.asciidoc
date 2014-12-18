@@ -126,13 +126,11 @@ huge difference in your ability to maximize your use of your computer.
 
 ==== Memory (RAM) ====
 
-Main memory, also known as
-http://en.wikipedia.org/wiki/Computer_data_storage#Primary_storage[
-primary storage], is the temporary "short term memory" also called
+A computer's "main memory" is the temporary "short term memory" also called
 http://en.wikipedia.org/wiki/Volatile_memory[volatile memory]. This
 memory will only store information so long as the power stays on. Once
 you shut off the computer, any information which was in the volatile
-memory is lost. Memory is used to store data and applications that the
+memory is lost. Memory is used to temporarily cache data and applications that the
 computer is currently using or has "open". When you close programs and
 files you are done using, memory is released and becomes available for
 other uses.
@@ -141,9 +139,7 @@ So, memory really isn't _storage_ in the common sense, as whatever is
 there won't stay there very long. Instead people usually just call it
 _memory_. The most common type of main, volatile memory is
 http://en.wikipedia.org/wiki/Random-access_memory[random access memory
-(RAM)]. _Random access_ means you can, in principle, access any particular block of
-memory you want _at random_ -- without having to sequentially search for
-it. RAM is installed in your computer packaged as 
+(RAM)]. RAM is installed in your computer packaged as 
 http://en.wikipedia.org/wiki/Integrated_circuit[integrated circuits], often on a
 http://en.wikipedia.org/wiki/Memory_module[memory module] containing
 many of them.
@@ -153,7 +149,7 @@ many of them.
 A slower, but more permanent type of "long term memory" is called
 http://en.wikipedia.org/wiki/Computer_data_storage#Secondary_storage[
 secondary storage]. This is what people more often refer to simply as
-_storage_. Files are stored in folders, or more generally, "storage". 
+_storage_. Files are stored in "folders", or more generally, just "storage". 
 
 The folders are logical containers which are physically implemented in 
 storage devices. These may be connected to your local computer or may 
@@ -188,11 +184,12 @@ program, or graphics application. It may also happen if your software
 has bugs which result in http://en.wikipedia.org/wiki/Memory_leak[memory
 leaks] -- errors which can consume inordinate amounts of memory without
 freeing it. You can free memory by closing applications, files, and
-"browser tabs" which don't need to be open right now. Releasing memory
+"browser tabs" which don't need to be open right now. The more you close, 
+the more memory you make available. Releasing memory
 can make a huge impact in computer performance.
 
 Alternatively, if you receive a "disk full" error, this means that your
-storage (hard disk) is full -- you have exceeded its capacity or your 
+storage (disk) is full -- you have exceeded its capacity or your 
 storage quota. Sometimes your available storage space fills when an
 application is buggy and writes way more data to the disk than it
 should. More often, people will fill their hard drives with files over time,
@@ -201,7 +198,11 @@ no longer write to the storage and will usually either halt with an
 error message or keep trying causing strange delays. People usually free
 up storage space by removing old or temporary files no longer needed, or
 are backed up somewhere else. You may also use a software tool called a
-_disk cleaning utility_ or similar to automate this task somewhat.
+_disk cleaning utility_ or similar to automate this task somewhat. There are 
+also some tools that can take inventory of your storage consumption to tell you 
+which folders consume the most space. This will help you quickly find the large files which
+you no longer need, so that you can delete or archive them to free up a lot of space with 
+a minimum of fuss.
 
 === Virtual Memory ===
 
