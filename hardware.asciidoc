@@ -55,9 +55,9 @@ it, along with a compatible, dedicated graphics card.
 ==== CPU Cooling ====
 
 CPUs and GPUs get hot and so are mated with a heat sink, and often a fan as well, 
-all clamped together in one unit. The hotter the chip, the greater the need 
+all clamped together in one unit. The hotter the processor, the greater the need 
 for cooling. Some CPUs offer http://en.wikipedia.org/wiki/Frequency_scaling[frequency scaling] 
-which allows the chip to speed up as needed. As it speeds up, it 
+which allows the processor to speed up as needed. As it speeds up, it 
 http://www.intel.com/support/processors/sb/CS-029426.htm[heats up], and 
 this may trigger the fan to increase speed (and noise) to keep up the cooling. 
 
@@ -144,9 +144,9 @@ http://en.wikipedia.org/wiki/Random-access_memory[random access memory
 (RAM)]. _Random access_ means you can, in principle, access any particular block of
 memory you want _at random_ -- without having to sequentially search for
 it. RAM is installed in your computer packaged as 
-http://en.wikipedia.org/wiki/Integrated_circuit[chips], often on a
+http://en.wikipedia.org/wiki/Integrated_circuit[integrated circuits], often on a
 http://en.wikipedia.org/wiki/Memory_module[memory module] containing
-many chips.
+many of them.
 
 ==== Storage (Folders) ====
 
