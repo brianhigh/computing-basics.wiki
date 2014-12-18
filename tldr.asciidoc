@@ -11,8 +11,8 @@ ____
 *_Be resourceful!_*
 
 ____
-_Search the 'net, read the docs, experiment (with caution), and ask for
-help (if needed)._
+_Search the 'net, read the docs, experiment (cautiously), and ask for
+help (as needed)._
 ____
 
 *_Think ahead!_*
