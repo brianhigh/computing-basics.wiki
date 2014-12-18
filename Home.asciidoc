@@ -26,12 +26,15 @@ are a busy person, either a student, a working professional or otherwise occupie
 
 === Just our 2¢ ===
 
-This work is a compilation of opinions, often in the form of suggestions  
+This work is a compilation of opinions, offered in the form of suggestions  
 phrased like, "_you should_". Additional explanatory material has been added 
 to provide context and to "fill in the blanks" by summarizing generally understood 
 computing concepts. This material is provided by our contributors, based 
 primarily on their own experience of providing computing "tech" support and 
-accumulating computing knowledge over the years as "IT" people.
+accumulating computing knowledge over the years as "IT" people. This is essentially 
+http://en.wiktionary.org/wiki/off_the_top_of_one%27s_head[top of 
+the head] content, compiled into a http://en.wikipedia.org/wiki/Wiki[wiki] format, 
+organized by general topics.
 
 As we do not typically cite individual contributors or reference the specific 
 sources of their contributions, we should be clear that the views expressed in this resource
