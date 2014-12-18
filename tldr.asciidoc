@@ -46,8 +46,7 @@ ____
 *_Save time and effort!_*
 
 ____
-_Use keyboard shortcuts to minimize point-n-click. Automate with
-scripting and plugins._
+_Use keyboard shortcuts to minimize point-n-click. Automate with scripts and plugins._
 ____
 
 *_Make it snappy!_*
