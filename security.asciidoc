@@ -3,9 +3,9 @@
 
 === Introduction ===
 
-_Information_ security is about protecting information from
+_Information security_ is about protecting information from
 unauthorized use as well ensuring availability for authorized use.
-_Computer_ security is this practice applied specifically to computing
+_Computer security_ is this practice applied specifically to computing
 devices, networks, services, and data.
 
 As computer security is a "practice", not a "product", it depends on
