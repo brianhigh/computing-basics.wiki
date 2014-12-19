@@ -26,6 +26,7 @@ cat Header.asciidoc \
     tldr.asciidoc \
     hardware.asciidoc \
     networking.asciidoc \
+    internet.asciidoc \
     security.asciidoc \
     resource_management.asciidoc \
     files.asciidoc \
