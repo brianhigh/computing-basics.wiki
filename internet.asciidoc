@@ -22,10 +22,11 @@ image::286px-SpiderWebWithDew.jpg[caption="Photo: Abhijitsmiles, CC-BY 3.0 - ", 
 Though the Internet had been around for many years before the invention of 
 the WorldWideWeb, many people didn't know about it, so their introduction to 
 the Internet was through the web and web browsers. Naturally, many people 
-assumed the two were synonymous, and this leads some confusion. Whereas the 
+assumed the two were synonymous, and this led to some confusion. Whereas the 
 Internet is a network _infrastructure_ of _communications links_ and 
 _hosts_, the WorldWideWeb is a network of _information_ and _applications_ 
-connected by and hosted on the Internet.
+connected by and hosted upon the Internet. Web _browsing_ is just one of many 
+ways to use the Internet.
 
 The web began as distributed collection of documents, interlinked through 
 "tags" embedded in the documents. The tags are codes in a markup language 
