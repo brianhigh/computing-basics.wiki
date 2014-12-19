@@ -1,7 +1,7 @@
 
 == Internet ==
 
-We mention the Internet elsewhere in this resource, such as in the security and networking topics. But what _is_ Internet and _how_ does it work?
+We mention the Internet elsewhere in this resource, such as in the security and networking topics. But what _is_ the Internet and _how_ does it work?
 
 === An Analogy ===
 
