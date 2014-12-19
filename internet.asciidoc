@@ -1,13 +1,11 @@
 
 == The Internet ==
 
-We mention the Internet elsewhere in this resource, such as in the security and networking topics. But what _is_ the Internet and _how_ does it work?
+We mention the Internet elsewhere in this resource, such as in the security and networking topics. But what _is_ the Internet and _how_ does it _work_?
 
 === An Analogy ===
 
-The http://en.wikipedia.org/wiki/Internet[Internet] is like a spider "web" with lots of paths to get from "A" to "B". Where the paths cross is analogous to an Internet http://en.wikipedia.org/wiki/Router_%28computing%29[router]. Connecting the routers are the wires, http://en.wikipedia.org/wiki/Optical_fiber[fiber], and http://en.wikipedia.org/wiki/Communications_satellite[satellite] links. The information is sent through the Internet in little http://en.wikipedia.org/wiki/Network_packet[packets], like tiny dew drops sliding along the threads of the spider web.
-
-Now, this is a very well-known analogy, and inspired the name of the http://en.wikipedia.org/wiki/WorldWideWeb[WorldWideWeb], commonly known as "the web".
+The http://en.wikipedia.org/wiki/Internet[Internet] is like a spider "web" with lots of paths to get from "A" to "B".  This is a very well-known analogy, and inspired the name of the http://en.wikipedia.org/wiki/WorldWideWeb[WorldWideWeb], commonly known as "the web".
 
 [[img-spider-web]]
 image::images/286px-SpiderWebWithDew.jpg[caption="Photo: Abhijitsmiles, CC-BY 3.0 - ", title="Spider web with dew drops", alt="spider web", width="286", height="240", link="http://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg"]
@@ -29,3 +27,7 @@ Additional languages run on web servers to create web pages as you need them. Th
 ==== Web Applications ====
 
 All of this technology allows a web page to respond to your mouse movements and keyboard entries. As web applications become more responsive through techniques like http://en.wikipedia.org/wiki/Ajax_%28programming%29[Ajax], they become more like traditional desktop applications. A site can go "live" and offer a web app immediately, without the need for people to purchase, download, and install any additional software. This is extremely powerful, as it removes many barriers, and enables web apps to gain popularity "overnight". This has greatly accelerated social networking sites in particular, such as LinkedIn, Facebook, Twitter, Instagram, and Tumblr.
+
+=== Internet Routing ===
+
+Let's return to our earlier analogy for the Internet, of a network of paths connecting "A" to "B". Where the paths cross is analogous to an Internet http://en.wikipedia.org/wiki/Router_%28computing%29[router]. Connecting the routers are the wires, http://en.wikipedia.org/wiki/Optical_fiber[fiber], and http://en.wikipedia.org/wiki/Communications_satellite[satellite] links. The information is sent through the Internet in tiny data http://en.wikipedia.org/wiki/Network_packet[packets], traveling along these paths like postcards through the postal system.
