@@ -12,7 +12,7 @@ image::images/286px-SpiderWebWithDew.jpg[caption="Photo: Abhijitsmiles, CC-BY 3.
 
 === The Web ===
 
-Though the Internet had been around for many years before the invention of the WorldWideWeb, many people didn't know about it, so their introduction to the Internet was through the web and web browsers. Naturally, many people assumed the two were synonymous, and this leads some confusion.
+Though the Internet had been around for many years before the invention of the WorldWideWeb, many people didn't know about it, so their introduction to the Internet was through the web and web browsers. Naturally, many people assumed the two were synonymous, and this leads some confusion. Whereas the Internet is a network _infrastructure_ of _communications links_ and _hosts_, the WorldWideWeb is a network of _information_ and _applications_ connected by and hosted on the Internet.
 
 The web began as distributed collection of documents, interlinked through "tags" embedded in the documents. The tags are codes in a markup language called HTML. Originally, the only interactivity was to click on a linked word to load the page that the word linked to. Later, further interaction was introduced with "scripting". Now, we have very interactive network applications of all kinds running in our web browsers. The benefit of using web applications is that you do not need to install anything in order to use them.
 
