@@ -5,7 +5,7 @@ We mention the Internet elsewhere in this resource, such as in the security and 
 
 ### An Analogy ###
 
-The http://en.wikipedia.org/wiki/Internet[Internet] is like a spider "web" with lots of paths to get from "A" to "B". Where the threads cross, is analogous to an Internet http://en.wikipedia.org/wiki/Router_%28computing%29[router]. The threads are like the wires, http://en.wikipedia.org/wiki/Optical_fiber[fiber], and http://en.wikipedia.org/wiki/Communications_satellite[satellite] links that join the routers together. The information is sent through the Internet in little http://en.wikipedia.org/wiki/Network_packet[packets], like tiny dew drops sliding along the threads.
+The http://en.wikipedia.org/wiki/Internet[Internet] is like a spider "web" with lots of paths to get from "A" to "B". Where the paths cross is analogous to an Internet http://en.wikipedia.org/wiki/Router_%28computing%29[router]. Connecting the routers are the wires, http://en.wikipedia.org/wiki/Optical_fiber[fiber], and http://en.wikipedia.org/wiki/Communications_satellite[satellite] links that join the routers together. The information is sent through the Internet in little http://en.wikipedia.org/wiki/Network_packet[packets], like tiny dew drops sliding along the threads of the spider web.
 
 Now, this is a very well-known analogy, and inspired the name of the http://en.wikipedia.org/wiki/WorldWideWeb[WorldWideWeb], commonly known as "the web".
 
