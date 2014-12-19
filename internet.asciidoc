@@ -34,8 +34,8 @@ called HTML. Originally, the only interactivity was to click on a linked
 word to load the page that the word linked to. Later, further interaction 
 was introduced with "scripting". Now, we have very interactive network 
 applications of all kinds running in our web browsers. The benefit of using 
-web applications is that you do not need to install anything in order to use 
-them.
+web applications is that you do not need to install anything other than your 
+web browser (and maybe a browser _plugin_) in order to use them.
 
 ==== Web Technologies ====
 
