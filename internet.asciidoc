@@ -12,7 +12,7 @@ The http://en.wikipedia.org/wiki/Internet[Internet] is like a spider "web"
 with lots of paths to get from "A" to "B".  This is a very well-known 
 analogy, and inspired the name of the 
 http://en.wikipedia.org/wiki/WorldWideWeb[WorldWideWeb], commonly known as 
-"the web".
+"The Web". However, make no mistake; "The Web" is not the same things as "The Internet".
 
 [[img-spider-web]]
 image::286px-SpiderWebWithDew.jpg[caption="Photo: Abhijitsmiles, CC-BY 3.0 - ", title="Spider web with dew drops", alt="spider web", width="286", height="240", link="http://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg"]
