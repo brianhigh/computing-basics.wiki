@@ -28,12 +28,14 @@ _hosts_, the WorldWideWeb is a network of _information_ and _applications_
 connected by and hosted upon the Internet. Web _browsing_ is just one of many 
 ways to use the Internet.
 
-The web began as distributed collection of documents, interlinked through 
+==== From Hyperlinks to Apps ====
+
+The web began as distributed collection of documents, _hyperlinked_ through 
 "tags" embedded in the documents. The tags are codes in a markup language 
 called HTML. Originally, the only interactivity was to click on a linked 
 word to load the page that the word linked to. Later, further interaction 
 was introduced with "scripting". Now, we have very interactive network 
-applications of all kinds running in our web browsers. The benefit of using 
+applications ("apps") of all kinds running in our web browsers. The benefit of using 
 web applications is that you do not need to install anything other than your 
 web browser (and maybe a browser _plugin_) in order to use them.
 
