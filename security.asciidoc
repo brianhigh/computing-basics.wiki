@@ -385,7 +385,15 @@ have received from them.
 While it is possible to digitally (cryptographically) sign a file or
 some text, as in an email, most people never do, know how to, etc., as
 with encryption. Here, again, a tool like GnuPG can be used, as well as
-other public key infrastructure (PKI) utilities. Many email clients have
+other _public key infrastructure_ (PKI) utilities. Many email clients have
 support for this built-in, or it can be added with a plugin. Using
 digital signatures can then be used to validate a sender and the
-contents of the message as being legitimate.
+contents of the message as being legitimate. 
+
+Do not confuse the use of _cryptographic_ digital signatures with simply 
+digitizing a written signature into an electronic file. The latter practice 
+provides no assurances against forgery. A cryptographic signature, on the other 
+hand can be verified using a _public key_. If a cryptographically signed 
+document is modified after it is signed, then the digital signature will be broken. 
+This can be detected by checking the signature. As you can see, digital signatures 
+provide assurances against both forgery and modification.
