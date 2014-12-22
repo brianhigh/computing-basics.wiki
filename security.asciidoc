@@ -156,7 +156,9 @@ answering security questions. A large number of personal facts are
 public record or readily available via social media.
 * As an alternative, give answers that don't actually answer the
 question, e.g. if they ask for birth place, give them the color blue.
-* Only use administrative accounts for specific administrative tasks.
+* Only use administrative accounts for specific administrative tasks. For 
+ordinary, everyday activity, use a regular, non-privileged account. This limits 
+the damage which can be done by mistake, mischief, or malware.
 
 ==== Data Security ====
 
