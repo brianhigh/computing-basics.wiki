@@ -20,7 +20,7 @@ uses. Some languages are more general-purpose than others.
 === Compiling Programs
 
 Most programming languages use a syntax that is convenient for human 
-programmers, but is not directly understandable (exectable) by computers. 
+programmers, but is not directly understandable (executable) by computers. 
 To translate the program into executable program code, the programmer 
 may use a https://en.wikipedia.org/wiki/Compiler[compiler] to create a 
 new http://en.wikipedia.org/wiki/Binary_file[binary file] which the 
