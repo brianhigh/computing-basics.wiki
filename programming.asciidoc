@@ -9,11 +9,12 @@ These are usually typed into a computer file using a
 http://en.wikipedia.org/wiki/Text_editor[text editor] as 
 http://en.wikipedia.org/wiki/Plain_text[plain-text] 
 https://en.wikipedia.org/wiki/Source_code[source code]. The statements 
-are typed according to a certain 
-http://en.wikipedia.org/wiki/Syntax_%28programming_languages%29[language syntax]. 
-The syntax and the structures used in the statements are defined by 
+are composed according to a certain 
+http://en.wikipedia.org/wiki/Syntax_%28programming_languages%29[language syntax] 
+and http://en.wikipedia.org/wiki/Semantics#Computer_science[semantics]. 
+The rules for composition of the program statements are defined by 
 the http://en.wikipedia.org/wiki/Programming_language[programming language] 
-that was chosen for the task. Different languages are optimized for different 
+that is chosen for the task. Different languages are optimized for different 
 uses. Some languages are more general-purpose than others. 
 
 [[compiling-programs]]
