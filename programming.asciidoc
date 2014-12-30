@@ -12,7 +12,7 @@ https://en.wikipedia.org/wiki/Source_code[source code]. The statements
 are composed according to a certain 
 http://en.wikipedia.org/wiki/Syntax_%28programming_languages%29[language syntax] 
 and http://en.wikipedia.org/wiki/Semantics#Computer_science[semantics]. 
-The rules for composition of the program statements are defined by 
+The rules for composing the program statements are defined by 
 the http://en.wikipedia.org/wiki/Programming_language[programming language] 
 that is chosen for the task. Different languages are optimized for different 
 uses. Some languages are more general-purpose than others. 
