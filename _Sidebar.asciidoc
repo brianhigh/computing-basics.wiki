@@ -4,6 +4,7 @@
 * https://github.com/brianhigh/computing-basics/wiki/tldr[Top Tips]
 * https://github.com/brianhigh/computing-basics/wiki/hardware[Hardware]
 * https://github.com/brianhigh/computing-basics/wiki/software[Software]
+* https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
 * https://github.com/brianhigh/computing-basics/wiki/networking[Networking]
 * https://github.com/brianhigh/computing-basics/wiki/internet[Internet]
 * https://github.com/brianhigh/computing-basics/wiki/security[Security]
