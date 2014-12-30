@@ -29,9 +29,9 @@ binary file can be read by the computer and executed.
 
 Alternatively, the programmer may use an http://en.wikipedia.org/wiki/Interpreter_%28computing%29[interpreter] to perform both the 
 compile and execute functions in a single step. This allows for greater
-convenience in development and also can make the program more _portable_ 
+convenience in development and can also make the program more _portable_ 
 as it can be run on any system for which an interpreter has been installed, 
-without the need to compile the program for any particular computing platform.
+without the need to compile the program for any specific computing platform.
 
 [[compiled-versus-scripting-languages]]
 === Compiled versus Scripting Languages
