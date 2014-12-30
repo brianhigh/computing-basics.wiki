@@ -21,7 +21,8 @@ executed on your behalf by the CPU, such as
 http://en.wikipedia.org/wiki/Computer_program[programs] and
 http://en.wikipedia.org/wiki/Application_software[apps], are called
 http://en.wikipedia.org/wiki/Application_software[application software].
-Applications are the programs that perform a specific purpose or are
+Applications are the programs that serve a specific purpose for a computer 
+https://en.wikipedia.org/wiki/User_%28computing%29[user] or are to be 
 used for completing certain tasks, such as using the Internet, composing
 a text document, or working with data.
 
