@@ -2,7 +2,8 @@
 [[programming]]
 == Programming
 
-A programmer takes concepts about a program and translates those into 
+A programmer takes concepts about a how to perform a computing 
+task and translates those ideas into 
 http://en.wikipedia.org/wiki/Statement_%28computer_science%29[statements]. 
 These are usually typed into a computer file using a 
 http://en.wikipedia.org/wiki/Text_editor[text editor] as 
