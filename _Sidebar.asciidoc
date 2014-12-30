@@ -12,6 +12,3 @@ Management]
 * https://github.com/brianhigh/computing-basics/wiki/files[Files]
 * https://github.com/brianhigh/computing-basics/wiki/data[Data]
 * https://github.com/brianhigh/computing-basics/wiki/buzzwords[Buzzwords]
-* https://github.com/brianhigh/computing-basics/wiki/version_control[Version
-Control]
-* https://github.com/brianhigh/computing-basics/wiki/programming[Programming]
