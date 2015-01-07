@@ -74,7 +74,7 @@ of the CPU exceeds a certain limit, then the computer may shut itself down or re
 
 === Peripherals ===
 
-Peripherals include the devices external the computer which generally
+Peripherals include the devices external to the computer which generally
 feed information into the computer or deliver it from the computer.
 Examples are keyboards, pointing devices (like "mice"), monitors
 (screens), speakers, etc. Many peripherals connect to the computer using
