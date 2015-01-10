@@ -19,7 +19,10 @@ asciidoc_book='computing_basics.asciidoc'
 
 git pull
 
+perl -pi -e 's/^:[a-z]+:.*//g' *.asciidoc
+
 echo "= Computing Basics =" > Header.asciidoc
+echo ":imagesdir: images" >> Header.asciidoc
 
 cat Header.asciidoc \
     Home.asciidoc \
