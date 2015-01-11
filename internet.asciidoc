@@ -15,7 +15,7 @@ http://en.wikipedia.org/wiki/WorldWideWeb[WorldWideWeb], commonly known as
 "The Web". However, make no mistake; "The Web" is not the same things as "The Internet".
 
 [[img-spider-web]]
-image::286px-SpiderWebWithDew.jpg[caption="Photo: Abhijitsmiles, CC-BY 3.0 - ", title="Spider web with dew drops", alt="spider web", width="286", height="240", link="http://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg"]
+image::286px-SpiderWebWithDew.jpg[caption="", title="Photo: Abhijitsmiles, CC-BY 3.0 - Spider web with dew drops", alt="spider web", width="286", height="240", link="http://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg"]
 
 === The Web ===
 
