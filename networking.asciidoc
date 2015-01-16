@@ -4,11 +4,11 @@
 === Introduction ===
 
 Computers, phones, tablets, etc. communicate using wired and/or
-wireless networks, for example the network known as "the Internet". 
+wireless networks. The most famous network is known as the Internet. 
 Network communications are facilitated by various protocols, for
 example HTTP ("web") and SMTP ("email"), Ethernet ("wired"), and WiFi ("wireless"). 
 The networking technologies and their protocols are designed to be 
-modular and are organized into several layers.
+modular and are organized into several protocol layers.
 
 The use of standards (technologies, protocols, frameworks, etc.) makes
 networking easier to use and troubleshoot. Knowing a little about these
@@ -35,7 +35,8 @@ reliable, faster, and more secure than a wireless (e.g, WiFi) one.
 If you are using a wired connection, but your device also has wireless
 enabled, you will save energy and possibly improve your network
 performance by disabling the wireless while you are wired. Some newer
-devices will do this for you by default, but check on this.
+devices will do this for you by default, but verify this behavior with 
+your system to be sure.
 
 === Device Management Tips ===
 
@@ -58,7 +59,7 @@ WiFi network and the router's administrative features.
 ==== General Concepts ====
 
 Do network troubleshooting starting with the devices closest to your
-machine and then moving outward. For example, try accessing your own
+machine and then move outward. For example, try accessing your own
 router (via ping or its web interface) or another machine on your local
 network before concluding your Internet connection is down. That way if
 it's a local problem, you don't waste time on hold with your service
@@ -82,10 +83,10 @@ with more rugged components, housed in more secure locations with
 adequate cooling and redundant power, and are more rigorously tested,
 monitored, and serviced.
 
-All of the various links in the route between you and the remote site,
-etc., need to be working properly. If your computer seems to be fine and
+All of the various links in the route between you and the remote site 
+need to be working properly. If your computer seems to be fine and
 the site seems fine, but there is still a problem, the cause may be a
-router or switch between you and the other system.
+network router or switch between you and the other system.
 
 Take some time to learn about concepts such as domain name servers,
 routing, NAT, etc., as this knowledge will help your troubleshooting
@@ -95,31 +96,34 @@ who help you).
 ==== Troubleshooting Tools and Techniques ====
 
 If you are having a problem with an application that uses networking,
-such as your web browser or your email client, check networking with
-another application, website, device, etc., try to narrow the possible
+such as your web browser or your email client, then check networking with
+another application, website, device, etc. Try to narrow the possible
 causes. There are many layers of technology that must all be working
 together properly, and by limiting the variables, you are more likely to
-determine the most likely source of the problem.
+determine the most probable source of the problem.
 
-First, if using wireless, make sure the wireless feature is enabled,
-switched on, etc., or if using a wired connection, check your network
+First, if you using a wireless connection, make sure the wireless feature is enabled,
+switched on, etc., or if using a wired (Ethernet) connection, check that your network
 cable is plugged in (both ends), then check the link light on your
-computer and the network equipment (router, switch, etc.), making sure
-any network devices are powered on, then check if you have been assigned
-a valid IP address.
+computer and the network equipment (router, switch, etc.), making sure that 
+any network devices are powered on. Finally, check to see if you have been assigned
+a valid IP address. 
 
-Know how to find your IP address, MAC address and DHCP settings; these
+Know how to find your IP address, MAC address and DHCP settings. These
 are key pieces of information needed to get help from your network
-service provider.
+service provider. You can do this with utilities included with your 
+operating system.
 
 Learn to do a network "ping" and how to interpret the results. This is
 an invaluable troubleshooting tool that comes with most popular desktop
 and laptop computer systems. Ping and "traceroute" (tracert) can help
-you find the network hops (routes) which may be down or slow.
+you find the network hops (routes) which may be down or slow. Again, 
+these utilities come with popular computer systems. You will find many 
+tutorials online regarding their use with a quick Internet search.
 
 Just because you can make a "good" wireless connection, does not mean
 that the router (access point) you have connected to will actually
-provide you with Internet access. It's own connection to "the outside"
+provide you with Internet access. Its own connection to "the outside"
 may be down, it may require some sort of authentication (or payment), or
 it may simply not be configured properly.
 
@@ -139,7 +143,9 @@ encryption, network congestion on one or more links along the route, or
 simply that there are a lot of hops between you and the destination,
 each one adding additional overhead and latency. Just because the
 endpoints have fast connections does not mean that all of the links
-between them also have fast connections.
+between them also have fast connections. As an example, major universities 
+usually have very fast Internet connections, but a route between universities 
+my have to use slower links to make the end-to-end circuit complete.
 
 If your browser is slow to open or load the start page, you may want
 to choose a "blank page" or a simpler page as your start page. Likewise,
