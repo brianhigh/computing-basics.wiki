@@ -72,5 +72,5 @@ Determine _up-front_ how long the data will be around, and what the
 plans will be when it's no longer useful. If the plan is to create
 500,000 files/week for a decade, do the math and figure out if it's
 practical to store and analyze these files before you're in year 8 and
-things start falling apart. (True story).
+things start falling apart.
 
