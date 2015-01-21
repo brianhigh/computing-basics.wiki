@@ -17,7 +17,7 @@ automated means -- by machines. The data may be queried, analyzed, and
 summarized into tables and plots for human eyes, but most people do not
 want to see all of the raw data directly.
 
-Further data may grow immensely in size without slowing down the
+Data may need to grow immensely in size without slowing down its
 processing. This need for scalability requires data to be managed more
 carefully and thoughtfully than individual document files. This is why
 data are often stored in data structures called databases. Databases are
@@ -28,24 +28,43 @@ system. It really depends on your needs.
 
 === An Approach to Data Management ===
 
-Start with an easily machine readable format (when possible), preferably
-an open standard like CSV. This will reduce the amount of work required
-to convert the input data into a usable form for the widest number of
-applications.
+Start with an easily machine-readable format (when possible), preferably
+an open and commonly-supported format like CSV. This will reduce the amount 
+of work required to convert the data into a usable form for the widest 
+number of applications.
 
-Normalize your data. In other words, when storing data, use a consistent
-format. For example, for every row of data, use the same format of
-datestamp. In addition, when using a relational database, avoid
-redundant data by linking related tables using a common identifier.
+Be consistent. For example, for every row of data containing dates, use the 
+same date format. If a column contains a name or identifier, use the same
+capitalization or punctuation rules throughout. Don't make the computer guess.
+This consistency will allow you to link related tables using a common (and 
+consistently used) identifier. It will allow you to group data by categories so 
+you can more easily calculate meaningful statistics and produce useful plots.
+
+http://en.wikipedia.org/wiki/Database_normalization[Normalize] your data. Divide 
+data into tables, each one containing data about a specific type of entity or 
+observational unit. For example, if your study involves subjects, locations, samples, 
+and test results, keep the information specific to each of those entity types in a 
+separate table, and then link them on a common field, like an identifier (ID). This 
+way, you are only repeating the ID in the linked tables. If you need to update the 
+record for one location, for example, you will only have to update one location 
+record (row) in your location table. Each row should represent only one instance or 
+observation, while each column should represent only one attribute, characteristic, 
+measure, or variable. These are core principles of 
+http://vita.had.co.nz/papers/tidy-data.pdf[tidy data]. Taking a little time to organize 
+your data in this way will make working with your data much less error-prone and 
+far easier.
 
 Use the right tool for the job. Often folks are drawn toward software
-like MS-Access and File Maker due to the ease of use. However, such
+like MS-Access and FileMaker due to the ease of use. However, such
 tools don't scale very well, and perform poorly in multi-user
 situations. If you find yourself needing a relational database, it's
-best to start with something like MySQL or MS SQL, and using one of
+best to start with something like MySQL or MS SQL, and use one of
 their many graphical database management tools. While they do have a
-somewhat higher learning curve, their ability to scale means, you don't
-have to retool your work flow as your needs grow.
+somewhat higher learning curve, their ability to scale means you don't
+have to retool your work flow as your needs grow. Similarly, if you 
+are primarily doing data analysis in R, then consider using the data.table package 
+to organize, search, and manipulate your data instead of using data.frames. You are 
+likely to see increased performance along with a cleaner syntax. 
 
 === "Up-front" Data Planning ===
 
