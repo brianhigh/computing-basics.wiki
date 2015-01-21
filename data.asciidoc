@@ -63,8 +63,10 @@ their many graphical database management tools. While they do have a
 somewhat higher learning curve, their ability to scale means you don't
 have to retool your work flow as your needs grow. Similarly, if you 
 are primarily doing data analysis in R, then consider using the data.table package 
-to organize, search, and manipulate your data instead of using data.frames. You are 
-likely to see increased performance along with a cleaner syntax. 
+to organize, search, and manipulate your data instead of using data.frames. You will 
+gain many of the features of relational databases, all within your familiar R 
+environment, without needing to learn yet another language or framework. Plus, 
+you are likely to see increased performance and cleaner, simpler code. 
 
 === "Up-front" Data Planning ===
 
