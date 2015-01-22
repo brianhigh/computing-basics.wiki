@@ -169,7 +169,7 @@ each one adding additional overhead and latency. Just because the
 endpoints have fast connections does not mean that all of the links
 between them also have fast connections. As an example, major universities 
 usually have very fast Internet connections, but a route between universities 
-my have to use slower links to make the end-to-end circuit complete.
+may have to use slower links to make the end-to-end circuit complete.
 
 If your browser is slow to open or load the start page, you may want
 to choose a "blank page" or a simpler page as your start page. Likewise,
