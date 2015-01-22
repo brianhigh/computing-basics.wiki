@@ -58,7 +58,7 @@ While this is a standard security practice, it will
 also help fix certain problems caused by version incompatibilities and
 bug fixes. Be careful, though, as some bug fixes and updates may create
 bigger problems than they solve. Some firmware updates can 
-"http://en.wikipedia.org/wiki/Brick_%28electronics%29[brick]" a
+http://en.wikipedia.org/wiki/Brick_%28electronics%29[brick] a
 device. If in doubt, search online for bug reports about updates before
 applying them.
 
@@ -138,7 +138,7 @@ with your operating system.
 Learn to do a network "ping" and how to interpret the results. This is
 an invaluable troubleshooting tool that comes with most popular desktop
 and laptop computer systems. Ping and 
-"http://en.wikipedia.org/wiki/Traceroute[traceroute]" (tracert) can help
+http://en.wikipedia.org/wiki/Traceroute[traceroute] (tracert) can help
 you find the network hops (routes) which may be down or slow. Again, 
 these utilities come with popular computer systems. You will find many 
 tutorials online regarding their use with a quick Internet search.
