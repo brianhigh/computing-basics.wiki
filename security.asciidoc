@@ -142,7 +142,7 @@ password immediately.
 random. Mix upper and lower case letters, punctuation symbols and
 numbers. This increases the difficulty of cracking the password.
 * Change a password promptly if it could have been seen by others, or if
-there is any indication That your account has been compromised.
+there is any indication that your account has been compromised.
 * Changing passwords regularly may be required if
 http://en.wikipedia.org/wiki/Password_policy#Password_duration[password
 expiration] policies are enforced.
