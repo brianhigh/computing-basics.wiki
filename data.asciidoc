@@ -26,49 +26,6 @@ of large amounts data. Sometimes, it is easier and more practical to
 store data in an individual data file than in a full-featured database
 system. It really depends on your needs.
 
-=== An Approach to Data Management ===
-
-Start with an easily machine-readable format (when possible), preferably
-an open and commonly-supported format like CSV. This will reduce the amount 
-of work required to convert the data into a usable form for the widest 
-number of applications.
-
-Be consistent. For example, for every row of data containing dates, use the 
-same date format. If a column contains a name or identifier, use the same
-capitalization or punctuation rules throughout. Don't make the computer guess.
-This consistency will allow you to link related tables using a common (and 
-consistently used) identifier. It will allow you to group data by categories so 
-you can more easily calculate meaningful statistics and produce useful plots.
-
-http://en.wikipedia.org/wiki/Database_normalization[Normalize] your data. Divide 
-data into tables, each one containing data about a specific type of entity or 
-observational unit. For example, if your study involves subjects, locations, samples, 
-and test results, keep the information specific to each of those entity types in a 
-separate table, and then link them on a common field, like an identifier (ID). This 
-way, you are only repeating the ID in the linked tables. If you need to update the 
-record for one location, for example, you will only have to update one location 
-record (row) in your location table. Each row should represent only one instance or 
-observation, while each column should represent only one attribute, characteristic, 
-measure, or variable. These are core principles of 
-http://vita.had.co.nz/papers/tidy-data.pdf[tidy data]. Taking a little time to organize 
-your data in this way will make working with your data much less error-prone and 
-far easier.
-
-Use the right tool for the job. Often folks are drawn toward software
-like MS-Access and FileMaker due to the ease of use. However, such
-tools don't scale very well, and perform poorly in multi-user
-situations. If you find yourself needing a relational database, it's
-best to start with something like MySQL or MS SQL, and use one of
-their many graphical database management tools. While they do have a
-somewhat higher learning curve, their ability to scale means you don't
-have to retool your work flow as your needs grow. Similarly, if you 
-are primarily doing data analysis in R, then consider using the 
-https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html[data.table] 
-package to organize, search, and manipulate your data instead of using data.frames. You will 
-gain many of the features of relational databases, all within your familiar R 
-environment, without needing to learn yet another language or framework. Plus, 
-you are likely to see increased performance and cleaner, simpler code. 
-
 === "Up-front" Data Planning ===
 
 Determine _up-front_ how important the data will be and treat it
@@ -96,3 +53,51 @@ plans will be when it's no longer useful. If the plan is to create
 practical to store and analyze these files before you're in year 8 and
 things start falling apart.
 
+=== A Tidy Approach to Data Management ===
+
+Start with an easily machine-readable file format (when possible), preferably
+an open and commonly-supported format like CSV. This will reduce the amount 
+of work required to convert the data into a usable form for the widest 
+number of data analysis applications.
+
+Be consistent. For example, for every row of data containing dates, use the 
+same date format. If a column contains a name or identifier, use the same
+capitalization or hyphenation rules throughout. Don't make the computer guess.
+This consistency will allow you to link related tables using a common (and 
+consistently used) identifier. It will allow you to group data by categories so 
+you can more easily calculate meaningful statistics and produce useful plots.
+
+http://en.wikipedia.org/wiki/Database_normalization[Normalize] your data. Divide 
+data into tables, each one containing data about a specific type of entity or 
+observational unit. For example, if your study involves subjects, locations, samples, 
+and test results, keep the information specific to each of those entity types in a 
+separate table, and then link them on a common field, like an identifier (ID). This 
+way, you are only repeating the ID in the linked tables. If you need to update the 
+record for one location, for example, you will only have to update one  
+record (row) in your location table. Each row should represent only one instance or 
+observation, while each column should represent only one attribute, characteristic, 
+measure, or variable. These are core principles of 
+http://vita.had.co.nz/papers/tidy-data.pdf[tidy data]. Taking a little time 
+to organize your data in this way will make working with it much less 
+error-prone and far easier.
+
+Use the right tool for the job. Often people are drawn toward software
+such as MS-Access and FileMaker due to the ease of use. However, such
+tools don't scale very well and perform poorly in multi-user
+situations. If you find yourself needing a relational database, it's
+best to start with something like MySQL or MS SQL, and use one of
+their many graphical database management tools. While they do have a
+somewhat higher learning curve, their ability to scale means you don't
+have to retool your work flow as your needs grow. 
+
+Similarly, if you are primarily doing data analysis in R, then consider using the 
+https://rawgit.com/wiki/Rdatatable/data.table/vignettes/datatable-intro-vignette.html[data.table] 
+package to organize, search, and manipulate your data instead of using data.frames. You will 
+gain many of the features of relational databases, all within your familiar R 
+environment, without needing to learn yet another language or framework. Plus, 
+you are likely to see increased performance and cleaner, simpler code. 
+
+So, if you're lucky, your favorite tool may support a _tidy data_ approach, 
+but be sure to allow for scalability, flexibility and collaboration. Don't be 
+afraid to stretch a little and learn a new package or tool if it will help 
+your long-term data management goals.
