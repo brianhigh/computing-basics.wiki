@@ -4,34 +4,43 @@
 === Introduction ===
 
 Computers, phones, tablets, etc. communicate using wired and/or
-wireless networks. The most famous network is known as the Internet. 
-Network communications are facilitated by various protocols, for
-example HTTP ("web") and SMTP ("email"), Ethernet ("wired"), and WiFi ("wireless"). 
-The networking technologies and their protocols are designed to be 
-modular and are organized into several protocol layers.
+wireless networks. The most famous network is known as the 
+http://en.wikipedia.org/wiki/Internet[Internet]. 
+Network communications are facilitated by various 
+http://en.wikipedia.org/wiki/Internet_protocol_suite[protocols], for
+example HTTP ("web") and SMTP ("email"), Ethernet ("wired"), and WiFi 
+("wireless"). The networking technologies and their protocols are 
+designed to be modular and are organized into several protocol 
+http://en.wikipedia.org/wiki/OSI_model[layers].
 
-The use of standards (technologies, protocols, frameworks, etc.) makes
+The use of http://en.wikipedia.org/wiki/Internet_Standard[standards] 
+(technologies, protocols, frameworks, etc.) makes
 networking easier to use and troubleshoot. Knowing a little about these
 standards will help you make better use of computer networks. 
-These technical standards are defined in public documents (RFCs, etc.)
-and are developed openly by international working groups. Anyone can
-read these documents to understand the protocols and learn how they work
-together.
+These technical standards are defined in public documents 
+(http://en.wikipedia.org/wiki/Request_for_Comments[RFC]s, etc.)
+and are developed openly by 
+http://en.wikipedia.org/wiki/Internet_Engineering_Task_Force[international working groups]. 
+Anyone can read these documents to understand the protocols and learn 
+how they work together.
 
 === Reliability ===
 
-Computer networks are useful, but not entirely reliable. If it is
-really important that a communication is made, then email, text, etc.,
-may not be sufficient. Use a telephone or some other means of real-time
-communication if reliability is important. Although using computers or
-the Internet may be a convenient way to communicate, it may not be the
-best way in certain circumstances.
+Computer networks are useful, but 
+http://en.wikipedia.org/wiki/Best-effort_delivery[not entirely reliable]. 
+If it is really important that a communication is made, then email, text, 
+etc., may not be sufficient. Use a telephone or some other means of 
+real-time communication if reliability is important. Although using 
+computers or the Internet may be a convenient way to communicate, it may 
+not be the best way in certain circumstances.
 
 === Wired vs. Wireless ===
 
 All else being equal, for a typical computer workstation or laptop, a
-wired (e.g, Ethernet) network connection will generally be more
-reliable, faster, and more secure than a wireless (e.g, WiFi) one. 
+wired (e.g, http://en.wikipedia.org/wiki/Ethernet[Ethernet]) 
+network connection will generally be more
+reliable, faster, and more secure than a wireless (e.g, 
+http://en.wikipedia.org/wiki/Wi-Fi[WiFi]) one. 
 If you are using a wired connection, but your device also has wireless
 enabled, you will save energy and possibly improve your network
 performance by disabling the wireless while you are wired. Some newer
@@ -40,11 +49,16 @@ your system to be sure.
 
 === Device Management Tips ===
 
-Keep your devices up-to-date on security patches, plugins, firmware,
-anti-virus, etc. While this is a standard security practice, it will
+Keep your devices up-to-date on 
+http://en.wikipedia.org/wiki/Patch_%28computing%29#SECURITY[security patches], 
+http://en.wikipedia.org/wiki/Plug-in_%28computing%29[plugins], 
+http://en.wikipedia.org/wiki/Firmware[firmware],
+http://en.wikipedia.org/wiki/Antivirus_software[anti-virus], etc. 
+While this is a standard security practice, it will
 also help fix certain problems caused by version incompatibilities and
 bug fixes. Be careful, though, as some bug fixes and updates may create
-bigger problems than they solve. Some firmware updates can "brick" a
+bigger problems than they solve. Some firmware updates can 
+"http://en.wikipedia.org/wiki/Brick_%28electronics%29[brick]" a
 device. If in doubt, search online for bug reports about updates before
 applying them.
 
@@ -60,7 +74,9 @@ WiFi network and the router's administrative features.
 
 Do network troubleshooting starting with the devices closest to your
 machine and then move outward. For example, try accessing your own
-router (via ping or its web interface) or another machine on your local
+http://en.wikipedia.org/wiki/Router_%28computing%29[router] (via 
+http://en.wikipedia.org/wiki/Ping_%28networking_utility%29[ping] 
+or its web interface) or another machine on your local
 network before concluding your Internet connection is down. That way if
 it's a local problem, you don't waste time on hold with your service
 provider's technical support.
@@ -69,7 +85,8 @@ Given that professionally managed networks are generally well designed
 and maintained, a poor network connection is most likely caused by a
 fault at your end (your device), especially if you are using a wireless
 connection. The most common exceptions would be a network outage at your
-service provider or somewhere else along the route, but those will be
+http://en.wikipedia.org/wiki/Internet_service_provider[service provider] 
+or somewhere else along the route, but those will be
 relatively rare compared to problems you may have with your own
 equipment.
 
@@ -86,10 +103,12 @@ monitored, and serviced.
 All of the various links in the route between you and the remote site 
 need to be working properly. If your computer seems to be fine and
 the site seems fine, but there is still a problem, the cause may be a
-network router or switch between you and the other system.
+network router or http://en.wikipedia.org/wiki/Network_switch[switch] 
+between you and the other system.
 
 Take some time to learn about concepts such as domain name servers,
-routing, NAT, etc., as this knowledge will help your troubleshooting
+routing, http://en.wikipedia.org/wiki/Network_address_translation[NAT], 
+etc., as this knowledge will help your troubleshooting
 efforts immensely, saving a lot of time and frustration (yours and those
 who help you).
 
@@ -107,22 +126,27 @@ switched on, etc., or if using a wired (Ethernet) connection, check that your ne
 cable is plugged in (both ends), then check the link light on your
 computer and the network equipment (router, switch, etc.), making sure that 
 any network devices are powered on. Finally, check to see if you have been assigned
-a valid IP address. 
+a valid http://en.wikipedia.org/wiki/IP_address[IP address]. 
 
-Know how to find your IP address, MAC address and DHCP settings. These
-are key pieces of information needed to get help from your network
-service provider. You can do this with utilities included with your 
-operating system.
+Know how to http://www.wikihow.com/Find-out-Your-IP-Address[find your IP address], 
+http://www.wikihow.com/Find-the-MAC-Address-of-Your-Computer[MAC address] 
+and http://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol[DHCP] 
+settings. These are key pieces of information needed to get help from 
+your network service provider. You can do this with utilities included 
+with your operating system.
 
 Learn to do a network "ping" and how to interpret the results. This is
 an invaluable troubleshooting tool that comes with most popular desktop
-and laptop computer systems. Ping and "traceroute" (tracert) can help
+and laptop computer systems. Ping and 
+"http://en.wikipedia.org/wiki/Traceroute[traceroute]" (tracert) can help
 you find the network hops (routes) which may be down or slow. Again, 
 these utilities come with popular computer systems. You will find many 
 tutorials online regarding their use with a quick Internet search.
 
 Just because you can make a "good" wireless connection, does not mean
-that the router (access point) you have connected to will actually
+that the router (or 
+http://en.wikipedia.org/wiki/Wireless_access_point[access point]) you 
+have connected to will actually
 provide you with Internet access. Its own connection to "the outside"
 may be down, it may require some sort of authentication (or payment), or
 it may simply not be configured properly.
@@ -151,8 +175,11 @@ If your browser is slow to open or load the start page, you may want
 to choose a "blank page" or a simpler page as your start page. Likewise,
 web pages with large images, animation, advertisements, or interactive
 content will often be slower to load than simple pages with basic
-content. You can use browser plugins such as FlashBlock, AdBlock, and
-NoScript to limit the amount of extraneous content that your browser
+content. You can use browser plugins such as 
+https://addons.mozilla.org/en-US/firefox/addon/flashblock/[FlashBlock], 
+https://addons.mozilla.org/en-US/firefox/addon/adblock-edge/?src=search[AdBlock], 
+and https://addons.mozilla.org/en-US/firefox/addon/noscript/?src=search[NoScript] 
+to limit the amount of extraneous content that your browser
 will process as the page loads. This will speed up your browsing
 experience and also reduce the load on your network connection and your
 computer.
