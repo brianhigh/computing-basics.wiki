@@ -3,9 +3,12 @@
 
 === Introduction ===
 
-Computing Resource Management is making the best use of computing
-resources such as CPU, memory, storage space, bandwidth, etc. From a IT
-project management perspective, this includes areas such as requirements
+http://en.wikipedia.org/wiki/Resource_management_%28computing%29[Computing Resource Management] 
+is making the best use of computing
+resources such as CPU, memory, storage space, bandwidth, etc. From a 
+http://en.wikipedia.org/wiki/Information_technology[IT] 
+http://en.wikipedia.org/wiki/Project_management[project management] 
+perspective, this includes areas such as requirements
 analysis and capacity planning. The idea here is to predict resource
 requirements ahead of when you actually need them. You don't want to be
 scrambling for computing power at the last minute. And once the project
@@ -17,8 +20,8 @@ you actually need and are using them most effectively.
 Pick the right tool for the job.
 
 Workstation or Server, define your goals and scope of the project. Take
-a hard look at the job at hand, evaluate what it will take accomplish
-the task cost effectively.
+a hard look at the job at hand and evaluate what it will take to 
+accomplish the task cost effectively.
 
 Take into consideration:
 
@@ -30,57 +33,60 @@ Take into consideration:
 * performance
 * maintenance
 
-Start with software; Find a "tool", application or suite of applications
+Start with software. Find a "tool", application or suite of applications
 that will meet your project goals without a lot of extras.
 
 Pick an operating system that will run the tool of choice and provide a
 low total cost of ownership.
 
-Last, pick hardware that will best host your OS and application of
+Last, pick hardware that will best host your 
+http://en.wikipedia.org/wiki/Operating_system[OS] and application of
 choice, will meet the current requirements, and have a high probability
-to meet the future requirements for the next 5 years.
+to meet the future requirements for the next five years.
 
 === Estimating CPU, RAM, and Storage Needs ===
 
 ==== Know Your Data ====
 
-The first step in resource planning is determining how much data you'll
-be working with. How that's determined depends on where the data is
-coming from. If it's from an instrument, take a single sample, and just
-multiply how many samples you'll take. It's a good idea to include a
-margin of error, perhaps 10 to 20% extra, just in case. If the data is
-coming from an outside source, they may have a rough idea, if they've
-provided similar data to someone else.
+The first step in resource planning is to determine how much data you 
+will be working with. How you determine this will depend on the source 
+of the data. For data collected from an instrument, look at a single 
+sample, and just multiply the amount of data collected by the number of 
+samples you expect to collect. It's a good idea to include a
+margin of error, perhaps ten to twenty percent extra, just in case. 
+If the data is coming from an outside source, the data provider may have 
+a rough estimate, if they have provided similar data to someone else.
 
 ==== Know Your Tools ====
 
-Once you have the amount of data, it's possible to work out some rough
-ideas on other resources needed. However, two more questions must
+Once you know the amount of data, it's possible to work out some rough
+ideas about other resources needed. However, two more questions must
 answered. How quickly do you need your results? And, what tools do you
 plan to use?
 
 If your tools require storing data in RAM for processing, then your RAM
 needs will be directly impacted by the size of your dataset. So, if you
-find yourself with 10s to 100s of gigabytes of data, it may be wise to
-reconsider the tools being used, as there may be alternatives that can
-process data in chunks from disk. If you can't change tools, then if
-your dataset is, say 64GB in size, you'll be needing 70GB+ RAM to cover
-data and overhead.
+find yourself with tens to hundereds of gigabytes of data, it may be wise 
+to reconsider the tools being used, as there may be alternatives that can
+process data in smaller chunks from disk. If you can't change software 
+tools, then consider upgrading your hardware. For example, if your 
+dataset is 64GB in size, you'll be needing 70GB+ RAM to cover data and 
+overhead, assuming you must import all of your data into RAM at once.
 
 ==== Know Your Performance Requirements ====
 
-How quickly you need your results, will impact CPU and disk performance
-needs. The faster you need your results, the faster the CPU and disk
-you'll want. But these are also relative to your dataset size. A small
-amount of data, say 1GB can be read fairly quickly from a standard hard
-drive. Whereas 100GB of data, will take considerably longer.
+How quickly you need your results will impact CPU and disk performance
+requirements. The faster you need your results, the faster the CPU and disk
+you'll want. But these requirements are also relative to your dataset 
+size. A small amount of data, say 1GB, can be read fairly quickly from a 
+standard hard drive, whereas 100GB of data will take considerably longer.
 
-The other factor impacting CPU, is the tool selected. A single-threaded
+The other factor impacting CPU is the tool selected. A single-threaded
 tool for example, will benefit most from a high clock speed (GHz) CPU
 with just a few cores. Whereas a heavily multi-threaded tool, will
 benefit from many cores, of modest clock speed. To best determine the
 CPU needs of whatever software you use, you'll want to check the
-documentation or with the software's vendor.
+documentation or contact the software vendor.
 
 === An Example Scenario: Server Purchase ===
 
@@ -109,8 +115,8 @@ internally, what happens if the developer leaves the organization? Will
 they continue to support their code? Under what terms? Expect to pay
 roughly four times the initial development costs or more for code
 maintenance.
-* Who will maintain (perform updates, upgrades, repairs, monitoring) of
-this server?
+* Who will maintain (perform updates, upgrades, repairs, monitoring) 
+the server?
 * Who will be the primary contact person in the research group for
 ongoing support issues?
 
@@ -125,11 +131,11 @@ features?
 
 * What are the hosting requirements? Where will this server be hosted?
 How much will that cost?
-* Power (UPS, generator, redundant circuits, conditioned power)?
-Cooling? Physical security?
+* Power (http://en.wikipedia.org/wiki/Uninterruptible_power_supply[UPS], 
+generator, redundant circuits, conditioned power)? Cooling? Physical security?
 * Will the server need to be expandable? Will you need more storage
 later? Long-term data archival?
-* Who will maintain the server and perform backups?
+* Who will maintain the server and perform backups? You or the hosting provider?
 * What are the decommissioning requirements?
 * What spare parts can you afford to purchase? Will those be purchased
 now, or will money be set aside for this?
@@ -140,7 +146,7 @@ now, or will money be set aside for this?
 * Will you need backups? Off-site? Encrypted?
 * Have you budgeted for the cost of backups? Are you prepared to
 purchase backup hardware and software?
-* How much data will need to be backed-up and ho often? Will you need
+* How much data will need to be backed-up and how often? Will you need
 (incremental) snapshots?
 * How long will backups need to be archived?
 * What are the data management requirements? Does your research grant
@@ -168,15 +174,15 @@ involved in meeting compliance, including documentation and auditing?
 will they need? Who will manage that access (accounts, passwords, group
 memberships)?
 * Will the server use local user accounts or will it tie into some
-central accounts system within the organization? Will this account
+centralized user account system within the organization? Will this account
 system include accounts for all collaborators, even those who come from
 outside of the organization? How will those people be able to access the
 server?
 * Will all access be from campus or will some form of remote access
 (VPN, SSH, SFTP, Remote Desktop, etc.) be required?
 * If collaborators need access to sensitive data, how will they be
-certified to access that data? How will the IT people know who is or not
-certified when granting access to data?
+certified to access that data? How will the IT people know who is or 
+is not certified when granting access to data?
 
 ==== Final Questions ====
 
