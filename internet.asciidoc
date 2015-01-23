@@ -83,7 +83,28 @@ paths like postcards through the postal system.
 
 === Internet Map ===
 
-There are several ways to try and visualize the Internet. Pictured below are two views of how the Internet looks from an "app" (from Peer1.com). Both views, "Globe" and "Network", were captured from the screen of an Android smartphone after doing a search for "University of Washington" (UW). The dots are Internet sites and the lines are connections between the UW and some other sites.
+==== Peer1 Map of the Internet ====
+
+There are several ways to try and visualize the Internet. Pictured below are two views of how the Internet looks from an https://gigaom.com/2011/03/01/check-out-this-beautiful-map-of-the-internet/[app] (http://www.peer1.com/blog/peer-1-hosting-launches-map-of-the-internet-app[from Peer1.com]). 
+
+[quote, Rajan Sodhi , PEER 1 Hosting Launches Map of the Internet App]
+____________________________________________________________________________
+[...] the app’s timeline is rooted in real data that uses timeline visualization to display 22,961 autonomous system nodes joined by 50,519 connections based on Internet topology from our partner in this project, CAIDA.
+____________________________________________________________________________
+
+Both views, "Globe" and "Network", were captured from the screen of an Android smartphone after doing a search for "University of Washington" (UW). The dots are Internet sites and the lines are connections between the UW and some other sites.
 
 [[img-internet-map]]
 image::internet_map_UW_small.jpg[caption="", title="Image made with: Peer1 Map of the Internet", alt="Internet Map", width="498", height="383", link="images/internet_map_UW.jpg"]
+
+==== internet-map.net ====
+
+Another similar map can be found at internet-map.net[http://internet-map.net].
+
+[quote, internet-map.net, The map of the Internet]
+____________________________________________________________________________
+Every site is a circle on the map, and its size is determined by website traffic, the larger the amount of traffic, the bigger the circle. Users’ switching between websites forms links, and the stronger the link, the closer the websites tend to arrange themselves to each other.
+____________________________________________________________________________
+
+[[img-internet-map-net]]
+image::internet-map-net.jpg[caption="", title="Image made with: internet-map.net", alt="Internet Map", width="600", height="432", link="images/internet-map-net.png"]
