@@ -120,7 +120,8 @@ image::internet_map_UW_small.jpg[caption="", title="Image made with: Peer1 Map o
 
 ==== internet-map.net ====
 
-Another similar map can be found at http://internet-map.net[The map of the Internet].
+Another similar map can be found at http://internet-map.net[The map of the Internet]. As it is 
+actually based on web traffic only, it should really be called _The map of the Web_.
 
 [quote, internet-map.net, The map of the Internet]
 ____________________________________________________________________________
