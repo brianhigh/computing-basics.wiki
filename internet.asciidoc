@@ -17,6 +17,13 @@ http://en.wikipedia.org/wiki/WorldWideWeb[WorldWideWeb], commonly known as
 [[img-spider-web]]
 image::286px-SpiderWebWithDew.jpg[caption="", title="Photo: Abhijitsmiles, CC BY 3.0 - Spider web with dew drops", alt="spider web", width="286", height="240", link="http://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg"]
 
+Here is how the Internet looks from an "app" from Peer1.com:
+
+[[img-internet-map]]
+image::internet_map_UW_small.jpg[caption="", title="Image made with: Peer1 Map of the Internet", alt="Internet Map", width="498", height="383", link="images/internet_map_UW.jpg"]
+
+Both views, "Globe" and "Network", were captured from the screen of an Android smartphone after doing a search for "University of Washington" (UW). The dots are Internet sites and the lines are connections between the UW and some other sites.
+
 === The Web ===
 
 Though the Internet had been around for many years before the invention of 
