@@ -43,7 +43,8 @@ called http://en.wikipedia.org/wiki/HTML[HTML]. Originally, the only interactivi
 was to click on a linked 
 word to load the page that the word linked to. Later, further interaction 
 was introduced with http://en.wikipedia.org/wiki/Scripting_language[scripting]. 
-Now, we have very interactive network applications ("apps") of all kinds running 
+Now, we have very interactive network applications, or 
+http://en.wikipedia.org/wiki/Web_application[web apps], of all kinds running 
 in our web browsers. The benefit of using web applications is that you do not need 
 to install anything other than your web browser (and maybe a browser 
 http://en.wikipedia.org/wiki/Browser_extension[plug-in]) in order to use them.
