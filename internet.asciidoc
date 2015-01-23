@@ -30,7 +30,7 @@ ways to use the Internet.
 
 ==== From Hyperlinks to Apps ====
 
-The web began as distributed collection of documents, _hyperlinked_ through 
+The web began as a distributed collection of documents, _hyperlinked_ through 
 "tags" embedded in the documents. The tags are codes in a markup language 
 called HTML. Originally, the only interactivity was to click on a linked 
 word to load the page that the word linked to. Later, further interaction 
