@@ -20,24 +20,33 @@ image::286px-SpiderWebWithDew.jpg[caption="", title="Photo: Abhijitsmiles, CC BY
 === The Web ===
 
 Though the Internet had been around for many years before the invention of 
-the WorldWideWeb, many people didn't know about it, so their introduction to 
+the http://en.wikipedia.org/wiki/World_Wide_Web[WorldWideWeb], many people 
+didn't know about it, so their introduction to 
 the Internet was through the web and web browsers. Naturally, many people 
 assumed the two were synonymous, and this led to some confusion. Whereas the 
-Internet is a network _infrastructure_ of _communications links_ and 
-_hosts_, the WorldWideWeb is a network of _information_ and _applications_ 
-connected by and hosted upon the Internet. Web _browsing_ is just one of many 
-ways to use the Internet.
+http://en.wikipedia.org/wiki/Internet[Internet] is a network 
+http://en.wikipedia.org/wiki/Infrastructure[infrastructure] of 
+http://en.wikipedia.org/wiki/Point-to-point_%28telecommunications%29[communications links] 
+and http://en.wikipedia.org/wiki/Node_%28networking%29[nodes], the WorldWideWeb 
+is a network of http://en.wikipedia.org/wiki/Information[information] 
+and http://en.wikipedia.org/wiki/Application_software[applications] connected 
+by and hosted upon the Internet. Web http://en.wikipedia.org/wiki/Web_navigation[browsing] 
+is just one of many ways to use the Internet.
 
 ==== From Hyperlinks to Apps ====
 
-The web began as a distributed collection of documents, _hyperlinked_ through 
-"tags" embedded in the documents. The tags are codes in a markup language 
-called HTML. Originally, the only interactivity was to click on a linked 
+The web began as a distributed collection of documents, 
+http://en.wikipedia.org/wiki/Hyperlink[hyperlinked] through 
+http://en.wikipedia.org/wiki/HTML_element[tags] embedded in the documents. 
+The tags are codes in a http://en.wikipedia.org/wiki/Markup_language[markup language] 
+called http://en.wikipedia.org/wiki/HTML[HTML]. Originally, the only interactivity 
+was to click on a linked 
 word to load the page that the word linked to. Later, further interaction 
-was introduced with "scripting". Now, we have very interactive network 
-applications ("apps") of all kinds running in our web browsers. The benefit of using 
-web applications is that you do not need to install anything other than your 
-web browser (and maybe a browser _plugin_) in order to use them.
+was introduced with http://en.wikipedia.org/wiki/Scripting_language[scripting]. 
+Now, we have very interactive network applications ("apps") of all kinds running 
+in our web browsers. The benefit of using web applications is that you do not need 
+to install anything other than your web browser (and maybe a browser 
+http://en.wikipedia.org/wiki/Browser_extension[plug-in]) in order to use them.
 
 ==== Web Technologies ====
 
