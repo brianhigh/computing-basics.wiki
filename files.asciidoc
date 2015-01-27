@@ -56,15 +56,17 @@ py, pl, R, etc.
 
 ==== Binary Files ====
 
-Instead of using just "plain text" characters, a file can also contain a
+Instead of using just http://en.wikipedia.org/wiki/Plain_text[plain text] 
+characters, a file can also contain a
 mixture of characters or other non-character data, such as multimedia
 (images, video), compiled computer code (like an application
-executable), or compressed data of any type. They are called "binary"
+executable), or compressed data of any type. They are called 
+http://en.wikipedia.org/wiki/Binary_file[binary files]
 since their composition does not conform to any particular standard
-character coding system, and thus the file can seen as merely a string
+character coding system, and thus the file can seen as merely a series 
 of binary digits (i.e., ones and zeros). Of course, to a computer, every
-bit of information appears binary, but this sort of terminology is meant
-for us humans.
+byte of information consists of binary bits, so think of "binary" data as 
+"not (only) character" data.
 
 Examples are (with example file suffixes):
 
