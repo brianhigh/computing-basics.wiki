@@ -36,7 +36,7 @@ characters from a standard character (such as ASCII).
 Examples are:
 
 * simple text (just characters)
-* delineated text (characters separated with some special character,
+* http://en.wikipedia.org/wiki/Delimiter-separated_values[delimited] text (characters separated with some special character,
 e.g. CSV, comma separated variables)
 * structured text (like web page code, i.e. HTML or XML, or JSON)
 * computer code (characters structured as a "program", i.e. source code)
