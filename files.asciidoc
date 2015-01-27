@@ -30,8 +30,8 @@ or more filesystems before files are written to them.
 
 ==== Text Files ====
 
-A computer file may be "text" or "binary". Text files are strings of
-characters from a standard character (such as ASCII).
+A computer file may be "text" or "binary". http://en.wikipedia.org/wiki/Text_file[Text files] are strings of
+characters from a standard character set, such as http://en.wikipedia.org/wiki/ASCII[ASCII].
 
 Examples are:
 
