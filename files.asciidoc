@@ -30,19 +30,24 @@ or more filesystems before files are written to them.
 
 ==== Text Files ====
 
-A computer file may be "text" or "binary". http://en.wikipedia.org/wiki/Text_file[Text files] are strings of
-characters from a standard character set, such as http://en.wikipedia.org/wiki/ASCII[ASCII].
+A computer file may be "text" or "binary". 
+http://en.wikipedia.org/wiki/Text_file[Text files] are strings of
+characters from a standard character set, such as 
+http://en.wikipedia.org/wiki/ASCII[ASCII].
 
 Examples are:
 
 * simple text (just characters)
-* http://en.wikipedia.org/wiki/Delimiter-separated_values[delimited] text (characters separated with some special character,
-e.g. http://en.wikipedia.org/wiki/Comma-separated_values[CSV], comma separated variables)
+* http://en.wikipedia.org/wiki/Delimiter-separated_values[delimited] 
+text (characters separated with some special character,
+e.g. http://en.wikipedia.org/wiki/Comma-separated_values[CSV], 
+comma separated variables)
 * structured text (like web page code, i.e. 
 http://en.wikipedia.org/wiki/HTML[HTML] or 
 http://en.wikipedia.org/wiki/XML[XML], or 
 http://en.wikipedia.org/wiki/JSON[JSON])
-* computer code (characters structured as a "program", i.e. source code)
+* computer code (characters structured as a "program", i.e. 
+http://en.wikipedia.org/wiki/Source_code[source code])
 
 The file name could be just about anything, but often they will end with
 a "suffix", usually a dot/period (.) followed with some characters
