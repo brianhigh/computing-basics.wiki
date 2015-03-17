@@ -1,6 +1,6 @@
 == Main Topics ==
 
-* https://github.com/brianhigh/computing-basics/wiki/Home[Introduction]
+* Home[Introduction]
 * https://github.com/brianhigh/computing-basics/wiki/tldr[Top Tips]
 * https://github.com/brianhigh/computing-basics/wiki/hardware[Hardware]
 * https://github.com/brianhigh/computing-basics/wiki/software[Software]
