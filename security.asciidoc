@@ -329,14 +329,14 @@ sniffer", "key logger", etc.
 
 Therefore, the best and arguably _only_ course of action after a
 compromise (and after any forensic measures have been taken) is to
-completely "redo" the system from scratch with a fresh install of all
-all software.
+completely "redo" the system from scratch -- using a new or 
+"wiped" storage device (hard drive) and a fresh install of all software.
 
-Forensic measures include any investigation of the system you might do
+Forensic measures include any investigation of the system that you might do
 in order to find out what really happened or who might have compromised
-the system. Usually this means removing any storage device, like a hard drive,
-immediately and making a copy of it for analysis, leaving the original
-drive unmodified and disconnected during analysis.
+the system. Usually this means removing any storage device immediately and 
+making a copy of it for analysis, leaving the original device unmodified 
+and disconnected during analysis.
 
 ==== Email Insecurity ====
 
