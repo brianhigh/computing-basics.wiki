@@ -175,7 +175,7 @@ liability.
 
 * Know that Internet-connected devices are always under attack. For
 example, see: http://cybermap.kaspersky.com/[Kaspersky Cyberthreat
-Real-time Map]
+Real-time Map] and http://map.ipviking.com/[Norse IPViking Live]
 * Check email links before clicking on them. Attachments and web links
 can hide attacks.
 * If you receive a questionable attachment from someone you know, it's a
