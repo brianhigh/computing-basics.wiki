@@ -106,8 +106,8 @@ the site seems fine, but there is still a problem, the cause may be a
 network router or http://en.wikipedia.org/wiki/Network_switch[switch] 
 between you and the other system.
 
-Take some time to learn about concepts such as domain name servers,
-routing, http://en.wikipedia.org/wiki/Network_address_translation[NAT], 
+Take some time to learn about concepts such as http://en.wikipedia.org/wiki/Domain_Name_System[domain name servers],
+http://en.wikipedia.org/wiki/Routing[routing], http://en.wikipedia.org/wiki/Network_address_translation[NAT], 
 etc., as this knowledge will help your troubleshooting
 efforts immensely, saving a lot of time and frustration (yours and those
 who help you).
@@ -135,7 +135,7 @@ settings. These are key pieces of information needed to get help from
 your network service provider. You can do this with utilities included 
 with your operating system.
 
-Learn to do a network "ping" and how to interpret the results. This is
+Learn to do a network http://en.wikipedia.org/wiki/Ping_%28networking_utility%29[ping] and how to interpret the results. This is
 an invaluable troubleshooting tool that comes with most popular desktop
 and laptop computer systems. Ping and 
 http://en.wikipedia.org/wiki/Traceroute[traceroute] (tracert) can help
@@ -165,7 +165,7 @@ be a fast network connection. The bottleneck may be the application you
 are using, extra computational overhead such as compression or
 encryption, network congestion on one or more links along the route, or
 simply that there are a lot of hops between you and the destination,
-each one adding additional overhead and latency. Just because the
+each one adding additional http://en.wikipedia.org/wiki/Protocol_overhead[overhead] and http://en.wikipedia.org/wiki/Latency_%28engineering%29#PACKET-SWITCHED[latency]. Just because the
 endpoints have fast connections does not mean that all of the links
 between them also have fast connections. As an example, major universities 
 usually have very fast Internet connections, but a route between universities 
