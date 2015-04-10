@@ -42,11 +42,11 @@ Examples are:
 text (characters separated with some special character,
 e.g. http://en.wikipedia.org/wiki/Comma-separated_values[CSV], 
 comma separated variables)
-* structured text (like web page code, i.e. 
+* structured or semi-structured text (like web page code, i.e. 
 http://en.wikipedia.org/wiki/HTML[HTML] or 
 http://en.wikipedia.org/wiki/XML[XML], or 
 http://en.wikipedia.org/wiki/JSON[JSON])
-* computer code (characters structured as a "program", i.e. 
+* computer code (characters forming a "program", i.e. 
 http://en.wikipedia.org/wiki/Source_code[source code])
 
 The file name could be just about anything, but often they will end with
