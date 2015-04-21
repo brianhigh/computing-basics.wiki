@@ -53,7 +53,7 @@ which benefit from them, but otherwise will use interpreted code. In this
 way, programs written in these languages can offer the benefits of both
 performance and convenience.   
 http://en.wikipedia.org/wiki/Java_%28programming_language%29[Java] 
-is typically compliled into a intermediate form called 
+is typically compiled into a intermediate form called 
 http://en.wikipedia.org/wiki/Java_bytecode[bytecode] which is then
 executed in a virtual environment called the 
 http://en.wikipedia.org/wiki/Java_virtual_machine[Java virtual machine (JVM)]. 
