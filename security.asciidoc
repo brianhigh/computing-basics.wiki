@@ -314,9 +314,9 @@ Here is a real example of the type of message an attacker might create
 to fool you into clicking on something you probably shouldn't. How can 
 you determine which links or addresses in the email are bogus? How many 
 bogus links or addresses can you find in it? What other clues might give 
-this away as a scam? What critical information does this phishing email 
-hope to extract from you? And with that information, what else could the
-attacker possibly do?
+this away as a scam? What was done to make the message look legitimate? 
+What critical information does this phishing email hope to extract from 
+you? And with that information, what else could the attacker possibly do?
 
 [[img-email-phishing-example]]
 image::uwphishing_sm.jpg[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="600", height="502", link="images/uwphishing_sm.jpg"]
