@@ -317,7 +317,7 @@ hope to extract from you? And with that information, what else could the
 attacker possibly do?
 
 [[img-email-phishing-example]]
-image::uwphishing_sm.png[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="640", height="535", link="images/uwphishing_sm.png"]
+image::uwphishing_sm.jpg[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="640", height="535", link="images/uwphishing_sm.jpg"]
 
 ==== System Compromises ====
 
