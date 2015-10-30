@@ -1,4 +1,6 @@
 
+:imagesdir: images
+
 == Security ==
 
 === Introduction ===
@@ -312,12 +314,12 @@ Here is a real example of the type of message an attacker might create
 to fool you into clicking on something you probably shouldn't. How can 
 you determine which links or addresses in the email are bogus? How many 
 bogus links or addresses can you find in it? What other clues might give 
-this away as a scam? What critical information does this phishing email 
-hope to extract from you? And with that information, what else could the
-attacker possibly do?
+this away as a scam? What was done to make the message look legitimate? 
+What critical information does this phishing email hope to extract from 
+you? And with that information, what else could the attacker possibly do?
 
 [[img-email-phishing-example]]
-image::uwphishing_sm.jpg[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="640", height="535", link="images/uwphishing_sm.jpg"]
+image::uwphishing_sm.jpg[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="600", height="502", link="images/uwphishing_sm.jpg"]
 
 ==== System Compromises ====
 
@@ -410,4 +412,3 @@ hand can be verified using a _public key_. If a cryptographically signed
 document is modified after it is signed, then the digital signature will be broken. 
 This can be detected by checking the signature. As you can see, digital signatures 
 provide assurances against both forgery and modification.
-
