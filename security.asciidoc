@@ -319,7 +319,7 @@ What critical information does this phishing email hope to extract from
 you? And with that information, what else could the attacker possibly do?
 
 [[img-email-phishing-example]]
-image::uwphishing_sm.jpg[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="600", height="502", link="images/uwphishing_sm.jpg"]
+image::uwphishing_sm.jpg[caption="", title="Image: Max deLaubenfels / Univ. of Washington, CC BY-SA 4.0", alt="Phishing Example", width="600", height="502", link="images/uwphishing.jpg"]
 
 ==== System Compromises ====
 
