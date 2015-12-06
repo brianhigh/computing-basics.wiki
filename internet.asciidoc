@@ -93,11 +93,16 @@ and http://en.wikipedia.org/wiki/Tumblr[Tumblr].
 
 Let's return to our earlier analogy for the Internet, of a network of paths 
 connecting "A" to "B". Where the paths cross is analogous to an Internet 
-http://en.wikipedia.org/wiki/Router_%28computing%29[router]. Connecting the 
-routers are the wires, http://en.wikipedia.org/wiki/Optical_fiber[fiber], 
-and http://en.wikipedia.org/wiki/Communications_satellite[satellite] links. 
-The information is sent through the Internet in tiny data 
-http://en.wikipedia.org/wiki/Network_packet[packets], traveling along these 
+http://en.wikipedia.org/wiki/Router_%28computing%29[router].
+Connecting the routers are the 
+https://en.wikipedia.org/wiki/Ethernet_physical_layer[wires], 
+http://en.wikipedia.org/wiki/Optical_fiber[fiber], 
+https://en.wikipedia.org/wiki/Submarine_communications_cable[undersea cables], and 
+http://en.wikipedia.org/wiki/Communications_satellite[satellite] links. 
+The primary routers of the Internet (and the links connecting them) constitute the 
+https://en.wikipedia.org/wiki/Internet_backbone[Internet Backbone].
+Information is sent through the Internet in tiny data 
+http://en.wikipedia.org/wiki/Network_packet[packets], travelling along these 
 paths like postcards through the postal system.
 
 === Internet Map ===
